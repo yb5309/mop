@@ -1,5 +1,6 @@
 import { ItemSlot, ItemSpec } from '@generated/proto/common';
 import i18n from '@i18n/config';
+import { gearName } from '@i18n/gear';
 import type { BulkPickerEntry } from '@sim/bulk/types';
 import { BulkSimItemSlot, getBulkItemSlotFromSlot, getBulkPlayerCanDualWield } from '@sim/bulk/utils';
 import { isSpecDualWield2HCapable } from '@sim/player/classes/capabilities';
@@ -25,11 +26,11 @@ const lookupItem = (player: Player<any>, item: ItemSpec): EquippedItem | null =>
 const addToGroup = (groups: PickerGroups, bulkSlot: BulkSimItemSlot, idx: number, item: EquippedItem, silent: boolean): boolean => {
 	const next = addPickerEntry(bulkSlot, groups.get(bulkSlot)!, idx, item);
 	if (next === 'duplicate') {
-		if (!silent) toastManager.add({ delay: 1000, variant: 'error', body: i18n.t('bulk_tab.search.item_unique', { itemName: item._item.name }) });
+		if (!silent) toastManager.add({ delay: 1000, variant: 'error', body: i18n.t('bulk_tab.search.item_unique', { itemName: gearName(item._item) }) });
 		return false;
 	}
 	groups.set(bulkSlot, next);
-	if (!silent) toastManager.add({ delay: 1000, variant: 'success', body: i18n.t('bulk_tab.search.item_added', { itemName: item._item.name }) });
+	if (!silent) toastManager.add({ delay: 1000, variant: 'success', body: i18n.t('bulk_tab.search.item_added', { itemName: gearName(item._item) }) });
 	return true;
 };
 
@@ -126,7 +127,7 @@ export const removeBulkItemByIndex = (player: Player<any>, idx: number, silent =
 			const removed = pickerEntryAt(entries, idx);
 			groups.set(bulkSlot, removePickerEntry(entries, idx));
 			if (removed && !silent) {
-				toastManager.add({ delay: 1000, variant: 'success', body: i18n.t('bulk_tab.search.item_removed', { itemName: removed.item._item.name }) });
+				toastManager.add({ delay: 1000, variant: 'success', body: i18n.t('bulk_tab.search.item_removed', { itemName: gearName(removed.item._item) }) });
 			}
 		});
 		patchBulkState(player, { items: batch, pickerGroups: groups }, ['items']);

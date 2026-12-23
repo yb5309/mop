@@ -1,0 +1,2587 @@
+{
+	"landing": {
+		"navigation": {
+			"home": "首页",
+			"simulations": "模拟器",
+			"about": "关于",
+			"toggle": "切换导航栏"
+		},
+		"home": {
+			"title": "WoWSims 熊猫人之谜",
+			"description": "《魔兽世界》熊猫人之谜战斗模拟器",
+			"welcomeDescription": "欢迎使用 WoWSims 熊猫人之谜模拟器！社区开发者与各职业的理论研究者和玩家代表共同打造了这款工具，为《魔兽世界》熊猫人之谜怀旧服提供职业和团队战斗模拟。"
+		},
+		"header": {
+			"wowsims": "WoWSims",
+			"expansion": "熊猫人之谜",
+			"supportDevs": "赞助开发团队"
+		}
+	},
+	"common": {
+		"none": "无",
+		"custom": "自定义",
+		"name": "名称",
+		"search": "搜索",
+		"filter": "筛选",
+		"elapsed_time": "已用时间",
+		"ok": "确定",
+		"cancel": "取消",
+		"confirm": "确认",
+		"delete": "删除",
+		"saved_data": {
+			"delete_title": "删除已保存的{{label}}",
+			"delete_confirm": "确定删除已保存的{{label}}“{{name}}”吗？",
+			"choose_name": "请为要保存的{{label}}命名。",
+			"name_exists": "名为“{{name}}”的{{label}}已存在。"
+		},
+		"phases": {
+			"1": "第 1 阶段（5.0，T14）",
+			"2": "第 2 阶段（5.1）",
+			"3": "第 3 阶段（5.2，T15）",
+			"4": "第 4 阶段（5.3）",
+			"5": "第 5 阶段（5.4，T16）"
+		},
+		"tanks": {
+			"main_tank": "主坦克",
+			"tank_2": "坦克 2",
+			"tank_3": "坦克 3",
+			"tank_4": "坦克 4"
+		},
+		"status": {
+			"unlaunched": "暂不支持",
+			"alpha": "内部测试",
+			"beta": "公开测试",
+			"launched": "已上线"
+		},
+		"mob_types": {
+			"unknown": "无",
+			"beast": "野兽",
+			"demon": "恶魔",
+			"dragonkin": "龙类",
+			"elemental": "元素",
+			"giant": "巨人",
+			"humanoid": "人型生物",
+			"mechanical": "机械",
+			"undead": "亡灵"
+		},
+		"sources": {
+			"unknown": "未知",
+			"crafting": "制作",
+			"quest": "任务",
+			"sold_by": "商人出售",
+			"reputation": "声望",
+			"pvp": "PvP",
+			"dungeon": "地下城",
+			"dungeon_h": "英雄地下城",
+			"raid": "团队副本",
+			"raid_h": "英雄团队副本",
+			"raid_rf": "随机团队",
+			"raid_flex": "弹性团队"
+		},
+		"raids": {
+			"unknown": "未知",
+			"mogushan_vaults": "魔古山宝库",
+			"heart_of_fear": "恐惧之心",
+			"terrace_of_endless_spring": "永春台",
+			"throne_of_thunder": "雷电王座",
+			"siege_of_orgrimmar": "决战奥格瑞玛"
+		},
+		"armor_types": {
+			"unknown": "未知",
+			"cloth": "布甲",
+			"leather": "皮甲",
+			"mail": "锁甲",
+			"plate": "板甲"
+		},
+		"weapon_types": {
+			"unknown": "未知",
+			"axe": "斧",
+			"dagger": "匕首",
+			"fist": "拳套",
+			"mace": "锤",
+			"off_hand": "副手",
+			"polearm": "长柄武器",
+			"shield": "盾牌",
+			"staff": "法杖",
+			"sword": "剑"
+		},
+		"ranged_weapon_types": {
+			"unknown": "未知",
+			"bow": "弓",
+			"crossbow": "弩",
+			"gun": "枪械",
+			"thrown": "投掷武器",
+			"wand": "魔杖"
+		},
+		"spell_schools": {
+			"physical": "物理",
+			"arcane": "奥术",
+			"fire": "火焰",
+			"frost": "冰霜",
+			"holy": "神圣",
+			"nature": "自然",
+			"shadow": "暗影"
+		},
+		"resource_types": {
+			"health": "生命值",
+			"mana": "法力值",
+			"energy": "能量",
+			"rage": "怒气",
+			"focus": "集中值",
+			"runic_power": "符文能量",
+			"chi": "真气",
+			"holy_power": "圣能",
+			"shadow_orbs": "暗影宝珠",
+			"combo_points": "连击点",
+			"maelstrom": "漩涡",
+			"demonic_fury": "恶魔之怒",
+			"burning_embers": "爆燃灰烬"
+		},
+		"stats": {
+			"strength": "力量",
+			"agility": "敏捷",
+			"stamina": "耐力",
+			"intellect": "智力",
+			"spirit": "精神",
+			"hit": "命中",
+			"crit": "暴击",
+			"haste": "急速",
+			"expertise": "精准",
+			"dodge": "躲闪",
+			"parry": "招架",
+			"mastery": "精通",
+			"attack_power": "攻击强度",
+			"ranged_attack_power": "远程攻击强度",
+			"spell_power": "法术强度",
+			"pvp_resilience": "PvP 韧性",
+			"pvp_power": "PvP 强度",
+			"armor": "护甲",
+			"bonus_armor": "额外护甲",
+			"health": "生命值",
+			"mana": "法力值",
+			"mp5": "每5秒回蓝",
+			"main_hand_dps": "主手 DPS",
+			"off_hand_dps": "副手 DPS",
+			"ranged_dps": "远程 DPS",
+			"block": "格挡",
+			"melee_speed_multiplier": "近战攻速倍率",
+			"ranged_speed_multiplier": "远程攻速倍率",
+			"cast_speed_multiplier": "施法速度倍率",
+			"spell_hit": "法术命中",
+			"spell_crit": "法术暴击",
+			"spell_haste": "法术急速",
+			"melee_hit": "近战命中",
+			"melee_crit": "近战暴击",
+			"melee_haste": "近战急速",
+			"ranged_haste": "远程急速"
+		},
+		"mastery_spell_names": {
+			"unknown": "未知",
+			"potent_poisons": "强效药膏",
+			"main_gauche": "左右开弓",
+			"executioner": "刽子手",
+			"blood_shield": "鲜血护盾",
+			"frozen_heart": "冰冷之心",
+			"dreadblade": "恐惧之刃",
+			"total_eclipse": "全蚀",
+			"razor_claws": "锋利兽爪",
+			"natures_guardian": "自然守护者",
+			"harmony": "相生",
+			"illuminated_healing": "光辉治疗",
+			"divine_bulwark": "神圣壁垒",
+			"hand_of_light": "圣光之手",
+			"elemental_overload": "元素过载",
+			"enhanced_elements": "元素增强",
+			"deep_healing": "深度治疗",
+			"master_of_beasts": "野兽主宰",
+			"wild_quiver": "野性箭袋",
+			"essence_of_the_viper": "蝰蛇精华",
+			"strikes_of_opportunity": "顺势一击",
+			"unshackled_fury": "不羁怒火",
+			"critical_block": "精确格挡",
+			"mana_adept": "法力大师",
+			"ignite": "点燃",
+			"icicles": "冰刺",
+			"shield_discipline": "戒律护盾",
+			"echo_of_light": "圣光回响",
+			"shadow_orb_power": "暗影宝珠之力",
+			"potent_afflictions": "强效痛苦",
+			"master_demonologist": "恶魔学识大师",
+			"emberstorm": "灰烬风暴",
+			"elusive_brawler": "醉拳",
+			"gift_of_the_serpent": "青龙之赐",
+			"bottled_fury": "酒中豪情"
+		},
+		"currency": {
+			"valorPoints": "勇气点数",
+			"justicePoints": "正义点数",
+			"honorPoints": "荣誉点数"
+		},
+		"copy_button": {
+			"default_text": "复制到剪贴板",
+			"copied": "已复制"
+		},
+		"list_picker": {
+			"new_item": "新建{{itemLabel}}",
+			"delete_item": "删除{{itemLabel}}",
+			"copy_to_new": "复制为新{{itemLabel}}",
+			"move_drag_drop": "拖动排序",
+			"warnings": "警告",
+			"additional_information": "补充信息：",
+			"action_has_warnings": "此动作有警告，执行效果可能与预期不符。",
+			"action_has_errors": "此动作有错误，无法按预期执行。"
+		},
+		"preset": {
+			"ep_weights": "EP 权重",
+			"gear": "装备",
+			"talents": "天赋",
+			"rotation": "输出循环",
+			"encounter": "战斗场景",
+			"settings": "设置",
+			"description": "此预设会更改以下设置：",
+			"stat_weights": "属性权重",
+			"reforge_settings": "重铸设置",
+			"class_spec_options": "职业与专精选项",
+			"consumables": "消耗品",
+			"other_settings": "其他设置",
+			"buffs": "增益效果"
+		}
+	},
+	"sim": {
+		"title": "熊猫人之谜 · {{spec}}{{class}}模拟器",
+		"description": "《魔兽世界》熊猫人之谜怀旧服{{spec}}{{class}}战斗模拟。",
+		"basic_bis_disclaimer": "<p>预设配装仅供参考。最适合你的毕业装（BiS）取决于多种因素，建议通过模拟比较实际 DPS。</p><p>为了让团队合理分配装备，预设可能会略去竞争激烈且其他职业收益明显更高的物品。</p>",
+		"healing_sim_disclaimer": "*** 注意：治疗模拟仍在试验阶段 ***\n\n请谨慎解读所有结果。\n\n当前工具主要用于估算，尚不支持自定义承伤模式，因此无法准确模拟根据伤害实时调整的治疗循环。",
+		"notice_native_download": {
+			"title": "你知道吗？",
+			"message": "下载本地客户端可以显著加快模拟速度。",
+			"download_button": "下载"
+		},
+		"crash_modal": {
+			"title": "补充崩溃信息",
+			"header": "请将以下完整链接附在刚刚创建的问题报告中，以便排查。"
+		},
+		"unlaunched": {
+			"title": "暂不支持此专精的模拟。",
+			"contribute_message": "想参与开发？",
+			"discord_message": "欢迎加入我们的 Discord！",
+			"healing_message": "在找治疗模拟工具？",
+			"qe_live_message": "试试 QE Live！"
+		},
+		"notifications": {
+			"sim_cancelled": "已取消模拟。",
+			"simulation_failed": "模拟失败，已生成错误报告。",
+			"failed_to_file_report": "提交报告失败，请稍后重试："
+		},
+		"crash_report": {
+			"confirm_title": "模拟失败：",
+			"confirm_message": "点击“确定”提交崩溃报告",
+			"report_title": "崩溃报告"
+		}
+	},
+	"gear_tab": {
+		"title": "装备",
+		"gem_summary": {
+			"title": "宝石概览",
+			"reset_gems": "重置宝石"
+		},
+		"reforge_summary": {
+			"title": "重铸概览",
+			"reset_reforges": "重置重铸",
+			"copy_to_reforge_lite": "复制到 Reforge Lite"
+		},
+		"reforge_success": {
+			"title": "以下物品已更改：",
+			"removed_reforge": "已移除重铸",
+			"no_changes": "重铸未发生变化。",
+			"copy_to_reforge_lite": "复制到 Reforge Lite"
+		},
+		"gear_sets": {
+			"title": "配装方案",
+			"gear_set": "配装",
+			"gear_set_name": "配装名称",
+			"save_gear_set": "保存配装"
+		},
+		"gear_picker": {
+			"tabs": {
+				"items": "物品",
+				"random_suffix": "随机后缀",
+				"enchants": "附魔",
+				"tinkers": "工程改造",
+				"reforging": "重铸",
+				"upgrades": "升级",
+				"gem1": "宝石",
+				"gem2": "宝石",
+				"gem3": "宝石"
+			},
+			"remove_buttons": {
+				"remove_enchant": "移除附魔",
+				"remove_tinkers": "移除工程改造",
+				"remove_reforge": "移除重铸",
+				"remove_random_suffix": "移除随机后缀",
+				"remove_upgrade": "移除升级",
+				"remove_gem": "移除宝石"
+			},
+			"filters": {
+				"title": "筛选条件",
+				"general": "通用",
+				"min_ilvl": "最低装等",
+				"max_ilvl": "最高装等",
+				"faction_restrictions": "阵营限制",
+				"source": "来源",
+				"raids": "团队副本",
+				"faction_labels": {
+					"none": "无",
+					"alliance_only": "仅联盟",
+					"horde_only": "仅部落"
+				}
+			},
+			"quick_popovers": {
+				"favorite_gems": {
+					"title": "收藏的宝石",
+					"empty_message": "添加常用宝石。",
+					"open_gems": "打开宝石列表"
+				},
+				"favorite_enchants": {
+					"title": "收藏的附魔",
+					"empty_message": "添加常用附魔",
+					"open_enchants": "打开附魔列表"
+				}
+			},
+			"missing_gear_message": {
+				"title": "找不到装备时，请检查当前阶段和装备筛选条件。",
+				"description": "如果问题仍然存在，请保存数据，点击齿轮图标打开模拟器选项，再点击“恢复默认设置”。"
+			},
+			"cooldowns": {
+				"title": "冷却技能",
+				"tooltip": "指定技能使用时间（秒）。到达指定时间后会尽快使用技能。未指定时，会在技能就绪且时机合适时使用。<br><br>多个时间点用逗号分隔。最后一个时间点之后按默认逻辑使用。"
+			},
+			"ep_tooltip": "等效点数（EP）根据当前属性权重对物品属性加权求和，便于比较装备。由于没有考虑属性上限和非线性收益，EP 更高不一定意味着 DPS 更高。",
+			"filters_button": "筛选条件",
+			"unequip_item": "卸下物品",
+			"table_headers": {
+				"ilvl": "装等",
+				"item": "物品",
+				"source": "来源"
+			},
+			"show_ep": "显示 EP",
+			"armor_type": "护甲类型",
+			"weapon_type": "武器类型",
+			"weapon_speed": "武器速度",
+			"min_mh_speed": "主手最低速度",
+			"max_mh_speed": "主手最高速度",
+			"min_oh_speed": "副手最低速度",
+			"max_oh_speed": "副手最高速度",
+			"ranged_weapon_type": "远程武器类型",
+			"ranged_weapon_speed": "远程武器速度",
+			"min_ranged_speed": "远程最低速度",
+			"max_ranged_speed": "远程最高速度",
+			"reforge_text": "重铸：{{fromAmount}} {{fromStat}} → {{toAmount}} {{toStat}}"
+		},
+		"preset_configurations": {
+			"title": "预设配置",
+			"tooltip": "预设可同时应用配套的装备、天赋、输出循环和战斗场景。"
+		},
+		"upgrade_summary": {
+			"title": "剩余升级费用",
+			"upgrade_all_items": "升级所有物品",
+			"reset_upgrades": "重置升级"
+		}
+	},
+	"settings_tab": {
+		"title": "设置",
+		"raid_buffs": {
+			"title": "团队增益",
+			"tooltip": "由<strong>其他</strong>小队或团队成员提供的增益效果。",
+			"description": "假设所有选中的团队增益和减益均由其他成员提供。",
+			"misc": {
+				"label": "杂项",
+				"tooltip": "其他团队增益"
+			},
+			"stats": "属性",
+			"attack_power": "攻击强度",
+			"attack_speed": "攻击速度",
+			"spell_power": "法术强度",
+			"spell_haste": "法术急速",
+			"crit_percent": "暴击率",
+			"mastery": "精通",
+			"stamina": "耐力"
+		},
+		"external_damage_cooldowns": {
+			"title": "外部爆发技能",
+			"tooltip": "由<strong>其他</strong>小队或团队成员提供的主要输出增益技能。",
+			"bloodlust": "嗜血",
+			"skull_banner": "颅骨战旗",
+			"stormlash_totem": "风暴之鞭图腾",
+			"tricks_of_the_trade": "嫁祸诀窍",
+			"unholy_frenzy": "邪恶狂热",
+			"shattering_throw": "碎裂投掷"
+		},
+		"external_defensive_cooldowns": {
+			"title": "外部减伤技能",
+			"tooltip": "由<strong>其他</strong>小队或团队成员提供的主要减伤技能。",
+			"vigilance": "警戒",
+			"devotion_aura": "虔诚光环",
+			"pain_suppression": "痛苦压制",
+			"rallying_cry": "集结呐喊"
+		},
+		"debuffs": {
+			"title": "减益效果",
+			"tooltip": "由<strong>其他</strong>团队成员施加的减益效果。",
+			"armor_reduction": "护甲降低",
+			"phys_dmg_reduction": "物理伤害降低",
+			"cast_speed": "施法速度",
+			"phys_dmg": "物理伤害",
+			"spell_dmg": "法术伤害"
+		},
+		"other": {
+			"title": "其他",
+			"challenge_mode": {
+				"label": "挑战模式",
+				"tooltip": "启用挑战模式"
+			},
+			"input_delay": {
+				"label": "输入延迟",
+				"tooltip": "无法预先排入施法队列的动作（如等待资源或冷却结束）的最大延迟，单位为毫秒。部分 APL 条件也会使用此值，如“光环已生效（计入反应时间）”。大致等于反应时间与网络延迟之和。"
+			},
+			"channel_clip_delay": {
+				"label": "引导中断延迟",
+				"tooltip": "引导法术的延迟（毫秒）。公共冷却结束后，如果引导完成或被提前中断，由于无法预先安排下一个法术，会产生这段延迟。"
+			},
+			"in_front_of_target": {
+				"label": "站在目标正面",
+				"tooltip": "站在目标正面，攻击可能被格挡或招架。"
+			},
+			"distance_from_target": {
+				"label": "与目标的距离",
+				"tooltip": "与目标相距的码数，用于计算部分法术的飞行时间。"
+			},
+			"tank_assignment": {
+				"label": "坦克分工",
+				"tooltip": "决定由你承受哪些敌人的攻击。大部分敌人默认攻击主坦克，部分多目标预设例外。"
+			},
+			"incoming_hps": {
+				"label": "受到的每秒治疗量",
+				"tooltip": "每秒平均受到的治疗量，用于计算死亡概率。填 0 时默认为主目标基础 DPS 的 25%。"
+			},
+			"healing_cadence": {
+				"label": "治疗间隔",
+				"tooltip": "两次治疗之间的秒数。间隔较长时堆有效生命值更有利于降低死亡率，间隔较短时则更适合堆闪招。例如每秒治疗 1000 点，间隔 1 秒则每次治疗 1000 点，间隔 2 秒则每次治疗 2000 点。填 0 时根据首领伤害推算间隔及波动。"
+			},
+			"healing_cadence_variation": {
+				"label": "间隔波动 ±",
+				"tooltip": "治疗间隔的随机波动（秒）。间隔为 1 秒、波动为 0.5 秒时，实际间隔均匀分布在 0.5～1.5 秒。若波动为 2 秒，间隔落在 0～1 秒和 1～3 秒的概率各为 50%。单次治疗量随实际间隔调整，保持每秒治疗量不变。"
+			},
+			"absorb_frac": {
+				"label": "吸收比例（%）",
+				"tooltip": "每次治疗中转为吸收盾的比例。"
+			},
+			"burst_window": {
+				"label": "TMI 爆发窗口",
+				"tooltip": "用于计算 TMI 的爆发窗口（整数秒），默认 6 秒。比较时请使用相同窗口。填 0 关闭计算。"
+			},
+			"hp_percent_for_defensives": {
+				"label": "减伤技能生命值阈值（%）",
+				"tooltip": "生命值低于最大值的此百分比时才可使用减伤技能。填 0 取消限制。"
+			},
+			"pet_uptime": {
+				"label": "宠物存活时间（%）",
+				"tooltip": "宠物存活时间占整场战斗的百分比。"
+			},
+			"glaive_toss_chance": {
+				"label": "飞刃命中率（%）",
+				"tooltip": "飞刃命中次要目标的概率。"
+			},
+			"detonate_seed": {
+				"label": "施放时引爆种子",
+				"tooltip": "模拟团队伤害足以在施放时立即引爆腐蚀之种。"
+			},
+			"stance_snapshot": {
+				"label": "姿态快照",
+				"tooltip": "切换姿态的同时使用的技能仍享受原姿态的加成。"
+			},
+			"assume_bleed_active": {
+				"label": "假设目标始终流血",
+				"tooltip": "计算“撕碎和撕扯”时，始终视目标为流血状态。关闭后只计算自身的割裂、斜掠和割伤。"
+			},
+			"cannot_shred_target": {
+				"label": "无法撕碎目标",
+				"tooltip": "适用于不会招架或格挡、但仍无法使用撕碎的首领。此时可用此项代替“站在目标正面”。"
+			},
+			"okf_uptime": {
+				"label": "枭兽狂乱覆盖率（%）",
+				"tooltip": "枭兽狂乱持续时间占整场战斗的百分比。"
+			},
+			"sync_type": {
+				"label": "双持攻击同步",
+				"tooltip": "自动：按武器速度选择。无：不调整，适合速度不同的武器。完全同步：双手同时攻击，适合速度相同的武器。副手延迟：稍微推迟副手攻击，使其仍处于乱舞的 0.5 秒内置冷却窗口内。",
+				"values": {
+					"automatic": "自动",
+					"none": "无",
+					"perfect_sync": "完全同步",
+					"delayed_offhand": "副手延迟"
+				}
+			},
+			"show_1h_weapons": {
+				"label": "单手",
+				"tooltip": "显示单手武器"
+			},
+			"show_2h_weapons": {
+				"label": "双手",
+				"tooltip": "显示双手武器"
+			},
+			"show_matching_gems": {
+				"label": "匹配插槽",
+				"tooltip": "仅显示插槽颜色匹配的物品"
+			},
+			"show_ep_values": {
+				"label": "显示 EP",
+				"tooltip": "显示等效点数（EP）"
+			},
+			"phase_selector": {
+				"label": "阶段",
+				"tooltip": "按游戏阶段限制可选物品"
+			},
+			"enable_item_swap": {
+				"label": "允许换装",
+				"tooltip": "配置一套备用装备，供 APL 的<b>切换装备</b>动作使用。"
+			},
+			"item_swap": {
+				"label": "切换装备",
+				"tooltip": "与当前装备互换"
+			},
+			"assume_prepull_mastery_elixir": {
+				"label": "战前使用精通药剂",
+				"tooltip": "启用后假设在开战前使用精通药剂。"
+			},
+			"blessings": {
+				"title": "祝福",
+				"tooltip": "按优先级为各职责设置圣骑士祝福。团队至少有 1 名圣骑士时使用第一列，至少有 2 名时再使用第二列，以此类推。"
+			},
+			"shaman_disable_immolate": {
+				"label": "释放风怒期间禁用献祭",
+				"tooltip": "选用元素尊者并开启自动施放献祭时，玩家身上有释放狂风效果就暂停施放献祭。"
+			},
+			"shaman_disable_immolate_duration": {
+				"label": "延长禁用时间",
+				"tooltip": "释放狂风结束后继续禁用献祭的秒数。填 0 时仅在增益生效期间禁用。"
+			}
+		},
+		"consumables": {
+			"title": "消耗品",
+			"potions": {
+				"title": "药水",
+				"prepop": "战前药水",
+				"combat": "战斗药水"
+			},
+			"elixirs": {
+				"title": "药剂",
+				"separator": "或"
+			},
+			"food": {
+				"title": "食物"
+			},
+			"engineering": {
+				"title": "工程学",
+				"explosives": "爆炸物"
+			},
+			"pet": {
+				"title": "宠物"
+			}
+		},
+		"encounter": {
+			"title": "战斗场景",
+			"target_inputs": {
+				"label": "目标参数",
+				"frenzy_time": {
+					"label": "狂乱时间",
+					"tooltip": "到达此时间（秒）后停止换坦并激活首领的狂乱效果。"
+				},
+				"spiritual_grasp_frequency": {
+					"label": "灵魂之握频率",
+					"tooltip": "灵魂之握两次命中的平均间隔（秒），服从指数分布。"
+				},
+				"jalak_death_time": {
+					"label": "加拉克死亡时间",
+					"tooltip": "到达此时间（秒）后，战神加拉克死亡并触发赫利东的狂暴。若超过战斗时长，则全程由坦克拉住加拉克，不触发狂暴。"
+				},
+				"taunt_swap_for_triple_puncture": {
+					"label": "三重穿刺换坦",
+					"tooltip": "加拉克死亡时嘲讽换坦，之后每两次三重穿刺换坦一次，以免单个坦克层数过高。"
+				},
+				"movement_interval": {
+					"label": "移动间隔",
+					"tooltip": "玩家每隔多少秒移动一次"
+				},
+				"reaction_time": {
+					"label": "反应时间",
+					"tooltip": "移动前最多可等待当前施法完成的秒数"
+				},
+				"yards": {
+					"label": "移动码数",
+					"tooltip": "玩家移动的距离（码）"
+				},
+				"adds_respawn_time": {
+					"label": "小怪重生时间",
+					"tooltip": "上一波小怪死亡后到下一波出现的时间（秒）"
+				},
+				"adds_lifetime": {
+					"label": "小怪存活时间",
+					"tooltip": "小怪存活的秒数"
+				},
+				"adds_spawn_delay": {
+					"label": "小怪出现延迟",
+					"tooltip": "开战后到首波小怪出现的时间（秒）"
+				}
+			},
+			"duration": {
+				"label": "战斗时长",
+				"tooltip": "每轮模拟的战斗时长（秒）。"
+			},
+			"duration_variation": {
+				"label": "时长波动 ±",
+				"tooltip": "每轮战斗时长在设定范围内随机增减。例如时长 180 秒、波动 10 秒，实际时长为 170～190 秒。"
+			},
+			"execute_duration_20": {
+				"label": "20% 斩杀阶段占比（%）",
+				"tooltip": "目标生命值低于 20% 的时间占比，适用于战士的斩杀、法师的熔岩之怒等效果。"
+			},
+			"execute_duration_25": {
+				"label": "25% 斩杀阶段占比（%）",
+				"tooltip": "目标生命值低于 25% 的时间占比，适用于术士的吸取灵魂等效果。"
+			},
+			"execute_duration_35": {
+				"label": "35% 斩杀阶段占比（%）",
+				"tooltip": "目标生命值低于 35% 的时间占比，适用于死亡骑士的灵魂收割等效果。"
+			},
+			"execute_duration_45": {
+				"label": "45% 斩杀阶段占比（%）",
+				"tooltip": "目标生命值低于 45% 的时间占比，适用于穿戴 T15 输出四件套的死亡骑士的灵魂收割等效果。"
+			},
+			"duration_below_high_hp": {
+				"label": "非高血量阶段占比（%）",
+				"tooltip": "目标脱离高血量阶段的时间占比，适用于猎人的精确瞄准（低于 90%）或德鲁伊的掠食者攻击（低于 80%）等效果。"
+			},
+			"encounter_preset": {
+				"label": "战斗场景",
+				"tooltip": "选择预设战斗场景。"
+			},
+			"advanced": "高级",
+			"target": "目标",
+			"num_allies": {
+				"label": "友方人数",
+				"tooltip": "团队中的友方玩家数量。"
+			},
+			"min_base_damage": {
+				"label": "最低基础伤害",
+				"tooltip": "攻击强度为 0 时，自动攻击对 0 护甲玩家造成的最低伤害。"
+			},
+			"npc": {
+				"label": "NPC",
+				"tooltip": "选择预设 NPC 配置。"
+			},
+			"ai": {
+				"label": "AI",
+				"tooltip": "决定目标的技能循环。多数循环尚未实现。"
+			},
+			"level": "等级",
+			"mob_type": "生物类型",
+			"tanked_by": {
+				"label": "负责坦克",
+				"tooltip": "指定敌人攻击的团队成员。指定的坦克位置无人时，敌人不会攻击。"
+			},
+			"swing_speed": {
+				"label": "攻击间隔",
+				"tooltip": "自动攻击间隔（秒）。填 0 禁用自动攻击。"
+			},
+			"dual_wield": {
+				"label": "双持",
+				"tooltip": "分别使用两把武器攻击。"
+			},
+			"dual_wield_penalty": {
+				"label": "双持惩罚",
+				"tooltip": "双持时未命中率增加 19%。海加尔山、黑暗神殿和太阳之井的首领通常不受此惩罚，以防坦克堆叠免伤属性。"
+			},
+			"parry_haste": {
+				"label": "招架加速",
+				"tooltip": "敌人招架攻击后是否加快下一次攻击。"
+			},
+			"spell_school": {
+				"label": "法术系别",
+				"tooltip": "自动攻击造成的伤害类型。通常为物理，部分敌人会造成元素伤害。"
+			},
+			"damage_spread": {
+				"label": "伤害浮动",
+				"tooltip": "敌人攻击强度为 0 时，自动攻击最高伤害与最低伤害之间的浮动比例。"
+			},
+			"suppress_dodge": "压制躲闪",
+			"second_tank_index": "副坦克编号",
+			"disabled_at_start": "开战时禁用"
+		},
+		"player": {
+			"title": "玩家",
+			"race": "种族",
+			"profession_1": "专业 1",
+			"profession_2": "专业 2"
+		},
+		"saved_encounters": {
+			"title": "已保存的战斗场景",
+			"encounter": "战斗场景",
+			"encounter_name": "场景名称",
+			"save_encounter": "保存场景"
+		},
+		"saved_settings": {
+			"title": "已保存的设置",
+			"settings": "设置",
+			"settings_name": "设置名称",
+			"save_settings": "保存设置"
+		}
+	},
+	"talents_tab": {
+		"title": "天赋",
+		"copy_button": {
+			"label": "复制",
+			"tooltip": "复制天赋代码"
+		},
+		"reset_button": {
+			"tooltip": "重置天赋点"
+		},
+		"glyphs": {
+			"major": "大雕文",
+			"minor": "小雕文",
+			"modal": {
+				"title": "雕文"
+			},
+			"empty": "空"
+		},
+		"saved_talents": {
+			"title": "已保存的天赋",
+			"label": "天赋",
+			"name_label": "名称",
+			"save_button": "保存天赋",
+			"delete": {
+				"confirm": "确定删除天赋方案“{{name}}”吗？",
+				"tooltip": "删除已保存的天赋"
+			},
+			"alerts": {
+				"choose_name": "请为天赋方案命名。",
+				"name_exists": "天赋方案“{{name}}”已存在。"
+			}
+		}
+	},
+	"bulk_tab": {
+		"title": "批量模拟",
+		"title_badge": "新功能",
+		"description": "<span className=\"font-bold\">批量模拟</span>类似于 <a href=\"https://raidbots.com\" target=\"_blank\" rel=\"noopener noreferrer\">Raidbots.com</a> 的 <span className=\"font-bold\">Top Gear</span>，可以同时模拟多件物品以找出最佳配装。<br />此功能仍在<span className=\"text-brand\">内测</span>，欢迎反馈建议和问题！",
+		"download_native": "下载本地客户端可加快模拟。",
+		"tabs": {
+			"setup": "配置",
+			"results": "结果"
+		},
+		"actions": {
+			"import_bags": "从背包导入",
+			"import_favorites": "导入收藏",
+			"clear_items": "清空物品",
+			"simulate_batch": "开始批量模拟"
+		},
+		"search": {
+			"title": "搜索物品",
+			"name_label": "名称",
+			"clear_search": "清空搜索",
+			"min_ilvl": "最低装等",
+			"max_ilvl": "最高装等",
+			"no_results": "未找到结果。",
+			"showing_results": "共 {{total}} 条结果，显示其中 {{max}} 条。",
+			"item_added": "已将{{itemName}}加入批量模拟。",
+			"item_removed": "已从批量模拟移除{{itemName}}。",
+			"item_unique": "{{itemName}}为唯一物品，已添加。"
+		},
+		"settings": {
+			"combinations_count": "{{amount}} 种组合",
+			"combination_singular": "1 种组合",
+			"groups": {
+				"options": "批量模拟选项",
+				"frozen_slots": "锁定部位",
+				"reforge": "重铸设置",
+				"reforge_description": "批量模拟会按“推荐重铸”使用的设置重铸每套装备。"
+			},
+			"iterations": "模拟次数",
+			"inherit_upgrades": {
+				"label": "继承升级等级",
+				"tooltip": "开启时继承当前装备的升级等级，否则按未升级状态模拟。"
+			},
+			"use_legacy_bulk_sim": {
+				"label": "使用旧版单阶段模拟",
+				"tooltip": "默认分阶段模拟大量组合：先以较少次数筛选，再增加次数精筛，最后以较高次数比较入围配装。只有想全程使用高次数模拟时才需开启。"
+			},
+			"reforge_gems_locked": "批量模拟始终优化宝石，此处无法关闭。",
+			"required_set_bonuses": {
+				"label": "套装效果要求",
+				"none": "无要求",
+				"require_2p": "至少 2 件",
+				"require_4p": "至少 4 件",
+				"available_pieces": "（可用 {{count}} 件）"
+			},
+			"freeze_ring": {
+				"label": "锁定戒指栏",
+				"tooltip": "锁定一枚已装备的戒指，减少组合数量"
+			},
+			"freeze_trinket": {
+				"label": "锁定饰品栏",
+				"tooltip": "锁定一件已装备的饰品，减少组合数量"
+			},
+			"freeze_weapon": {
+				"label": "锁定武器栏",
+				"tooltip": "锁定已装备的主手或副手武器，减少组合数量"
+			},
+			"freeze_weapon_types": {
+				"mainhand_label": "锁定主手武器类型",
+				"offhand_label": "锁定副手武器类型",
+				"tooltip": "全部不选时，该部位允许任意武器类型。"
+			}
+		},
+		"progress": {
+			"building_candidate_gear_sets": "正在生成候选配装",
+			"restoring_reforges_from_cache": "正在从缓存恢复重铸方案",
+			"reforging_iteration_rounds": "正在重铸",
+			"baseline_round": "正在模拟基准配装",
+			"refining_rounds": "正在精筛",
+			"low_iteration_rounds": "正在进行低次数模拟",
+			"medium_iteration_rounds": "正在进行中等次数模拟",
+			"high_iteration_rounds": "正在进行高次数模拟",
+			"iterations_complete": "已完成 {{completed}} / {{total}}<br />次模拟",
+			"seconds_remaining": "预计还需 {{seconds}} 秒",
+			"time_remaining": "预计还需 {{time}}",
+			"finalist_iteration_rounds": "正在加赛比较入围配装"
+		},
+		"notifications": {
+			"bulk_sim_cancelled": "批量模拟已取消。",
+			"failed_to_remove_item": "移除物品失败，请反馈此问题。"
+		},
+		"warning": {
+			"iterations_limit": "模拟超过 {{limit}} 次可能耗时过长或无法运行。大批量模拟建议下载本地客户端。"
+		},
+		"picker": {
+			"no_items": "未选择物品。",
+			"remove_tooltip": "从批量模拟中移除此物品。",
+			"failed_update": "更新物品失败，请反馈此问题。",
+			"failed_remove": "移除物品失败，请反馈此问题。"
+		},
+		"results": {
+			"run_simulation": "运行模拟后查看结果",
+			"equip_button": "装备此套",
+			"gear_equipped": "已穿上批量模拟选出的装备！",
+			"current_gear": "当前装备",
+			"margin_of_error": "平均 DPS 的 95% 置信区间。差距小于此范围的配装在多次模拟中的排名可能变化。",
+			"tied_group": "统计上并列，同组排名可能随模拟变化"
+		},
+		"import_modal": {
+			"title": "导入背包物品",
+			"description_line1": "从游戏插件 WowSimsExporter 生成的 JSON 文件导入背包物品。",
+			"description_line2": "上传文件或在下方粘贴文本，再点击“导入”。"
+		}
+	},
+	"rotation_tab": {
+		"title": "输出循环",
+		"common": {
+			"rotation_type": {
+				"label": "类型",
+				"auto": "自动",
+				"simple": "简易",
+				"apl": "APL",
+				"single_target": "单目标",
+				"aoe": "群体",
+				"custom": "自定义"
+			}
+		},
+		"apl": {
+			"actionGroups": {
+				"attributes": {
+					"actions": "动作",
+					"name": "名称"
+				},
+				"header": "动作组",
+				"name": "动作组",
+				"newGroupName": "新建动作组",
+				"tooltips": {
+					"actions": "引用此组时按顺序执行组内动作。",
+					"name": "动作组名称，例如 careful_aim、cooldowns。",
+					"overview": "动作组可在动作优先级列表（APL）中引用，方便整理和复用常用动作序列。组内动作从上到下依次执行。"
+				}
+			},
+			"floatingActionBar": {
+				"new": "新建{{itemName}}",
+				"reset": "重置 APL"
+			},
+			"nameModal": {
+				"create": "创建",
+				"nameConflict": "已存在同名项目。",
+				"extract": "提取",
+				"rename": "重命名{{itemName}}",
+				"renameConfirm": "重命名"
+			},
+			"prePullActions": {
+				"header": "战前动作列表",
+				"name": "战前动作",
+				"tooltips": {
+					"overview": "开战前执行的动作，如施加增益或使用药水。"
+				}
+			},
+			"priorityList": {
+				"header": "动作优先级列表（APL）",
+				"name": "动作",
+				"tooltips": {
+					"overview": "战斗中，模拟器会从上到下按优先级依次检查列表，执行第一个符合条件的动作。"
+				}
+			},
+			"tabs": {
+				"actionGroups": "动作组",
+				"priorityList": "优先级列表",
+				"variables": "变量"
+			},
+			"variables": {
+				"attributes": {
+					"name": "名称",
+					"nameTooltip": "变量名，例如 my_dot_remains、boss_health_pct",
+					"value": "值",
+					"valueTooltip": "此变量对应的表达式。"
+				},
+				"enterVariableName": "输入变量名：",
+				"extractToVariable": "提取为 APL 变量",
+				"header": "变量",
+				"name": "变量",
+				"newVariableName": "新建变量",
+				"tooltips": {
+					"name": "变量名，例如 my_dot_remains、boss_health_pct",
+					"overview": "变量可以保存复杂条件，供 APL 引用，适合表示冷却计时、资源量等战斗中的动态值。",
+					"value": "此变量对应的表达式。"
+				}
+			},
+			"variablePlaceholder": {
+				"name": "占位符",
+				"nameLabel": "占位符名称"
+			},
+			"prepull_actions": {
+				"title": "战前动作",
+				"tooltip": "开战前要执行的动作。",
+				"item_label": "战前动作",
+				"do_at": {
+					"label": "执行时间",
+					"tooltip": "相对开战时刻的时间。请使用负值，例如 -1s 或 -2500ms。"
+				},
+				"new_action": "新建动作"
+			},
+			"priority_list": {
+				"title": "优先级列表",
+				"tooltip": "每次决策时，模拟器执行列表中第一个符合条件的动作。",
+				"item_label": "动作",
+				"if_label": "条件：",
+				"new_action": "新建动作"
+			},
+			"actions": {
+				"cast": {
+					"label": "施放",
+					"tooltip": "资源、技能冷却和公共冷却等条件均满足时施放法术。"
+				},
+				"cancel_cast": {
+					"label": "取消施法",
+					"tooltip": "取消当前施法。仅在读条期间检查，需在模拟核心的触发器中添加 ReactToEvent。"
+				},
+				"cast_at_player": {
+					"label": "对玩家施放",
+					"tooltip": "资源、技能冷却和公共冷却等条件均满足时施放友方法术。"
+				},
+				"multi_dot": {
+					"label": "多目标持续伤害",
+					"tooltip": "施放指定法术，在多个目标上维持持续伤害（DoT）。",
+					"max_dots": {
+						"label": "最多 DoT 数",
+						"tooltip": "同时维持的 DoT 数量上限。"
+					},
+					"overlap": {
+						"label": "提前刷新时间",
+						"tooltip": "DoT 到期前允许刷新的最长提前时间。"
+					}
+				},
+				"strict_multi_dot": {
+					"label": "严格多目标持续伤害",
+					"tooltip": "施放指定法术在多个目标上维持 DoT，仅刷新即将到期的效果。",
+					"max_dots": {
+						"label": "最多 DoT 数",
+						"tooltip": "同时维持的 DoT 数量上限。"
+					},
+					"overlap": {
+						"label": "提前刷新时间",
+						"tooltip": "DoT 到期前允许刷新的最长提前时间。"
+					}
+				},
+				"multi_shield": {
+					"label": "多目标护盾",
+					"tooltip": "施放指定法术，在多个目标上维持护盾。",
+					"max_shields": {
+						"label": "最多护盾数",
+						"tooltip": "同时维持的护盾数量上限。"
+					},
+					"overlap": {
+						"label": "提前刷新时间",
+						"tooltip": "护盾到期前允许刷新的最长提前时间。"
+					}
+				},
+				"channel": {
+					"label": "引导",
+					"tooltip": "条件允许时引导法术。",
+					"full_description": "<p>引导可以中断。若<b>中断条件</b>为空，此动作等同于<b>施放</b>。</p><p>同时满足以下条件时会中断引导：</p><ul><li>刚产生一次引导效果，或引导期间公共冷却刚结束</li><li><b>中断条件</b>为<b>真</b></li><li>APL 中有其他动作可立即执行（仅可排队的法术不算），或将重新引导本法术（需勾选<b>重新施放</b>）</li></ul><p>若只想允许其他动作中断引导，将<b>中断条件</b>设为<b>真</b>即可。</p>",
+					"interrupt_if": {
+						"label": "中断条件",
+						"tooltip": "条件为真时中断引导。"
+					},
+					"recast": {
+						"label": "重新施放",
+						"tooltip": "勾选后，中断引导会重新施放此法术。"
+					}
+				},
+				"cast_all_stat_buff_cooldowns": {
+					"label": "施放所有属性增益技能",
+					"tooltip": "施放所有可用的属性增益技能。",
+					"full_description": "<ul><li>跳过优先级列表中其他动作已控制的技能。</li><li>默认在技能就绪后立即施放。放入序列时，必须等指定类型的所有增益技能都就绪才会执行。</li></ul>"
+				},
+				"autocast_other_cooldowns": {
+					"label": "自动施放其他冷却技能",
+					"tooltip": "自动使用其他已就绪的冷却技能。",
+					"full_description": "<ul><li>跳过优先级列表中其他动作已控制的技能。</li><li>通常在就绪后立即使用，也会进行基本判断，例如法力快满时不用回蓝技能。</li></ul>"
+				},
+				"wait": {
+					"label": "等待",
+					"tooltip": "等待指定时长。"
+				},
+				"wait_until": {
+					"label": "等待条件",
+					"tooltip": "等到指定条件为真。"
+				},
+				"scheduled_action": {
+					"label": "定时动作",
+					"tooltip": "在预定时间执行动作。",
+					"do_at": {
+						"label": "执行时间",
+						"tooltip": "用逗号分隔时间点，每个时间点执行一次内部动作。"
+					}
+				},
+				"do_at": {
+					"label": "执行时间",
+					"tooltip": "在指定时间执行动作。"
+				},
+				"sequence": {
+					"label": "序列",
+					"tooltip": "按指定顺序执行的一组子动作。",
+					"full_description": "<p>每次执行一个子动作后，系统会从整个优先级列表的开头重新检查。下次轮到此序列时才执行下一个子动作。</p><p>全部执行完毕后，序列不会自动重置，后续会跳过此序列。如需重用，请执行<b>重置序列</b>。</p>"
+				},
+				"reset_sequence": {
+					"label": "重置序列",
+					"tooltip": "下次执行时从第一个子动作重新开始。",
+					"full_description": "<p>通过<b>名称</b>指定要重置的序列，必须与目标序列的非空<b>名称</b>一致。</p>"
+				},
+				"strict_sequence": {
+					"label": "严格序列",
+					"tooltip": "所有子动作连续执行，完成后自动重置。",
+					"full_description": "<p>所有子动作都就绪后才能启动严格序列。</p>"
+				},
+				"change_target": {
+					"label": "切换目标",
+					"tooltip": "设置当前目标，自动攻击和多数法术默认以它为目标。"
+				},
+				"activate_aura": {
+					"label": "激活光环",
+					"tooltip": "激活一个光环"
+				},
+				"activate_aura_with_stacks": {
+					"label": "按层数激活光环",
+					"tooltip": "以给定层数激活指定光环。",
+					"stacks": "层数",
+					"stacks_tooltip": "光环初始层数。"
+				},
+				"activate_all_stat_buff_proc_auras": {
+					"label": "激活所有属性增益触发光环",
+					"tooltip": "激活指定配装中能提升所选属性的所有物品和附魔触发光环。"
+				},
+				"cancel_aura": {
+					"label": "取消光环",
+					"tooltip": "移除光环，等同于 /cancelaura。"
+				},
+				"trigger_icd": {
+					"label": "触发内置冷却",
+					"tooltip": "触发指定的内置冷却。"
+				},
+				"damage_amplification": {
+					"label": "伤害增幅",
+					"tooltip": "将伤害倍率乘以指定百分比。",
+					"amount": {
+						"label": "百分比"
+					}
+				},
+				"item_swap": {
+					"label": "切换装备",
+					"tooltip": "换上设置中指定的备用装备。"
+				},
+				"move": {
+					"label": "移动",
+					"tooltip": "开始移动到与目标相距指定距离的位置。",
+					"to_range": "目标距离",
+					"to_range_tooltip": "希望与目标保持的距离。",
+					"move_duration": "移动时长",
+					"duration": "战斗时长",
+					"duration_tooltip": "角色应移动的时间。",
+					"move_duration_tooltip": "角色持续移动指定时长。"
+				},
+				"custom_rotation": {
+					"label": "自定义循环",
+					"tooltip": "仅限内部使用"
+				},
+				"optimal_rotation_action": {
+					"label": "最优循环动作",
+					"tooltip": "执行内置的野性德鲁伊优化输出循环。",
+					"wrath_weave": {
+						"label": "穿插愤怒",
+						"tooltip": "在野性之心爆发期间尽可能施放愤怒。未选择该天赋时忽略。"
+					}
+				},
+				"guardian_hotw_dps_rotation": {
+					"label": "野性之心输出循环",
+					"tooltip": "执行内置的野性之心优化输出循环。"
+				},
+				"warlock_next_exhale_target": {
+					"label": "选择下一个呼出目标",
+					"tooltip": "选择下一个有效的呼出目标。若尚未吸入或当前目标并非吸入目标，则不切换。"
+				}
+			},
+			"values": {
+				"item_label": "值",
+				"no_condition": "无条件",
+				"none": "<无>",
+				"const": {
+					"label": "常量",
+					"tooltip": "固定数值",
+					"full_description": "<p>示例：<ul><li><b>数字：</b>123、0.5、-10</li><li><b>时间：</b>100ms、5s、3m</li><li><b>百分比：</b>30%</li></ul></p>"
+				},
+				"compare": {
+					"label": "比较",
+					"tooltip": "使用指定运算符比较两个值"
+				},
+				"math": {
+					"label": "数学运算",
+					"tooltip": "对两个值进行数学运算"
+				},
+				"max": {
+					"label": "最大值",
+					"tooltip": "取列表中的最大值"
+				},
+				"min": {
+					"label": "最小值",
+					"tooltip": "取列表中的最小值"
+				},
+				"all_of": {
+					"label": "全部满足",
+					"tooltip": "所有条件均为真时返回真"
+				},
+				"any_of": {
+					"label": "任一满足",
+					"tooltip": "任意条件为真时返回真"
+				},
+				"not": {
+					"label": "取反",
+					"tooltip": "条件为假时返回真"
+				},
+				"current_time": {
+					"label": "当前时间",
+					"tooltip": "当前战斗时间（秒）"
+				},
+				"current_time_percent": {
+					"label": "已用时间占比",
+					"tooltip": "已用时间占战斗总时长的百分比"
+				},
+				"remaining_time": {
+					"label": "剩余时间",
+					"tooltip": "剩余战斗时间（秒）"
+				},
+				"remaining_time_percent": {
+					"label": "剩余时间占比",
+					"tooltip": "剩余时间占战斗总时长的百分比"
+				},
+				"is_execute_phase": {
+					"label": "处于斩杀阶段",
+					"tooltip": "目标生命值低于斩杀阈值时返回真"
+				},
+				"num_targets": {
+					"label": "目标数量",
+					"tooltip": "战斗中的目标总数"
+				},
+				"spell_is_casting": {
+					"label": "正在施法",
+					"tooltip": "正在施放指定法术时返回真"
+				},
+				"spell_time_to_ready": {
+					"label": "法术就绪倒计时",
+					"tooltip": "距离法术就绪的时间"
+				},
+				"in_front_of_target": {
+					"label": "站在目标正面",
+					"tooltip": "位于目标正面时返回真"
+				},
+				"boss_cast": {
+					"label": "首领施法",
+					"tooltip": "首领正在施放指定法术时返回真"
+				},
+				"boss_cast_time_to_ready": {
+					"label": "首领法术就绪倒计时",
+					"tooltip": "距离首领法术就绪的时间"
+				},
+				"boss_current_target": {
+					"label": "正在扛怪",
+					"tooltip": "玩家正在承受敌人攻击时返回真"
+				},
+				"boss_spell_known": {
+					"label": "首领拥有法术",
+					"tooltip": "目标拥有指定法术时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"boss_spell_cast_time_remaining": {
+					"label": "首领剩余施法时间",
+					"tooltip": "首领当前施放指定法术的剩余时间，未施放时返回 0。"
+				},
+				"unit_is_moving": {
+					"label": "单位正在移动",
+					"tooltip": "单位移动时返回真"
+				},
+				"distance_to_unit": {
+					"label": "与单位的距离",
+					"tooltip": "到指定单位的距离"
+				},
+				"current_health": {
+					"label": "当前生命值",
+					"tooltip": "单位当前的生命值"
+				},
+				"current_health_percent": {
+					"label": "当前生命值百分比",
+					"tooltip": "当前生命值占最大生命值的百分比"
+				},
+				"max_health": {
+					"label": "最大生命值",
+					"tooltip": "单位的最大生命值"
+				},
+				"current_mana": {
+					"label": "当前法力值",
+					"tooltip": "当前可用的法力值。"
+				},
+				"current_mana_percent": {
+					"label": "当前法力值（%）",
+					"tooltip": "当前可用法力值的百分比。"
+				},
+				"current_rage": {
+					"label": "当前怒气",
+					"tooltip": "当前可用的怒气。"
+				},
+				"max_rage": {
+					"label": "怒气上限",
+					"tooltip": "可用怒气的最大值。"
+				},
+				"current_focus": {
+					"label": "当前集中值",
+					"tooltip": "当前可用的集中值。"
+				},
+				"max_focus": {
+					"label": "集中值上限",
+					"tooltip": "可用集中值的最大值。"
+				},
+				"focus_regen_per_second": {
+					"label": "每秒集中值回复",
+					"tooltip": "每秒回复的集中值。"
+				},
+				"estimated_time_to_target_focus": {
+					"label": "达到目标集中值的预计时间",
+					"tooltip": "预计还需多久达到目标集中值，已达到时返回 0。"
+				},
+				"current_energy": {
+					"label": "当前能量",
+					"tooltip": "当前可用的能量。"
+				},
+				"max_energy": {
+					"label": "能量上限",
+					"tooltip": "可用能量的最大值。"
+				},
+				"energy_regen_per_second": {
+					"label": "每秒能量回复",
+					"tooltip": "每秒回复的能量。"
+				},
+				"estimated_time_to_target_energy": {
+					"label": "达到目标能量的预计时间",
+					"tooltip": "预计还需多久达到目标能量，已达到时返回 0。"
+				},
+				"current_combo_points": {
+					"label": "当前连击点",
+					"tooltip": "当前可用的连击点。"
+				},
+				"max_combo_points": {
+					"label": "连击点上限",
+					"tooltip": "可用连击点的最大值。"
+				},
+				"current_chi": {
+					"label": "当前真气",
+					"tooltip": "当前可用的真气。"
+				},
+				"max_chi": {
+					"label": "真气上限",
+					"tooltip": "可用真气的最大值。"
+				},
+				"current_runic_power": {
+					"label": "当前符文能量",
+					"tooltip": "当前可用的符文能量。"
+				},
+				"max_runic_power": {
+					"label": "符文能量上限",
+					"tooltip": "可用符文能量的最大值。"
+				},
+				"solar_energy": {
+					"label": "日能",
+					"tooltip": "当前可用的日能。"
+				},
+				"lunar_energy": {
+					"label": "月能",
+					"tooltip": "当前可用的月能。"
+				},
+				"current_eclipse_phase": {
+					"label": "当前日月之蚀阶段",
+					"tooltip": "德鲁伊当前所处的日月之蚀阶段。"
+				},
+				"generic_resource": {
+					"label": "{GENERIC_RESOURCE}",
+					"tooltip": "当前可用的{GENERIC_RESOURCE}。"
+				},
+				"num_runes": {
+					"label": "符文数量",
+					"tooltip": "指定类型的可用符文数，含死亡符文。"
+				},
+				"num_non_death_runes": {
+					"label": "非死亡符文数量",
+					"tooltip": "指定类型的可用符文数，不含死亡符文。"
+				},
+				"rune_is_ready": {
+					"label": "符文已就绪",
+					"tooltip": "指定栏位的符文当前是否可用。"
+				},
+				"rune_is_death": {
+					"label": "是否为死亡符文",
+					"tooltip": "指定栏位的符文是否已转化为死亡符文。"
+				},
+				"rune_cooldown": {
+					"label": "符文冷却",
+					"tooltip": "指定类型符文的就绪倒计时。<br><b>注意：</b>已有可用符文时返回 0。"
+				},
+				"next_rune_cooldown": {
+					"label": "下一枚符文冷却",
+					"tooltip": "指定类型第二枚符文的就绪倒计时。<br><b>注意：</b>已有两枚可用时返回 0。"
+				},
+				"rune_slot_cooldown": {
+					"label": "符文栏位冷却",
+					"tooltip": "指定栏位符文的就绪倒计时。<br><b>注意：</b>已就绪时返回 0。"
+				},
+				"full_rune_cooldown": {
+					"label": "符文完整冷却",
+					"tooltip": "现在消耗一枚符文后重新充能所需的时间。"
+				},
+				"gcd_is_ready": {
+					"label": "公共冷却已结束",
+					"tooltip": "公共冷却结束时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"gcd_time_to_ready": {
+					"label": "公共冷却倒计时",
+					"tooltip": "公共冷却剩余时间，已就绪时返回 <b>0</b>。"
+				},
+				"time_to_next_auto": {
+					"label": "下次自动攻击倒计时",
+					"tooltip": "距离下一次主手或副手近战攻击的时间，未开启自动攻击时返回 <b>0</b>。"
+				},
+				"remaining_cast_time": {
+					"label": "剩余施法时间",
+					"tooltip": "距离当前施法完成的时间。"
+				},
+				"spell_known": {
+					"label": "已学会法术",
+					"tooltip": "已学会此法术时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"current_cost": {
+					"label": "当前消耗",
+					"tooltip": "返回法术当前的资源消耗。"
+				},
+				"can_cast": {
+					"label": "可施放",
+					"tooltip": "满足所有施法要求时返回<b>真</b>，否则返回<b>假</b>。",
+					"full_description": "<p><b>施放法术</b>动作会自动检查此条件，无需重复设置。</p>"
+				},
+				"is_ready": {
+					"label": "已就绪",
+					"tooltip": "法术冷却完毕时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"time_to_ready": {
+					"label": "就绪倒计时",
+					"tooltip": "法术剩余冷却时间，已就绪时返回 <b>0</b>。"
+				},
+				"cast_time": {
+					"label": "施法时间",
+					"tooltip": "计入急速和其他施法时间修正后的施法时长。"
+				},
+				"travel_time": {
+					"label": "飞行时间",
+					"tooltip": "法术飞抵目标所需的时间。"
+				},
+				"cpm": {
+					"label": "每分钟施放次数",
+					"tooltip": "本轮模拟至今该法术每分钟的平均施放次数。"
+				},
+				"is_casting": {
+					"label": "正在施放",
+					"tooltip": "正在施放该法术时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"is_channeling": {
+					"label": "正在引导",
+					"tooltip": "正在引导该法术时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"channeled_ticks": {
+					"label": "已引导跳数",
+					"tooltip": "本次引导已完成的跳数，未引导时返回 <b>0</b>。"
+				},
+				"number_of_charges": {
+					"label": "充能次数",
+					"tooltip": "法术当前可用的充能次数。"
+				},
+				"time_to_next_charge": {
+					"label": "下次充能倒计时",
+					"tooltip": "距离下一次充能完成的时间，已充满时返回 0。"
+				},
+				"gcd_hasted_duration": {
+					"label": "急速修正后的公共冷却",
+					"tooltip": "当前急速下施放法术触发的公共冷却时长。"
+				},
+				"full_cooldown": {
+					"label": "完整冷却时间",
+					"tooltip": "法术的完整冷却时长。"
+				},
+				"channel_clip_delay": {
+					"label": "引导中断延迟",
+					"tooltip": "设置中指定的<b>引导中断延迟</b>。"
+				},
+				"input_delay": {
+					"label": "输入延迟",
+					"tooltip": "设置中指定的<b>输入延迟</b>。"
+				},
+				"spell_in_flight": {
+					"label": "法术飞行中",
+					"tooltip": "法术正在飞行时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"aura_known": {
+					"label": "拥有光环",
+					"tooltip": "已知该光环时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"aura_active": {
+					"label": "光环已生效",
+					"tooltip": "光环已生效且持续时间达到设置中的玩家反应时间时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"aura_active_with_reaction_time": {
+					"label": "[已弃用] 光环已生效（计入反应时间）",
+					"tooltip": "所有光环检查均已计入反应时间，请使用<b>光环已生效</b>。"
+				},
+				"aura_inactive": {
+					"label": "光环未生效",
+					"tooltip": "光环未生效且该状态持续时间达到设置中的玩家反应时间时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"aura_inactive_with_reaction_time": {
+					"label": "[已弃用] 光环未生效（计入反应时间）",
+					"tooltip": "所有光环检查均已计入反应时间，请使用<b>光环未生效</b>。"
+				},
+				"aura_remaining_time": {
+					"label": "光环剩余时间",
+					"tooltip": "光环到期前的剩余时间，未生效时返回 0。"
+				},
+				"aura_num_stacks": {
+					"label": "光环层数",
+					"tooltip": "光环当前叠加的层数。"
+				},
+				"aura_should_refresh": {
+					"label": "需要刷新光环",
+					"tooltip": "是否需要刷新光环，例如维持减益效果。",
+					"full_description": "<p>此条件同时检查同一单位上提供同类减益的其他光环，包括其他团队成员施加的光环。</p><p>例如，目标已有破甲效果时，“需要刷新减益（破甲攻击）”会返回<b>假</b>。</p>"
+				},
+				"all_trinket_stat_procs_active": {
+					"label": "所有物品触发增益均已生效",
+					"tooltip": "提升指定属性的物品和附魔触发效果全部生效时返回<b>真</b>，否则返回<b>假</b>。",
+					"full_description": "<p>可叠加的增益还必须达到最大层数。</p>"
+				},
+				"any_trinket_stat_procs_active": {
+					"label": "任一物品触发增益已生效",
+					"tooltip": "任一提升指定属性的物品或附魔触发效果生效时返回<b>真</b>，否则返回<b>假</b>。",
+					"full_description": "<p>可叠加的增益还必须达到最大层数。</p>"
+				},
+				"any_trinket_stat_procs_available": {
+					"label": "任一物品增益可触发",
+					"tooltip": "任一提升指定属性的物品或附魔效果未生效且内置冷却已结束时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"trinket_procs_min_remaining_time": {
+					"label": "物品触发效果最短剩余时间",
+					"tooltip": "提升指定属性的物品和附魔中，已生效增益的最短剩余时间。均未生效时返回无穷大。"
+				},
+				"trinket_procs_max_remaining_icd": {
+					"label": "物品触发效果最长剩余内置冷却",
+					"tooltip": "提升指定属性的物品和附魔中，未生效增益的最长剩余内置冷却。均已生效时返回 0。"
+				},
+				"num_equipped_stat_proc_trinkets": {
+					"label": "已装备的属性触发效果数",
+					"tooltip": "当前装备和附魔中可被动触发指定属性增益的效果数量。"
+				},
+				"num_stat_buff_cooldowns": {
+					"label": "属性增益技能数",
+					"tooltip": "已注册的主要冷却技能中，施放后能提升指定属性的技能数量。",
+					"full_description": "<p>统计包含手动施放的技能，以及由“施放所有属性增益技能”和“自动施放其他冷却技能”控制的技能。</p>"
+				},
+				"any_stat_buff_cooldowns_active": {
+					"label": "任一属性增益技能已生效",
+					"tooltip": "任一提升指定属性的主要冷却技能生效时返回<b>真</b>，否则返回<b>假</b>。",
+					"full_description": "<p>可叠加的增益还需在技能施放后达到最大层数。</p><p>同时检查手动施放的技能及由“施放所有属性增益技能”和“自动施放其他冷却技能”控制的技能。</p>"
+				},
+				"any_stat_buff_cooldowns_min_duration": {
+					"label": "属性增益技能最短剩余时间",
+					"tooltip": "提升指定属性的主要冷却技能中，已生效增益的最短剩余时间。均未生效时返回无穷大。"
+				},
+				"dot_is_active": {
+					"label": "DoT 已生效",
+					"tooltip": "指定 DoT 正在造成伤害时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"dot_is_active_on_all_targets": {
+					"label": "所有目标的 DoT 均已生效",
+					"tooltip": "指定 DoT 在所有目标上生效时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"dot_remaining_time": {
+					"label": "DoT 剩余时间",
+					"tooltip": "距离此 DoT 最后一跳的时间，未生效时返回 0。"
+				},
+				"dot_lowest_remaining_time": {
+					"label": "DoT 最短剩余时间",
+					"tooltip": "所有目标中此 DoT 距离最后一跳的最短时间，未生效时返回 0。"
+				},
+				"dot_tick_frequency": {
+					"label": "DoT 跳动间隔",
+					"tooltip": "相邻两跳之间的时间。"
+				},
+				"dot_time_to_next_tick": {
+					"label": "DoT 下一跳倒计时",
+					"tooltip": "距离此 DoT 下一跳的时间。"
+				},
+				"dot_percent_increase": {
+					"label": "DoT 伤害提升（%）",
+					"tooltip": "重新施加 DoT 后相对原有 DoT 的提升幅度。"
+				},
+				"sequence_is_complete": {
+					"label": "序列已完成",
+					"tooltip": "序列中没有待执行的子动作时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"sequence_is_ready": {
+					"label": "序列已就绪",
+					"tooltip": "序列中的下一个子动作可执行时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"sequence_time_to_ready": {
+					"label": "序列就绪倒计时",
+					"tooltip": "序列中下一个子动作就绪前的剩余时间。"
+				},
+				"totem_remaining_time": {
+					"label": "图腾剩余时间",
+					"tooltip": "图腾消失前的剩余时间。"
+				},
+				"shaman_fire_elemental_duration": {
+					"label": "火元素总时长",
+					"tooltip": "火元素图腾的总持续时间。"
+				},
+				"cat_excess_energy": {
+					"label": "富余能量",
+					"tooltip": "扣除维持 DoT 所需能量后的可用能量。"
+				},
+				"cat_new_savage_roar_duration": {
+					"label": "新野蛮咆哮时长",
+					"tooltip": "按当前连击点计算野蛮咆哮的持续时间。"
+				},
+				"warlock_hand_of_guldan_in_flight": {
+					"label": "古尔丹之手飞行中",
+					"tooltip": "古尔丹之手尚未击中目标时返回<b>真</b>。"
+				},
+				"warlock_haunt_in_flight": {
+					"label": "[已弃用] 鬼影缠身飞行中",
+					"tooltip": "鬼影缠身正在飞行时返回<b>真</b>。"
+				},
+				"affliction_current_snapshot": {
+					"label": "现有快照原始增幅（%）",
+					"tooltip": "当前快照相对基准的提升幅度，忽略急速和暴击。建议熟悉其机制后再使用。"
+				},
+				"affliction_exhale_window": {
+					"label": "呼出窗口",
+					"tooltip": "为呼出已吸入的 DoT 预留的时间。"
+				},
+				"mage_current_combustion_dot_estimate": {
+					"label": "燃烧持续伤害",
+					"tooltip": "估算当前燃烧的持续伤害。"
+				},
+				"brewmaster_monk_current_stagger_percent": {
+					"label": "当前醉拳（%）",
+					"tooltip": "当前醉拳伤害百分比。"
+				},
+				"protection_paladin_damage_taken_last_global": {
+					"label": "上个公共冷却内承伤",
+					"tooltip": "过去 1.5 秒受到的伤害。"
+				},
+				"aura_remaining_icd": {
+					"label": "光环剩余内置冷却",
+					"tooltip": "光环内置冷却结束前的剩余时间，已就绪时返回 0。"
+				},
+				"aura_icd_is_ready": {
+					"label": "光环内置冷却已就绪",
+					"tooltip": "光环内置冷却已结束，或刚进入冷却且仍在玩家反应时间内时返回<b>真</b>，否则返回<b>假</b>。"
+				},
+				"aura_icd_is_ready_with_reaction_time": {
+					"label": "[已弃用] 光环内置冷却已就绪（计入反应时间）",
+					"tooltip": "所有光环检查均已计入反应时间，请使用<b>光环内置冷却已就绪</b>。"
+				},
+				"overlap": {
+					"label": "提前刷新时间",
+					"tooltip": "光环到期前允许刷新的最长提前时间。"
+				}
+			},
+			"operators": {
+				"equals": "==",
+				"not_equals": "!=",
+				"greater_than_or_equal": ">=",
+				"greater_than": ">",
+				"less_than_or_equal": "<=",
+				"less_than": "<",
+				"add": "+",
+				"subtract": "-",
+				"multiply": "*",
+				"divide": "/"
+			},
+			"execute_phases": {
+				"e20": "20%",
+				"e25": "25%",
+				"e35": "35%",
+				"e45": "45%",
+				"e90": "90%"
+			},
+			"totem_types": {
+				"earth": "大地",
+				"air": "空气",
+				"fire": "火焰",
+				"water": "水"
+			},
+			"submenus": {
+				"logic": "逻辑",
+				"encounter": "战斗场景",
+				"boss": "首领",
+				"unit": "单位",
+				"resources": "资源",
+				"gcd": "公共冷却",
+				"auto": "自动",
+				"spell": "法术",
+				"aura": "光环",
+				"aura_sets": "光环组",
+				"dot": "DoT",
+				"sequence": "序列",
+				"casting": "施法",
+				"timing": "时机",
+				"sequences": "序列",
+				"misc": "杂项",
+				"feral_druid": "野性德鲁伊",
+				"guardian_druid": "守护德鲁伊",
+				"shaman": "萨满祭司",
+				"warlock": "术士",
+				"mage": "法师",
+				"tank": "坦克",
+				"health": "生命值",
+				"mana": "法力值",
+				"rage": "怒气",
+				"focus": "集中值",
+				"energy": "能量",
+				"combo_points": "连击点",
+				"chi": "真气",
+				"runic_power": "符文能量",
+				"eclipse": "日月之蚀",
+				"runes": "符文",
+				"cooldowns": "冷却技能",
+				"non_combat_potions": "合剂与药剂",
+				"placeholders": "占位符"
+			},
+			"item_swap_sets": {
+				"main": "主装备",
+				"swapped": "备用装备"
+			},
+			"helpers": {
+				"action_id_sets": {
+					"auras": "光环",
+					"stackable_auras": "光环",
+					"icd_auras": "光环",
+					"exclusive_effect_auras": "光环",
+					"spells": "法术",
+					"castable_spells": "法术",
+					"channel_spells": "引导法术",
+					"dot_spells": "持续伤害法术",
+					"castable_dot_spells": "持续伤害法术",
+					"shield_spells": "护盾法术",
+					"non_instant_spells": "非瞬发法术",
+					"friendly_spells": "友方法术",
+					"expected_dot_spells": "持续伤害法术",
+					"spells_with_travelTime": "法术"
+				},
+				"field_configs": {
+					"type": "类型",
+					"strategy": "策略",
+					"buff_type": "增益类型",
+					"min_icd": "最短内置冷却",
+					"min_icd_tooltip": "非零时排除没有内置冷却或内置冷却短于指定秒数的触发效果。适合判断快照时机，因为短冷却的效果通常较弱。",
+					"include_reaction_time": "计入反应时间",
+					"include_reaction_time_tooltip": "勾选后使用设置中的反应时间。",
+					"use_base_value": "使用基础值",
+					"use_base_value_tooltip": "勾选后将当前 DoT 与开战时的基础值比较。",
+					"variable_assignment_tooltip": "赋给变量“{{variableName}}”的值",
+					"amplification_type": "增幅类型"
+				},
+				"eclipse_types": {
+					"lunar": "月蚀",
+					"solar": "日蚀",
+					"neutral": "中性"
+				},
+				"rune_types": {
+					"blood": "鲜血",
+					"frost": "冰霜",
+					"unholy": "邪恶",
+					"death": "死亡"
+				},
+				"rune_slots": {
+					"blood_left": "左鲜血",
+					"blood_right": "右鲜血",
+					"frost_left": "左冰霜",
+					"frost_right": "右冰霜",
+					"unholy_left": "左邪恶",
+					"unholy_right": "右邪恶"
+				},
+				"rotation_types": {
+					"single_target": "单目标",
+					"aoe": "群体"
+				},
+				"hotw_strategies": {
+					"caster": "施法者",
+					"cat": "猎豹",
+					"hybrid": "混合"
+				},
+				"amplification_types": {
+					"caster_buff": {
+						"label": "施法者增益",
+						"tooltip": "作用于施法者，计入 DoT 快照并影响宠物，不影响守护者。"
+					},
+					"environment_buff": {
+						"label": "环境增益",
+						"tooltip": "来源于环境（如金罗克的水池），计入 DoT 快照并影响宠物，不影响守护者。"
+					},
+					"target_debuff": {
+						"label": "目标减益",
+						"tooltip": "作用于目标，不计入 DoT 快照，影响宠物和守护者。"
+					}
+				},
+				"unit_labels": {
+					"self": "自身",
+					"current_target": "当前目标",
+					"previous_target": "上一个目标",
+					"next_target": "下一个目标",
+					"player": "玩家",
+					"target": "目标",
+					"pet": "宠物"
+				},
+				"placeholder_tooltip": "当前时间小于 0 时使用战前药水，战斗开始后使用战斗药水。",
+				"select_variable": "选择变量",
+				"select_group": "选择动作组",
+				"no_variables_defined": "尚未定义变量",
+				"no_groups_defined": "尚未定义动作组",
+				"buttons": {
+					"enable_action": "启用动作",
+					"disable_action": "禁用动作",
+					"enable_disable": "启用或禁用"
+				}
+			}
+		},
+		"auto": {
+			"description": "已根据当前设置自动选用保存的循环。"
+		},
+		"simple": {
+			"title": "输出循环"
+		},
+		"cooldowns": {
+			"title": "冷却技能",
+			"tooltip": "指定技能使用时间（秒）。到达指定时间后会尽快使用技能。未指定时，会在技能就绪且时机合适时使用。<br><br>多个时间点用逗号分隔。最后一个时间点之后按默认逻辑使用。",
+			"delete_tooltip": "删除冷却技能",
+			"timings_placeholder": "20, 40, ..."
+		},
+		"saved_rotations": {
+			"title": "已保存的循环",
+			"label": "输出循环",
+			"name_label": "循环名称",
+			"save_button": "保存循环",
+			"delete": {
+				"confirm": "确定删除循环“{{name}}”吗？",
+				"tooltip": "删除已保存的循环"
+			},
+			"alerts": {
+				"choose_name": "请为循环命名。",
+				"name_exists": "循环“{{name}}”已存在。"
+			}
+		},
+		"options": {
+			"druid": {
+				"feral": {
+					"target_type": {
+						"label": "目标类型",
+						"single_target": "单目标",
+						"aoe": "群体"
+					},
+					"bear_weave": {
+						"label": "穿插熊形态",
+						"tooltip": "积攒能量时切换至熊形态"
+					},
+					"snek_weave": {
+						"label": "使用白鳞蛇",
+						"tooltip": "结束熊形态穿插时用白鳞蛇宠物重置攻击计时"
+					},
+					"use_ns": {
+						"label": "使用自然迅捷",
+						"tooltip": "使用自然迅捷填补掠食者的迅捷空档"
+					},
+					"manual_params": {
+						"label": "手动设置高级参数",
+						"tooltip": "手动指定高级参数，关闭时使用预设默认值。"
+					},
+					"hotw_strategy": {
+						"label": "野性之心用法",
+						"tooltip": "选择如何使用野性之心",
+						"values": {
+							"passives_only": "仅被动效果",
+							"enhanced_bear_weaving": "强化熊形态穿插",
+							"wrath_weaving": "穿插愤怒"
+						}
+					},
+					"allow_aoe_berserk": {
+						"label": "群体循环允许狂暴",
+						"tooltip": "允许在群体循环中使用狂暴"
+					},
+					"roar_offset": {
+						"label": "咆哮时间差",
+						"tooltip": "允许提前刷新野蛮咆哮时，新咆哮与当前割裂到期时间的最小差值"
+					},
+					"rip_leeway": {
+						"label": "割裂余量",
+						"tooltip": "当前割裂与咆哮到期时间差低于此值时采取应急措施"
+					},
+					"bite_during_rotation": {
+						"label": "循环中使用凶猛撕咬",
+						"tooltip": "常规循环也使用凶猛撕咬，斩杀阶段仍用它维持割裂"
+					},
+					"bite_time": {
+						"label": "撕咬时间阈值",
+						"tooltip": "距离理想的割裂或咆哮刷新时机（含计划提前刷新）至少还有多少秒才允许撕咬"
+					},
+					"berserk_bite_time": {
+						"label": "狂暴期间撕咬阈值",
+						"tooltip": "狂暴期间使用更激进的阈值"
+					}
+				}
+			},
+			"guardian": {
+				"maintain_faerie_fire": {
+					"label": "维持精灵之火",
+					"tooltip": "维持精灵之火减益，覆盖设置中的外部破甲效果。"
+				},
+				"maintain_demo_roar": {
+					"label": "维持挫志咆哮",
+					"tooltip": "在主目标上维持挫志咆哮。已有更强减益时不施放。"
+				},
+				"demo_roar_refresh_leeway": {
+					"label": "挫志咆哮刷新余量",
+					"tooltip": "剩余秒数低于此值时刷新挫志咆哮。增大此值可降低未命中的风险，但会损失 DPS。"
+				},
+				"pulverize_refresh_leeway": {
+					"label": "粉碎刷新余量",
+					"tooltip": "剩余秒数低于此值时刷新粉碎。除非割伤即将消失，否则优先使用已就绪的裂伤、痛击和精灵之火。"
+				}
+			},
+			"rogue": {
+				"apply_poisons_manually": {
+					"label": "手动配置毒药",
+					"tooltip": "关闭按当前武器自动配置毒药的功能。"
+				},
+				"subtlety": {
+					"honor_of_thieves_crit_rate": {
+						"label": "盗贼的尊严暴击频率",
+						"tooltip": "其他小队成员在 100 秒内造成的暴击次数"
+					}
+				}
+			},
+			"shaman": {
+				"elemental": {
+					"thunderstorm_in_range": {
+						"label": "雷霆风暴射程内",
+						"tooltip": "开启后，雷霆风暴会造成伤害。"
+					}
+				}
+			},
+			"warlock": {
+				"affliction": {
+					"exhale_window": {
+						"label": "灵魂交换呼出窗口",
+						"tooltip": "多目标战斗中，在吸入的 DoT 到期前多少毫秒呼出。"
+					}
+				}
+			},
+			"hunter": {
+				"beast_mastery": {
+					"sting": {
+						"label": "钉刺",
+						"tooltip": "对主目标维持所选钉刺",
+						"values": {
+							"none": "无",
+							"serpent_sting": "毒蛇钉刺"
+						}
+					},
+					"trap_weave": {
+						"label": "穿插陷阱",
+						"tooltip": "在合适时机使用爆炸陷阱。由于共用冷却，该选项会禁用黑箭。"
+					},
+					"multi_dot_serpent_sting": {
+						"label": "多目标毒蛇钉刺",
+						"tooltip": "对多个目标施放毒蛇钉刺"
+					}
+				},
+				"marksmanship": {
+					"sting": {
+						"label": "钉刺",
+						"tooltip": "对主目标维持所选钉刺",
+						"values": {
+							"none": "无",
+							"serpent_sting": "毒蛇钉刺"
+						}
+					},
+					"trap_weave": {
+						"label": "穿插陷阱",
+						"tooltip": "在合适时机使用爆炸陷阱。由于共用冷却，该选项会禁用黑箭。"
+					},
+					"multi_dot_serpent_sting": {
+						"label": "多目标毒蛇钉刺",
+						"tooltip": "对多个目标施放毒蛇钉刺"
+					}
+				},
+				"survival": {
+					"multi_dot_serpent_sting": {
+						"label": "多目标毒蛇钉刺",
+						"tooltip": "对多个目标施放毒蛇钉刺"
+					}
+				}
+			}
+		}
+	},
+	"results_tab": {
+		"title": "结果",
+		"details": {
+			"no_results": "运行模拟后查看结果",
+			"view_in_separate_tab": "在新标签页查看",
+			"sim_1_iteration": "模拟 1 次",
+			"sim_1_death": "模拟一次死亡",
+			"all_targets": "所有目标",
+			"target_number": "目标 {{number}}",
+			"damage": {
+				"dps_histogram": "DPS 分布直方图"
+			},
+			"timeline": {
+				"disclaimer": "时间轴仅展示一轮模拟的数据。",
+				"note": "按住 Shift 滚动，或按住鼠标拖动，即可移动时间轴。",
+				"chart_types": {
+					"rotation": "输出循环",
+					"dps": "DPS",
+					"threat": "威胁值"
+				},
+				"chart_options": {
+					"time_axis": "时间（秒）",
+					"waiting_for_data": "等待数据…",
+					"reset": "重置缩放",
+					"zoom_in": "放大",
+					"zoom_out": "缩小",
+					"fit": "适应宽度",
+					"pan_left": "向左移动",
+					"pan_right": "向右移动",
+					"chart_label": "DPS、威胁值和资源随时间的变化"
+				},
+				"tooltips": {
+					"dps": "DPS",
+					"dtps": "DTPS",
+					"amount": "数值",
+					"player_damage": "个人伤害 / 团队伤害",
+					"player_damage_taken": "个人承伤 / 团队承伤",
+					"before": "之前",
+					"after": "之后",
+					"threat": "威胁值",
+					"active_auras": "生效中的光环"
+				},
+				"floatingActionBar": {
+					"allShown": "已显示全部行",
+					"hidden": "已隐藏 {{count}} 行",
+					"showAll": "显示全部",
+					"toggle": "切换隐藏行"
+				}
+			},
+			"logs": {
+				"top_button": "顶部",
+				"export_button": "导出日志",
+				"time_column": "时间",
+				"event_column": "事件",
+				"show_debug": "显示调试信息",
+				"search_placeholder": "搜索日志…",
+				"search_add_filter": "添加筛选条件",
+				"search_add_value": "添加值",
+				"no_matches": "没有符合当前搜索或筛选条件的日志。",
+				"floatingActionBar": {
+					"toggle": "切换筛选面板",
+					"none": "无筛选条件",
+					"active": "已启用 {{count}} 项",
+					"clear": "清除筛选"
+				}
+			},
+			"tabs": {
+				"damage": "伤害",
+				"healing": "治疗",
+				"damage_taken": "承受伤害",
+				"buffs": "增益效果",
+				"debuffs": "减益效果",
+				"casts": "施放次数",
+				"resources": "资源",
+				"timeline": "时间轴",
+				"replay": "回放",
+				"log": "日志"
+			},
+			"columns": {
+				"damage_done": "造成伤害",
+				"casts": "施放次数",
+				"avg_cast": "平均每次施放",
+				"hits": "命中次数",
+				"avg_hit": "平均每次命中",
+				"crit_percent": "暴击率",
+				"miss_percent": "未命中率",
+				"dpet": "DPET",
+				"dps": "DPS",
+				"healing_done": "治疗量",
+				"cpm": "每分钟施放次数",
+				"cast_time": "施法时间",
+				"hpm": "HPM",
+				"hpet": "HPET",
+				"dtps": "DTPS",
+				"avg_heal": "平均治疗量",
+				"hps": "HPS",
+				"damage_taken": "承受伤害",
+				"overhealing": "过量治疗",
+				"name": "名称",
+				"duration": "战斗时长",
+				"uptime": "覆盖率",
+				"procs": "触发次数",
+				"ppm": "每分钟触发",
+				"casts_per_minute": "每分钟施放",
+				"mana_gain": "获得法力",
+				"mana_cost": "消耗法力",
+				"rage_gain": "获得怒气",
+				"rage_cost": "消耗怒气",
+				"energy_gain": "获得能量",
+				"energy_cost": "消耗能量",
+				"focus_gain": "获得集中值",
+				"focus_cost": "消耗集中值",
+				"runic_power_gain": "获得符文能量",
+				"runic_power_cost": "消耗符文能量",
+				"chi_gain": "获得真气",
+				"chi_cost": "消耗真气",
+				"holy_power_gain": "获得圣能",
+				"holy_power_cost": "消耗圣能",
+				"shadow_orbs_gain": "获得暗影宝珠",
+				"shadow_orbs_cost": "消耗暗影宝珠",
+				"combo_points_gain": "获得连击点",
+				"combo_points_cost": "消耗连击点",
+				"maelstrom_gain": "获得漩涡",
+				"maelstrom_cost": "消耗漩涡",
+				"demonic_fury_gain": "获得恶魔之怒",
+				"demonic_fury_cost": "消耗恶魔之怒",
+				"burning_embers_gain": "获得爆燃灰烬",
+				"burning_embers_cost": "消耗爆燃灰烬",
+				"gain": "获得量",
+				"gain_per_second": "每秒获得",
+				"avg_gain": "平均获得",
+				"wasted_gain": "溢出量"
+			},
+			"tooltips": {
+				"damage_avg_cast": "每次施放的平均伤害",
+				"damage_taken_per_encounter": "承受伤害 / 战斗时长",
+				"healing_per_encounter": "治疗量 / 战斗时长",
+				"threat_per_encounter": "威胁值 / 战斗时长",
+				"damage_taken": "承受伤害",
+				"damage_per_encounter": "伤害 / 战斗时长",
+				"damage_avg_cast_tooltip": "伤害 / 施放次数或伤害 / 跳数",
+				"healing_avg_cast_tooltip": "治疗量 / 施放次数",
+				"healing_avg_hit_tooltip": "治疗量 / 命中次数或治疗量 /（普通跳数 + 暴击跳数）",
+				"healing_hits_tooltip": "治疗量 /（命中 + 暴击 + 偏斜 + 格挡）或治疗量 /（普通跳数 + 暴击跳数）",
+				"hit_miss_percent_tooltip": "未命中 /（命中 + 暴击 + 偏斜 + 格挡）"
+			},
+			"attack_types": {
+				"hit": "命中",
+				"critical_hit": "暴击",
+				"tick": "普通跳",
+				"critical_tick": "暴击跳",
+				"glancing_blow": "偏斜",
+				"blocked_glancing_blow": "被格挡的偏斜",
+				"blocked_hit": "被格挡的命中",
+				"blocked_critical_hit": "被格挡的暴击",
+				"miss": "未命中",
+				"parry": "招架",
+				"dodge": "躲闪",
+				"threat": "威胁值"
+			},
+			"tooltip_table": {
+				"type": "类型",
+				"count": "次数",
+				"average": "平均值",
+				"amount": "数值"
+			}
+		}
+	},
+	"import": {
+		"title": "导入",
+		"json": {
+			"title": "从 JSON 导入",
+			"description": "从 JSON 文件导入设置。可使用 JSON 导出功能生成此文件。",
+			"instructions": "上传文件或在下方粘贴文本，再点击“导入”。",
+			"upload_button": "上传文件",
+			"import_button": "导入",
+			"error_invalid_json": "请输入有效的 JSON 对象。"
+		},
+		"wowhead": {
+			"title": "从 Wowhead 导入",
+			"description": "导入设置，来源为",
+			"gear_planner_link": "Wowhead 配装规划器",
+			"feature_description": "可导入装备、种族和天赋（可选）。不含增益、减益、消耗品、输出循环或自定义属性。",
+			"instructions": "在下方粘贴配装规划器链接，然后点击“导入”。",
+			"upload_button": "上传文件",
+			"import_button": "导入",
+			"tinker_warning": {
+				"title": "工程改造问题",
+				"message": "从 Wowhead 导入工程改造有已知问题，请在导入后核对。"
+			},
+			"error_invalid_url": "Wowhead 配装链接 {{url}} 无效。正确格式为 https://www.wowhead.com/mop-classic/gear-planner/CLASS/RACE/XXXX",
+			"error_cannot_parse_class": "无法识别职业：{{classId}}",
+			"error_cannot_parse_race": "无法识别种族：{{raceId}}"
+		},
+		"addon": {
+			"title": "从插件导入",
+			"description": "导入设置，来源为",
+			"addon_link": "游戏插件 WoWSims Exporter",
+			"feature_description": "可导入装备、种族、天赋、雕文和专业。不含增益、减益、消耗品、输出循环或自定义属性。",
+			"instructions": "在下方粘贴插件导出的内容，然后点击“导入”。",
+			"upload_button": "上传文件",
+			"import_button": "导入",
+			"reforge_warning": {
+				"title": "重铸问题",
+				"message": "WSE 插件的重铸导入有已知问题，请在导入后核对。"
+			}
+		}
+	},
+	"export": {
+		"title": "导出",
+		"link": {
+			"title": "导出链接",
+			"description": "将设置导出为可分享的链接。",
+			"instructions": "复制下方链接，与他人分享你的设置。",
+			"copy_button": "复制",
+			"copy_tooltip": "复制到剪贴板"
+		},
+		"json": {
+			"title": "导出 JSON",
+			"description": "将设置导出为 JSON 文件。",
+			"instructions": "下载 JSON 文件或复制下方内容。",
+			"copy_button": "复制",
+			"copy_tooltip": "复制到剪贴板",
+			"download_button": "下载"
+		},
+		"wowhead": {
+			"title": "导出到 Wowhead",
+			"description": "将设置导出到 Wowhead 配装规划器。",
+			"instructions": "复制下方链接，在 Wowhead 中打开配装。",
+			"copy_button": "复制",
+			"copy_tooltip": "复制到剪贴板"
+		},
+		"pawn_ep": {
+			"title": "导出 Pawn 权重",
+			"description": "为 Pawn 插件导出 EP 权重。",
+			"instructions": "复制下方字符串并导入 Pawn 插件。",
+			"copy_button": "复制",
+			"copy_tooltip": "复制到剪贴板"
+		},
+		"cli": {
+			"title": "导出命令行",
+			"description": "导出供命令行模拟使用的设置。",
+			"instructions": "复制下方命令，通过命令行运行模拟。",
+			"copy_button": "复制",
+			"copy_tooltip": "复制到剪贴板"
+		},
+		"categories": {
+			"gear": {
+				"label": "装备",
+				"tooltip": "也包含额外属性和武器切换设置。"
+			},
+			"talents": {
+				"label": "天赋",
+				"tooltip": "天赋和雕文。"
+			},
+			"rotation": {
+				"label": "输出循环",
+				"tooltip": "包含输出循环页的全部内容。"
+			},
+			"consumes": {
+				"label": "消耗品",
+				"tooltip": "合剂、药水、食物等。"
+			},
+			"external": {
+				"label": "增益和减益",
+				"tooltip": "其他团队成员施加的全部效果。"
+			},
+			"miscellaneous": {
+				"label": "杂项",
+				"tooltip": "专精设置、目标正背面、与目标的距离等。"
+			},
+			"encounter": {
+				"label": "战斗场景",
+				"tooltip": "与战斗相关的设置。"
+			}
+		}
+	},
+	"info": {
+		"known_issues": "已知问题",
+		"bug_report": "反馈问题或建议新功能",
+		"sim_options": "模拟选项",
+		"discord": "加入 Discord",
+		"patreon": "在 Patreon 赞助我们",
+		"github": "在 GitHub 参与开发",
+		"status": {
+			"unlaunched": "此模拟器仍在开发中，功能尚不完整，暂不建议日常使用。",
+			"alpha": "此模拟器处于内测阶段，可能存在问题，欢迎反馈！",
+			"beta": "此模拟器处于公测阶段，可能仍有少量问题，欢迎反馈！"
+		},
+		"options": {
+			"title": "选项",
+			"fixed_rng_seed": {
+				"label": "固定随机种子",
+				"tooltip": "模拟所用的随机数种子。填 0 时每次随机生成。固定种子可用于复现结果或调试。",
+				"last_used": "上次使用的随机种子："
+			},
+			"language": {
+				"label": "语言",
+				"tooltip": "选择界面和 Wowhead 提示的语言。"
+			},
+			"feature_toggles": {
+				"show_threat_metrics": "显示仇恨与坦克选项",
+				"show_experimental": "显示实验性功能",
+				"show_quick_swap": "显示快速切换面板"
+			},
+			"use_multiple_cpu_cores": {
+				"label": "使用多个 CPU 核心"
+			},
+			"restore_defaults": {
+				"button": "恢复默认设置",
+				"tooltip": "恢复装备、消耗品、增益、天赋、EP 权重等默认设置。已保存的方案会保留。",
+				"success_message": "已恢复默认设置。"
+			}
+		}
+	},
+	"sidebar": {
+		"iterations": "模拟次数",
+		"warnings": {
+			"label": "警告",
+			"profession_requirement": "{{itemName}}需要{{professionName}}，但你尚未选择该专业。",
+			"too_many_jc_gems": "珠宝加工专属宝石最多可装备 2 颗，当前已装备 {{count}} 颗。",
+			"unspent_talent_points": "第 {{rowNumbers}} 行尚未选择必需的天赋。",
+			"armor_specialization": "请在各护甲部位穿戴{{armorType}}装备以获得护甲专精加成（主属性提高 5%）。",
+			"dual_wield_2h_without_titans_grip": "未学习泰坦之握，无法双持双手武器。",
+			"shaman_fele_autocast": "使用元素尊者天赋时，建议火元素除强化外的技能均开启自动施放。若有意采用其他方案，请忽略。"
+		},
+		"buttons": {
+			"simulate": "开始模拟",
+			"stat_weights": {
+				"title": "属性权重",
+				"modal": {
+					"title": "计算属性权重",
+					"ep": "EP",
+					"weights": "权重",
+					"stats_type": "属性显示方式",
+					"show_all_stats": "显示全部属性",
+					"dps_tps_reference": "DPS/TPS 基准：",
+					"healing_reference": "治疗基准：",
+					"mitigation_reference": "减伤基准：",
+					"reference_description": "以上选择决定各列 EP 归一化使用的基准属性。",
+					"current_ep_description": "“当前 EP”列显示装备选择器用于排序的权重。",
+					"copy_icon_description": "点击 EP 列上方的复制图标以应用新权重。",
+					"stat": "属性",
+					"update": "更新",
+					"ep_ratio": "EP 比例",
+					"update_ep": "更新 EP",
+					"calculate": "计算",
+					"compute_weighted_ep": "计算加权 EP",
+					"dps_weight": {
+						"label": "DPS 权重",
+						"tooltip": "每增加 1 点对应属性带来的每秒伤害（DPS）增量。"
+					},
+					"dps_ep": {
+						"label": "DPS EP",
+						"tooltip": "各属性对每秒伤害（DPS）的等效点数。"
+					},
+					"hps_weight": {
+						"label": "HPS 权重",
+						"tooltip": "每增加 1 点对应属性带来的每秒治疗量（HPS）增量。"
+					},
+					"hps_ep": {
+						"label": "HPS EP",
+						"tooltip": "各属性对每秒治疗量（HPS）的等效点数。"
+					},
+					"tps_weight": {
+						"label": "TPS 权重",
+						"tooltip": "每增加 1 点对应属性带来的每秒威胁值（TPS）增量。"
+					},
+					"tps_ep": {
+						"label": "TPS EP",
+						"tooltip": "各属性对每秒威胁值（TPS）的等效点数。"
+					},
+					"dtps_weight": {
+						"label": "DTPS 权重",
+						"tooltip": "每增加 1 点对应属性带来的每秒承伤（DTPS）增量。"
+					},
+					"dtps_ep": {
+						"label": "DTPS EP",
+						"tooltip": "各属性对每秒承伤（DTPS）的等效点数。"
+					},
+					"tmi_weight": {
+						"label": "TMI 权重",
+						"tooltip": "每增加 1 点对应属性带来的 TMI 降幅。"
+					},
+					"tmi_ep": {
+						"label": "TMI EP",
+						"tooltip": "各属性对 Theck-Meloree 指数（TMI）的等效点数。"
+					},
+					"death_weight": {
+						"label": "死亡率权重",
+						"tooltip": "每增加 1 点对应属性带来的死亡概率降幅。"
+					},
+					"death_ep": {
+						"label": "死亡率 EP",
+						"tooltip": "各属性对死亡概率的等效点数。"
+					},
+					"current_ep": {
+						"label": "当前 EP",
+						"tooltip": "当前 EP 权重，用于装备选择菜单排序。"
+					},
+					"not_applicable": "不适用",
+					"column_headers": {
+						"stat": "属性",
+						"update": "更新",
+						"ep_ratio": "EP 比例",
+						"update_ep_button": "更新 EP"
+					},
+					"tooltips": {
+						"normalized_by": "以{{refStatName}}为基准归一化。",
+						"copy_to_current_ep": "复制到当前 EP",
+						"restore_default_ep": "恢复默认 EP",
+						"compute_weighted_ep": "计算加权 EP"
+					},
+					"progress": {
+						"simulations_complete": "次模拟已完成",
+						"iterations_complete": "轮计算已完成"
+					}
+				},
+				"saved_ep_weights": {
+					"title": "已保存的 EP 权重"
+				}
+			},
+			"suggest_reforges": {
+				"title": "推荐重铸",
+				"tooltip": "更改重铸优化设置",
+				"use_soft_cap_breakpoints": "使用软上限断点",
+				"force_stat_proc": "强制触发重生符文",
+				"relative_stat_cap_precision": "计算精度",
+				"relative_stat_cap_precision_tooltip": "高精度的结果略好，但耗时更长。低精度速度快，准确度稍低。",
+				"precision_precise": "精确",
+				"precision_balanced": "均衡",
+				"precision_fast": "快速",
+				"any": "不限",
+				"optimize_gems_tooltip": "同时优化宝石和重铸。",
+				"freeze_item_slots_tooltip": "锁定一个或多个部位后，优化器会保留其当前重铸与宝石设置。适合多种团队职责共用装备的混合职业。",
+				"edit_stat_caps": "编辑属性上限",
+				"stat_caps_tooltip": "属性上限是重铸希望达到的最大属性值。若超出，优化器会尝试将其降至上限。",
+				"reset_to_defaults": "重置默认属性上限",
+				"stat": "属性",
+				"select_preset": "选择预设",
+				"breakpoint_limit": "断点限制",
+				"breakpoint_limit_tooltip": "允许自定义断点限制。",
+				"no_limit_set": "未设限制",
+				"breakpoints_implemented": "此专精已支持以下断点：",
+				"post_cap_ep": "超过上限后的 EP",
+				"reforge_optimization_failed": "重铸优化失败。请重试，若仍失败请反馈。",
+				"reforge_optimization_cancelled": "重铸优化已取消。",
+				"use_custom": "使用自定义 EP 权重",
+				"enable_modification": "允许修改默认 EP 权重和自定义属性上限。",
+				"modify_in_editor": "可在属性权重编辑器中修改 EP 权重。",
+				"hard_cap_info": "若希望某属性达到硬上限，请调高该属性的 EP。",
+				"edit_weights": "更改权重",
+				"include_gems": "包括宝石",
+				"freeze_item_slots": "锁定装备部位",
+				"include_eotbp_socket": "包括黑王子之眼插槽",
+				"include_eotbp_socket_tooltip": "优化时一并考虑黑王子之眼提供的额外插槽。"
+			}
+		},
+		"header": {
+			"title": "WoWSims 熊猫人之谜",
+			"phase": "{{phase}} - {{status}}"
+		},
+		"results": {
+			"stop": "停止",
+			"stopping": "正在停止…",
+			"progress": {
+				"presim_running": "正在预模拟",
+				"iterations_complete": "轮计算已完成"
+			},
+			"reference": {
+				"save_as_reference": "保存为基准",
+				"use_as_reference": "设为基准",
+				"swap": "交换",
+				"swap_reference_with_current": "交换基准与当前结果",
+				"cancel": "取消",
+				"remove_reference": "移除基准",
+				"vs_ref": "与基准相比"
+			},
+			"metrics": {
+				"dps": {
+					"label": "DPS",
+					"tooltip": "每秒伤害"
+				},
+				"hps": {
+					"label": "HPS",
+					"tooltip": "每秒治疗与护盾量，包含过量治疗。"
+				},
+				"tps": {
+					"label": "TPS",
+					"tooltip": "每秒威胁值"
+				},
+				"dtps": {
+					"label": "DTPS",
+					"tooltip": "每秒承受伤害"
+				},
+				"tmi": {
+					"label": "TMI",
+					"tooltip": {
+						"title": "Theck-Meloree 指数（TMI）",
+						"description": "综合闪招和有效生命值，衡量承伤的平稳程度。",
+						"note": "越低越好。根据战斗设置，估算 6 秒爆发窗口内承伤占生命值的百分比。"
+					}
+				},
+				"cod": {
+					"label": "死亡概率",
+					"tooltip": {
+						"title": "死亡概率",
+						"description": "根据敌人伤害和受到的治疗（参见每秒治疗量和治疗间隔）计算玩家死亡的模拟轮次占比。",
+						"note": "DTPS 不受生命值影响，也无法体现伤害尖峰。死亡概率可用来综合评估坦克的生存能力。"
+					}
+				},
+				"dur": {
+					"label": "时长",
+					"tooltip": "平均战斗时长"
+				},
+				"tto": {
+					"label": "耗尽时间",
+					"tooltip": "法力耗尽前的时间"
+				},
+				"oom": {
+					"label": "空蓝",
+					"tooltip": "法力耗尽状态的持续时间"
+				}
+			}
+		},
+		"character_stats": {
+			"title": "属性",
+			"melee_crit_cap": "近战暴击上限",
+			"tooltip": {
+				"base": "基础：",
+				"gear": "装备：",
+				"talents": "天赋：",
+				"buffs": "增益：",
+				"consumes": "消耗品：",
+				"bonus": "额外：",
+				"total": "总计：",
+				"glancing": "偏斜：",
+				"suppression": "压制：",
+				"to_hit_cap": "距命中上限：",
+				"to_exp_cap": "距精准上限：",
+				"spec_offsets": "专精修正：",
+				"final_crit_cap": "最终暴击上限：",
+				"can_raise_by": "还可提高："
+			},
+			"attack_table": {
+				"glancing": "偏斜：",
+				"suppression": "压制：",
+				"to_hit_cap": "距命中上限：",
+				"to_exp_cap": "距精准上限：",
+				"spec_offsets": "专精修正：",
+				"final_crit_cap": "最终暴击上限：",
+				"can_raise_by": "还可提高："
+			},
+			"crit_cap": {
+				"exact": "恰好达到",
+				"over_by": "超出",
+				"under_by": "还差"
+			},
+			"bonus_prefix": "额外",
+			"bonus_action": "增加额外{{stat}}",
+			"points_suffix": "点数",
+			"percent_suffix": "%"
+		}
+	},
+	"combat_replay": {
+		"empty_title": "战斗回放",
+		"empty_desc": "运行一次模拟以生成交互式战斗回放",
+		"default_player": "玩家",
+		"training_dummy": "训练假人",
+		"seek_back": "后退 {{time}} 秒",
+		"seek_fwd": "前进 {{time}} 秒",
+		"play_pause": "播放 / 暂停"
+	},
+	"fire_mage": {
+		"combustion_thresholds": {
+			"button": "计算燃烧阈值",
+			"progress_title": "正在计算燃烧阈值",
+			"progress_warning": "计算燃烧阈值可能需要较长时间。",
+			"progress_cancel_hint": "可随时点击下方按钮取消。",
+			"modal_title": "燃烧阈值",
+			"calculating": "正在计算阈值",
+			"parsing_logs": "正在解析日志",
+			"table": {
+				"threshold": "阈值",
+				"current": "当前值",
+				"new": "新功能"
+			},
+			"categories": {
+				"always_send": "燃烧阈值：立即施放",
+				"bloodlust": "燃烧阈值：嗜血",
+				"alter_time": "燃烧阈值：操控时间",
+				"no_cds": "燃烧阈值：无爆发技能",
+				"end_of_combat": "燃烧阈值：战斗结束前"
+			},
+			"close": "关闭",
+			"update": "更新阈值",
+			"updated_toast": "已更新燃烧阈值"
+		}
+	}
+}

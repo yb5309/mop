@@ -1,5 +1,6 @@
 import { ItemLevelState, type ItemSlot } from '@generated/proto/common';
 import i18n from '@i18n/config';
+import { gearName } from '@i18n/gear';
 import { translateProtoStatName, translateSlotName, translateStat } from '@i18n/localization';
 import { usePlayer } from '@sim/context/SimHostContext';
 import { useIsBlacksmithing } from '@sim/hooks/useIsBlacksmithing';
@@ -124,7 +125,7 @@ export const ItemDetailCell = ({
 						{item ? (
 							<>
 								<span className="ui-item-picker-name tracking-normal" data-testid="item-picker-name">
-									{item.item.name}
+									{gearName(item.item)}
 									{!!item.randomSuffix && ` ${translateProtoStatName(item.randomSuffix.name)}`}
 								</span>
 								{!!item.item.nameDescription && (

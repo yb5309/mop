@@ -6,6 +6,10 @@ import { fakeHost } from '@sim/testing';
 import { act, render, waitFor } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 
+vi.mock('virtual:i18next-loader', async () => ({
+	default: { zh: { gear: (await import('../../../../../assets/locales/zh/gear.json')).default } },
+}));
+
 const tooltip = vi.hoisted(() => ({ settles: [] as Array<(url: string) => void> }));
 
 vi.mock('@ui-kit/hooks/useActionId', () => ({ useActionId: () => ({ iconUrl: '', name: '', href: '', ready: true }) }));
@@ -14,6 +18,7 @@ vi.mock('@sim/proto/action_id/tooltip_data', () => ({
 	actionIdWowheadTooltipData: () => new Promise<string>(() => {}),
 }));
 
+const { enchantEffect, gearSearchText, gearTag } = await import('@i18n/gear');
 const { ItemPickerCell } = await import('./ItemPickerCell');
 
 const equippedItem = (id: number) =>
@@ -64,6 +69,18 @@ describe('ItemPickerCell', () => {
 		container.querySelector<HTMLElement>('[data-testid="item-picker-icon"]')!,
 		container.querySelector<HTMLElement>('[data-testid="item-picker-name-container"]')!,
 	];
+
+	it('shows Chinese gear before any tooltip resolves and keeps both names searchable', () => {
+		const { container, equip } = setup();
+		equip(99418);
+		expect(anchors(container)[1].textContent).toBe('上古屠夫战盔');
+		equip(105566);
+		expect(anchors(container)[1].textContent).toBe('马尔考罗克的染血狗牌');
+		expect(gearTag('Heroic Warforged')).toBe('英雄战火');
+		expect(enchantEffect(4898)).toBe('神经元弹簧');
+		expect(enchantEffect(4444)).toBe('舞钢');
+		expect(gearSearchText({ id: 105609, name: "Thok's Tail Tip" })).toBe("Thok's Tail Tip 索克的尾巴尖");
+	});
 
 	it('shows the tooltip the equipped item resolved to, on both the icon and the name', async () => {
 		const { container } = setup();

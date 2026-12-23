@@ -1,5 +1,6 @@
 import { NameDescriptionLabel } from '@features/gear/components/ItemCell';
 import { type UIItem, UIItem_FactionRestriction } from '@generated/proto/ui';
+import { gearName } from '@i18n/gear';
 import { translateBulkSlotName } from '@i18n/localization';
 import { ITEM_SLOT_TO_BULK_SIM_ITEM_SLOT } from '@sim/bulk/utils';
 import { ActionId } from '@sim/proto/action_id';
@@ -37,7 +38,7 @@ export const BulkItemSearchRow = ({ item }: BulkItemSearchRowProps) => {
 			</div>
 			<div className="flex flex-col gap-1 pl-2">
 				<div className="flex flex-col flex-wrap gap-x-1 xxl:flex-row">
-					<span className={itemQualityClassName(item.quality)}>{item.name}</span>
+					<span className={itemQualityClassName(item.quality)}>{gearName(item)}</span>
 					{!!item.nameDescription && <NameDescriptionLabel nameDescription={item.nameDescription} flush />}
 					{item.factionRestriction === UIItem_FactionRestriction.HORDE_ONLY && (
 						<span className={FACTION_TEXT[UIItem_FactionRestriction.HORDE_ONLY]}>(H)</span>

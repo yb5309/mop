@@ -1,0 +1,1868 @@
+{
+	"death_knight": {
+		"major": {
+			"glyph_of_anti_magic_shell": {
+				"name": "反魔法护罩",
+				"description": "反魔法护罩吸收全部魔法伤害，直至达到吸收上限。"
+			},
+			"glyph_of_unholy_frenzy": {
+				"name": "邪恶狂热",
+				"description": "邪恶狂热不再对目标造成伤害。"
+			},
+			"glyph_of_icebound_fortitude": {
+				"name": "冰封之韧",
+				"description": "冷却时间缩短50%，持续时间缩短75%。"
+			},
+			"glyph_of_chains_of_ice": {
+				"name": "冰链术",
+				"description": "冰链术额外造成143点冰霜伤害，受攻击强度加成。"
+			},
+			"glyph_of_death_grip": {
+				"name": "死亡之握",
+				"description": "死亡之握射程延长5码。"
+			},
+			"glyph_of_death_and_decay": {
+				"name": "枯萎凋零",
+				"description": "枯萎凋零范围内的敌人移动速度降低50%。"
+			},
+			"glyph_of_shifting_presences": {
+				"name": "灵气转换",
+				"description": "切换灵气时保留70%的符文能量。"
+			},
+			"glyph_of_icy_touch": {
+				"name": "冰冷触摸",
+				"description": "冰冷触摸驱散目标身上的一个有益魔法效果。"
+			},
+			"glyph_of_enduring_infection": {
+				"name": "持久感染",
+				"description": "疾病无法被驱散，但伤害降低15%。"
+			},
+			"glyph_of_pestilence": {
+				"name": "传染",
+				"description": "传染半径扩大5码。"
+			},
+			"glyph_of_mind_freeze": {
+				"name": "心灵冰冻",
+				"description": "心灵冰冻冷却时间缩短1秒，但多消耗10点符文能量。"
+			},
+			"glyph_of_strangulate": {
+				"name": "绞袭",
+				"description": "对正在施法的目标使用绞袭时，沉默时间延长2秒。"
+			},
+			"glyph_of_pillar_of_frost": {
+				"name": "冰霜之柱",
+				"description": "冰霜之柱期间免疫所有失控效果，但移动速度降低70%。"
+			},
+			"glyph_of_vampiric_blood": {
+				"name": "吸血鬼之血",
+				"description": "吸血鬼之血的受治疗加成额外提高15%，但不再提高生命值。"
+			},
+			"glyph_of_unholy_command": {
+				"name": "邪恶命令",
+				"description": "击杀可获得经验或荣誉的目标时重置死亡之握的冷却。"
+			},
+			"glyph_of_outbreak": {
+				"name": "爆发",
+				"description": "爆发不再有冷却时间，但消耗30点符文能量。"
+			},
+			"glyph_of_dancing_rune_weapon": {
+				"name": "符文刃舞",
+				"description": "符文刃舞期间威胁值提高100%，但符文武器伤害降低25%。"
+			},
+			"glyph_of_dark_simulacrum": {
+				"name": "黑暗模拟",
+				"description": "黑暗模拟冷却时间缩短30秒，持续时间延长4秒。"
+			},
+			"glyph_of_death_coil": {
+				"name": "死亡缠绕",
+				"description": "死亡缠绕可对所有盟友使用，为非亡灵盟友提供最多吸收168点伤害的护盾。"
+			},
+			"glyph_of_dark_succor": {
+				"name": "黑暗援助",
+				"description": "冰霜或邪恶灵气下击杀可获得经验或荣誉的敌人后，15秒内下一次灵界打击不消耗资源，且至少恢复最大生命值的20%。"
+			},
+			"glyph_of_swift_death": {
+				"name": "迅捷死亡",
+				"description": "灵魂收割的急速效果还会提高30%的移动速度。"
+			},
+			"glyph_of_loud_horn": {
+				"name": "嘹亮号角",
+				"description": "寒冬号角额外产生10点符文能量，但冷却时间延长100%。"
+			},
+			"glyph_of_regenerative_magic": {
+				"name": "再生魔法",
+				"description": "反魔法护罩自然到期时，按剩余吸收量缩短冷却时间，最多缩短50%。"
+			},
+			"glyph_of_festering_blood": {
+				"name": "溃烂之血",
+				"description": "血液沸腾视所有目标为已感染血之疫病或冰霜疫病。"
+			}
+		},
+		"minor": {
+			"glyph_of_the_geist": {
+				"name": "恶鬼",
+				"description": "亡者复生召唤恶鬼替代食尸鬼。"
+			},
+			"glyph_of_deaths_embrace": {
+				"name": "死亡之拥",
+				"description": "用死亡缠绕治疗友方爪牙时返还20点符文能量，但不再触发活力分流。"
+			},
+			"glyph_of_horn_of_winter": {
+				"name": "寒冬号角",
+				"description": "非战斗状态下吹响寒冬号角会在附近短暂降雪。"
+			},
+			"glyph_of_army_of_the_dead": {
+				"name": "亡者大军",
+				"description": "亡者大军召唤的食尸鬼不再嘲讽目标。"
+			},
+			"glyph_of_foul_menagerie": {
+				"name": "邪恶兽群",
+				"description": "亡者大军召唤多种亡灵爪牙。"
+			},
+			"glyph_of_path_of_frost": {
+				"name": "冰霜之路",
+				"description": "冰霜之路使你从更高处坠落也不会受伤。"
+			},
+			"glyph_of_resilient_grip": {
+				"name": "坚韧之握",
+				"description": "死亡之握因目标免疫而失败时重置冷却。"
+			},
+			"glyph_of_death_gate": {
+				"name": "黑锋之门",
+				"description": "黑锋之门施法时间缩短60%。"
+			},
+			"glyph_of_corpse_explosion": {
+				"name": "尸爆",
+				"description": "学会尸爆技能。"
+			},
+			"glyph_of_tranquil_grip": {
+				"name": "宁静之握",
+				"description": "死亡之握不再嘲讽目标。"
+			},
+			"glyph_of_the_skeleton": {
+				"name": "骷髅",
+				"description": "亡者复生召唤骷髅替代食尸鬼。"
+			},
+			"glyph_of_the_long_winter": {
+				"name": "漫长寒冬",
+				"description": "寒冬号角持续1小时。"
+			}
+		}
+	},
+	"druid": {
+		"major": {
+			"glyph_of_frenzied_regeneration": {
+				"name": "狂暴回复",
+				"description": "使用后6秒内受到的治疗提高40%。狂暴回复固定消耗50点怒气，不再将怒气转化为生命值。"
+			},
+			"glyph_of_maul": {
+				"name": "重殴",
+				"description": "重殴额外攻击一个目标，造成50%的伤害。"
+			},
+			"glyph_of_omens": {
+				"name": "预兆",
+				"description": "未处于日蚀或月蚀时，纠缠根须、旋风、精灵之火、精灵虫群、群体缠绕、台风、惊魂咆哮、乌索尔旋风和蛮力猛击产生10点日能或月能。"
+			},
+			"glyph_of_shred": {
+				"name": "撕碎",
+				"description": "狂暴或猛虎之怒期间，撕碎不受站位限制。"
+			},
+			"glyph_of_prowl": {
+				"name": "潜行",
+				"description": "潜行不再降低移动速度。"
+			},
+			"glyph_of_pounce": {
+				"name": "突袭",
+				"description": "突袭射程延长8码。"
+			},
+			"glyph_of_stampede": {
+				"name": "奔袭",
+				"description": "非熊形态或猎豹形态也能施放狂奔怒吼。"
+			},
+			"glyph_of_innervate": {
+				"name": "激活",
+				"description": "对他人施放激活时双方都获得效果，但效果降低40%。"
+			},
+			"glyph_of_rebirth": {
+				"name": "复生",
+				"description": "复生使玩家以100%生命值复活。"
+			},
+			"glyph_of_regrowth": {
+				"name": "愈合",
+				"description": "愈合暴击率提高40%，但移除持续治疗效果。"
+			},
+			"glyph_of_rejuvenation": {
+				"name": "回春术",
+				"description": "至少3个目标身上有你的回春术时，滋养施法时间缩短30%。"
+			},
+			"glyph_of_healing_touch": {
+				"name": "治疗之触",
+				"description": "施放治疗之触使自然迅捷冷却时间缩短3秒。"
+			},
+			"glyph_of_efflorescence": {
+				"name": "百花齐放",
+				"description": "百花齐放改由野性蘑菇触发，与蘑菇持续时间相同。迅捷治愈不再触发该效果，治疗量提高20%。"
+			},
+			"glyph_of_guided_stars": {
+				"name": "群星指引",
+				"description": "星辰坠落只攻击受你的月火术或阳炎术影响的目标。"
+			},
+			"glyph_of_hurricane": {
+				"name": "飓风",
+				"description": "飓风和星界风暴还会使目标的移动速度降低50%。"
+			},
+			"glyph_of_skull_bash": {
+				"name": "迎头痛击",
+				"description": "迎头痛击的打断效果延长2秒，冷却时间延长5秒。"
+			},
+			"glyph_of_natures_grasp": {
+				"name": "自然之握",
+				"description": "自然之握冷却时间缩短45秒。"
+			},
+			"glyph_of_savagery": {
+				"name": "野蛮",
+				"description": "野蛮咆哮可在0连击点时使用，持续12秒。"
+			},
+			"glyph_of_entangling_roots": {
+				"name": "纠缠根须",
+				"description": "纠缠根须施法时间缩短0.2秒。"
+			},
+			"glyph_of_blooming": {
+				"name": "绽放",
+				"description": "生命绽放到期时的治疗量提高50%，持续时间缩短5秒，治疗之触、滋养和愈合不再刷新其持续时间。"
+			},
+			"glyph_of_dash": {
+				"name": "急奔",
+				"description": "急奔冷却时间缩短60秒。"
+			},
+			"glyph_of_master_shapeshifter": {
+				"name": "变形大师",
+				"description": "所有变形的法力消耗降低100%。"
+			},
+			"glyph_of_survival_instincts": {
+				"name": "生存本能",
+				"description": "生存本能冷却时间缩短60秒，持续时间缩短50%。"
+			},
+			"glyph_of_wild_growth": {
+				"name": "野性成长",
+				"description": "野性成长额外影响一个目标，冷却时间延长2秒。"
+			},
+			"glyph_of_might_of_ursoc": {
+				"name": "乌索克之力",
+				"description": "乌索克之力提供的生命值提高20%，冷却时间延长2分钟。"
+			},
+			"glyph_of_stampeding_roar": {
+				"name": "狂奔怒吼",
+				"description": "狂奔怒吼半径扩大30码。"
+			},
+			"glyph_of_cyclone": {
+				"name": "旋风",
+				"description": "旋风射程延长5码。"
+			},
+			"glyph_of_barkskin": {
+				"name": "树皮术",
+				"description": "树皮术期间受到暴击的概率降低25%。"
+			},
+			"glyph_of_ferocious_bite": {
+				"name": "凶猛撕咬",
+				"description": "凶猛撕咬每消耗10点能量，恢复最大生命值的2%。"
+			},
+			"glyph_of_fae_silence": {
+				"name": "精灵沉默",
+				"description": "熊形态下的精灵之火还会沉默目标3秒，但会触发15秒冷却。"
+			},
+			"glyph_of_faerie_fire": {
+				"name": "精灵之火",
+				"description": "精灵之火射程延长10码。"
+			},
+			"glyph_of_cat_form": {
+				"name": "猎豹形态",
+				"description": "猎豹形态下受到的治疗提高20%。"
+			}
+		},
+		"minor": {
+			"glyph_of_the_stag": {
+				"name": "雄鹿",
+				"description": "小队成员可以骑乘你的旅行形态。猎豹旅行雕文生效时此雕文无效。"
+			},
+			"glyph_of_the_orca": {
+				"name": "虎鲸",
+				"description": "水栖形态的外观变为虎鲸。"
+			},
+			"glyph_of_aquatic_form": {
+				"name": "水栖形态",
+				"description": "水栖形态下游泳速度提高50%。"
+			},
+			"glyph_of_grace": {
+				"name": "优雅",
+				"description": "不处于猎豹形态时，豹之优雅也能减少坠落伤害。"
+			},
+			"glyph_of_the_chameleon": {
+				"name": "变色龙",
+				"description": "每次变为猎豹或熊时随机改变毛色。"
+			},
+			"glyph_of_charm_woodland_creature": {
+				"name": "魅惑林地小动物",
+				"description": "学会魅惑林地小动物，可与小动物交朋友，让它跟随你1小时。"
+			},
+			"glyph_of_stars": {
+				"name": "群星",
+				"description": "枭兽形态变为星界形态，保留所有加成，外观为带有星光效果的人形。"
+			},
+			"glyph_of_the_predator": {
+				"name": "掠食者",
+				"description": "追踪人型生物也能追踪野兽。"
+			},
+			"glyph_of_the_treant": {
+				"name": "树人",
+				"description": "学会树人形态，可变身为树人。"
+			},
+			"glyph_of_the_cheetah": {
+				"name": "猎豹旅行",
+				"description": "旅行形态外观变为猎豹，雄鹿雕文失效。"
+			},
+			"glyph_of_focus": {
+				"name": "集中值",
+				"description": "星辰坠落半径缩小50%。"
+			},
+			"glyph_of_the_sprouting_mushroom": {
+				"name": "萌芽蘑菇",
+				"description": "野性蘑菇可直接放置在地面上，无需指定目标。"
+			},
+			"glyph_of_one_with_nature": {
+				"name": "天人合一",
+				"description": "获得传送到随机自然地点的能力。"
+			}
+		}
+	},
+	"hunter": {
+		"major": {
+			"glyph_of_camouflage": {
+				"name": "伪装",
+				"description": "伪装期间移动时也能潜行，但移动速度降低50%。"
+			},
+			"glyph_of_liberation": {
+				"name": "解放",
+				"description": "逃脱时恢复最大生命值的5%。"
+			},
+			"glyph_of_mending": {
+				"name": "治愈",
+				"description": "治疗宠物每秒生效一次，持续期间额外恢复宠物生命值的25%。"
+			},
+			"glyph_of_distracting_shot": {
+				"name": "扰乱射击",
+				"description": "扰乱射击使目标转而攻击你的宠物。"
+			},
+			"glyph_of_endless_wrath": {
+				"name": "无尽怒火",
+				"description": "狂野怒火期间宠物仍会受伤，但不会死亡。"
+			},
+			"glyph_of_deterrence": {
+				"name": "威慑",
+				"description": "威慑的减伤效果提高20%。"
+			},
+			"glyph_of_disengage": {
+				"name": "逃脱",
+				"description": "提高逃脱的移动距离。"
+			},
+			"glyph_of_freezing_trap": {
+				"name": "冰冻陷阱",
+				"description": "冰冻陷阱解除后，目标移动速度降低70%，持续4秒。"
+			},
+			"glyph_of_ice_trap": {
+				"name": "冰霜陷阱",
+				"description": "冰霜陷阱作用半径扩大2码。"
+			},
+			"glyph_of_misdirection": {
+				"name": "误导",
+				"description": "对宠物使用误导时重置误导的冷却。"
+			},
+			"glyph_of_explosive_trap": {
+				"name": "爆炸陷阱",
+				"description": "爆炸陷阱改为击退附近敌人，不再造成伤害。"
+			},
+			"glyph_of_animal_bond": {
+				"name": "动物盟约",
+				"description": "宠物在场时，你和宠物受到的治疗提高10%。"
+			},
+			"glyph_of_no_escape": {
+				"name": "无路可逃",
+				"description": "对受冰冻陷阱影响的目标，远程攻击暴击率提高100%。"
+			},
+			"glyph_of_pathfinding": {
+				"name": "寻路",
+				"description": "猎豹守护与豹群守护的速度加成提高8%，骑乘速度提高10%。骑乘加成不与其他同类效果叠加。"
+			},
+			"glyph_of_snake_trap": {
+				"name": "毒蛇陷阱",
+				"description": "毒蛇陷阱召出的蛇受到的范围伤害降低90%。"
+			},
+			"glyph_of_aimed_shot": {
+				"name": "瞄准射击",
+				"description": "移动中也可使用瞄准射击。"
+			},
+			"glyph_of_mend_pet": {
+				"name": "治疗宠物",
+				"description": "治疗宠物每跳必定清除宠物身上的一个诅咒、疾病、魔法或中毒效果。"
+			},
+			"glyph_of_solace": {
+				"name": "抚慰",
+				"description": "冰冻陷阱和驱散射击会清除目标身上所有持续伤害效果。"
+			},
+			"glyph_of_chimera_shot": {
+				"name": "奇美拉射击",
+				"description": "奇美拉射击额外恢复最大生命值的2%。"
+			},
+			"glyph_of_tranquilizing_shot": {
+				"name": "宁神射击",
+				"description": "宁神射击不再消耗集中值，但有10秒冷却时间。"
+			},
+			"glyph_of_masters_call": {
+				"name": "主人的召唤",
+				"description": "主人的召唤持续时间延长4秒。"
+			},
+			"glyph_of_scatter_shot": {
+				"name": "驱散射击",
+				"description": "驱散射击射程延长3码。"
+			},
+			"glyph_of_mirrored_blades": {
+				"name": "镜刃",
+				"description": "威慑期间受到法术攻击时必定将其反射给攻击者。"
+			},
+			"glyph_of_black_ice": {
+				"name": "黑冰",
+				"description": "穿过自己的冰霜陷阱区域时移动速度提高50%。"
+			},
+			"glyph_of_the_lean_pack": {
+				"name": "精简豹群",
+				"description": "豹群守护半径缩小33码。"
+			},
+			"glyph_of_enduring_deceit": {
+				"name": "持久伪装",
+				"description": "伪装还使受到的法术伤害降低10%。"
+			}
+		},
+		"minor": {
+			"glyph_of_aspects": {
+				"name": "守护",
+				"description": "每次切换守护时，对应的动物伙伴会跟随你15秒。"
+			},
+			"glyph_of_tame_beast": {
+				"name": "驯服野兽",
+				"description": "驯服野兽所需时间缩短4秒。"
+			},
+			"glyph_of_revive_pet": {
+				"name": "复活宠物",
+				"description": "施放复活宠物时，受伤造成的施法推迟减少100%。"
+			},
+			"glyph_of_lesser_proportion": {
+				"name": "缩小体型",
+				"description": "略微缩小宠物体型。"
+			},
+			"glyph_of_fireworks": {
+				"name": "烟花",
+				"description": "学会烟花技能，可以用枪、弓或弩发射烟花。"
+			},
+			"glyph_of_aspect_of_the_pack": {
+				"name": "豹群守护",
+				"description": "豹群守护范围扩大15码。"
+			},
+			"glyph_of_stampede": {
+				"name": "群兽奔腾",
+				"description": "群兽奔腾改为召唤当前宠物的复制体，不再召唤兽栏中的宠物。"
+			},
+			"glyph_of_aspect_of_the_cheetah": {
+				"name": "猎豹守护",
+				"description": "猎豹守护期间被击中不再眩晕，改为取消守护并使所有守护进入4秒冷却。"
+			},
+			"glyph_of_aspect_of_the_beast": {
+				"name": "野兽守护",
+				"description": "学会野兽守护，使你无法被追踪。同时只能激活一种守护。"
+			},
+			"glyph_of_direction": {
+				"name": "指引",
+				"description": "误导目标的体型变大。"
+			},
+			"glyph_of_marking": {
+				"name": "标记",
+				"description": "猎人印记的外观改为靶心。"
+			},
+			"glyph_of_fetch": {
+				"name": "拾取",
+				"description": "学会拾取，命令宠物从40码内的尸体上取回战利品。"
+			},
+			"glyph_of_focused_fire": {
+				"name": "集火",
+				"description": "每层集火充能都会在你身上显示视觉效果。"
+			},
+			"glyph_of_chameleon": {
+				"name": "变色龙",
+				"description": "每层集火充能都会在你身上显示视觉效果。"
+			}
+		}
+	},
+	"mage": {
+		"major": {
+			"glyph_of_arcane_explosion": {
+				"name": "魔爆术",
+				"description": "魔爆术半径扩大5码。"
+			},
+			"glyph_of_blink": {
+				"name": "闪现术",
+				"description": "闪现距离延长8码。"
+			},
+			"glyph_of_evocation": {
+				"name": "唤醒",
+				"description": "唤醒期间共恢复60%生命值。选择祈愿时改为引导完成后恢复10%生命值。选择能量符文时，站在自己的符文内每秒恢复1%生命值。"
+			},
+			"glyph_of_combustion": {
+				"name": "燃烧",
+				"description": "燃烧的直接伤害、持续伤害时长和冷却时间均提高100%。"
+			},
+			"glyph_of_frost_nova": {
+				"name": "冰霜新星",
+				"description": "冰霜新星冷却时间缩短5秒。"
+			},
+			"glyph_of_ice_block": {
+				"name": "寒冰屏障",
+				"description": "寒冰屏障结束时免费瞬发冰霜新星，并免疫所有法术3秒。"
+			},
+			"glyph_of_splitting_ice": {
+				"name": "碎冰",
+				"description": "冰枪术和冰刺额外击中一个目标，造成50%的伤害。"
+			},
+			"glyph_of_cone_of_cold": {
+				"name": "冰锥术",
+				"description": "冰锥术伤害提高200%。"
+			},
+			"glyph_of_rapid_displacement": {
+				"name": "急速位移",
+				"description": "闪现术有2次充能，每15秒恢复一次，但不再解除昏迷和束缚。"
+			},
+			"glyph_of_mana_gem": {
+				"name": "法力宝石",
+				"description": "制造法力宝石改为制造可使用10次的耀眼法力宝石。"
+			},
+			"glyph_of_polymorph": {
+				"name": "变形术",
+				"description": "变形术同时移除目标身上所有持续伤害效果。"
+			},
+			"glyph_of_icy_veins": {
+				"name": "冰冷血脉",
+				"description": "冰冷血脉不再提高施法速度，改为将寒冰箭、霜火之箭、冰枪术和水元素的水箭分成3发，每发造成40%伤害。"
+			},
+			"glyph_of_spellsteal": {
+				"name": "法术吸取",
+				"description": "成功偷取法术时恢复最大生命值的5%。"
+			},
+			"glyph_of_frostfire_bolt": {
+				"name": "霜火之箭",
+				"description": "霜火之箭施法时间缩短0.5秒。"
+			},
+			"glyph_of_remove_curse": {
+				"name": "解除诅咒",
+				"description": "成功解除诅咒后伤害提高5%，持续10秒。"
+			},
+			"glyph_of_arcane_power": {
+				"name": "奥术强化",
+				"description": "奥术强化持续时间和冷却时间均延长100%。"
+			},
+			"glyph_of_water_elemental": {
+				"name": "水元素",
+				"description": "水元素生命值提高40%，可移动施法。战斗中处于协助模式时，命令其跟随会使其留在你身边，并在目标进入射程时自动施放水箭。"
+			},
+			"glyph_of_slow": {
+				"name": "减速",
+				"description": "若没有目标受你的减速影响，奥术冲击会对造成伤害的目标施加减速。"
+			},
+			"glyph_of_deep_freeze": {
+				"name": "深度冻结",
+				"description": "深度冻结不再触发公共冷却，持续时间缩短1秒。"
+			},
+			"glyph_of_counterspell": {
+				"name": "法术反制",
+				"description": "施放或引导其他法术时也可使用法术反制，但冷却时间延长4秒。"
+			},
+			"glyph_of_inferno_blast": {
+				"name": "炼狱冲击",
+				"description": "炼狱冲击将炎爆术、点燃和燃烧额外传染给一个目标。"
+			},
+			"glyph_of_armors": {
+				"name": "护甲术",
+				"description": "霜甲术、法师护甲和熔岩护甲的施法时间缩短1.5秒，防御效果额外提高10%。"
+			}
+		},
+		"minor": {
+			"glyph_of_loose_mana": {
+				"name": "法力流动",
+				"description": "法力宝石改为在6秒内逐渐恢复法力。"
+			},
+			"glyph_of_momentum": {
+				"name": "动如脱兔",
+				"description": "闪现术沿移动方向传送，不再按面朝方向传送。"
+			},
+			"glyph_of_crittermorph": {
+				"name": "小动物变形术",
+				"description": "对小动物施放的变形术持续24小时，可同时影响多个目标。"
+			},
+			"glyph_of_the_porcupine": {
+				"name": "豪猪",
+				"description": "变形术将目标变成豪猪。"
+			},
+			"glyph_of_conjure_familiar": {
+				"name": "召唤魔宠",
+				"description": "学会召唤魔宠，制造一块藏有奥术、火焰或冰霜魔宠的魔宠石。"
+			},
+			"glyph_of_the_monkey": {
+				"name": "猴子",
+				"description": "变形术将目标变成猴子。"
+			},
+			"glyph_of_the_penguin": {
+				"name": "企鹅",
+				"description": "变形术将目标变成企鹅。"
+			},
+			"glyph_of_the_bear_cub": {
+				"name": "熊崽",
+				"description": "变形术将目标变成北极熊幼崽。"
+			},
+			"glyph_of_arcane_language": {
+				"name": "奥术语言",
+				"description": "奥术光辉使你能听懂盟友的种族语言。"
+			},
+			"glyph_of_illusion": {
+				"name": "幻象",
+				"description": "学会幻象，变成他人的样子，持续2分钟。"
+			},
+			"glyph_of_mirror_image": {
+				"name": "镜像",
+				"description": "镜像根据主专精改用奥术冲击或火球术替代寒冰箭。"
+			},
+			"glyph_of_rapid_teleportation": {
+				"name": "迅捷传送",
+				"description": "施放法师传送术或穿过法师传送门后，移动速度提高70%，持续1分钟。"
+			},
+			"glyph_of_discreet_magic": {
+				"name": "谨慎施法",
+				"description": "虚空风暴、活动炸弹、寒冰炸弹、奥术弹幕和炼狱冲击不再影响主目标5码以外的敌人。"
+			},
+			"glyph_of_the_unbound_elemental": {
+				"name": "不羁元素",
+				"description": "水元素被不羁的水元素取代。"
+			},
+			"glyph_of_evaporation": {
+				"name": "蒸发",
+				"description": "水元素体型缩小40%。"
+			},
+			"glyph_of_condensation": {
+				"name": "凝结",
+				"description": "水元素体型增大40%。"
+			}
+		}
+	},
+	"monk": {
+		"major": {
+			"glyph_of_rapid_rolling": {
+				"name": "迅捷翻滚",
+				"description": "滚地翻或真气突后的5秒内，下一次滚地翻或真气突的距离提高30%。"
+			},
+			"glyph_of_transcendence": {
+				"name": "魂体双分",
+				"description": "魂体双分：转移的冷却时间缩短5秒。"
+			},
+			"glyph_of_breath_of_fire": {
+				"name": "火焰之息",
+				"description": "对受迷醉酒雾影响的目标使用火焰之息，使其迷惑3秒。"
+			},
+			"glyph_of_clash": {
+				"name": "对冲",
+				"description": "对冲距离延长10码。"
+			},
+			"glyph_of_enduring_healing_sphere": {
+				"name": "持久疗伤珠",
+				"description": "疗伤珠持续时间延长3分钟。"
+			},
+			"glyph_of_guard": {
+				"name": "金钟罩",
+				"description": "金钟罩吸收量提高10%，但只能吸收魔法伤害。"
+			},
+			"glyph_of_mana_tea": {
+				"name": "法力茶",
+				"description": "法力茶改为瞬发，每次消耗2层，冷却时间为10秒。"
+			},
+			"glyph_of_zen_meditation": {
+				"name": "禅悟冥想",
+				"description": "移动中也能引导禅悟冥想。"
+			},
+			"glyph_of_renewing_mists": {
+				"name": "复苏之雾",
+				"description": "复苏之雾改为跳向40码内最远的受伤目标，原为20码内最近的受伤目标。"
+			},
+			"glyph_of_spinning_crane_kick": {
+				"name": "神鹤引项踢",
+				"description": "引导神鹤引项踢时可全速移动。"
+			},
+			"glyph_of_surging_mist": {
+				"name": "升腾之雾",
+				"description": "升腾之雾不再需要目标，自动治疗40码内生命值最低的目标。"
+			},
+			"glyph_of_touch_of_death": {
+				"name": "轮回之触",
+				"description": "轮回之触不再消耗真气，冷却时间延长2分钟。"
+			},
+			"glyph_of_nimble_brew": {
+				"name": "逍遥酒",
+				"description": "使用逍遥酒清除效果时恢复最大生命值的10%。"
+			},
+			"glyph_of_afterlife": {
+				"name": "转生",
+				"description": "击杀能提供经验或荣誉的敌人时，必定召唤一个疗伤珠。"
+			},
+			"glyph_of_fists_of_fury": {
+				"name": "怒雷破",
+				"description": "引导怒雷破时招架率提高100%。"
+			},
+			"glyph_of_fortifying_brew": {
+				"name": "壮胆酒",
+				"description": "壮胆酒额外减伤5%，但生命值加成从20%降至10%。"
+			},
+			"glyph_of_leer_of_the_ox": {
+				"name": "玄牛凝视",
+				"description": "学会玄牛凝视。玄牛雕像使目标移动速度降低50%，并迫使其攻击雕像8秒。需已召唤玄牛雕像且雕像位于目标40码内。"
+			},
+			"glyph_of_life_cocoon": {
+				"name": "作茧缚命",
+				"description": "昏迷时也可施放作茧缚命。"
+			},
+			"glyph_of_fortuitous_spheres": {
+				"name": "幸运疗伤珠",
+				"description": "生命值降至25%以下时，自动在附近免费召唤一个疗伤珠，每30秒最多触发一次。"
+			},
+			"glyph_of_paralysis": {
+				"name": "分筋错骨",
+				"description": "分筋错骨同时移除目标身上所有持续伤害效果。"
+			},
+			"glyph_of_sparring": {
+				"name": "切磋",
+				"description": "切磋期间有5%的几率偏转正面攻击者的法术，最多叠加3层。"
+			},
+			"glyph_of_detox": {
+				"name": "清创生血",
+				"description": "成功移除有害效果时为目标恢复5%生命值。"
+			},
+			"glyph_of_touch_of_karma": {
+				"name": "业报之触",
+				"description": "业报之触的射程变为25码。"
+			},
+			"glyph_of_targeted_expulsion": {
+				"name": "定向移花接木",
+				"description": "战场和竞技场外，振魂引改为消耗10%法力，不再消耗真气。战场和竞技场内，移花接木可对盟友使用，但对其治疗量降低50%。"
+			}
+		},
+		"minor": {
+			"glyph_of_spinning_fire_blossom": {
+				"name": "旋火冲",
+				"description": "旋火冲改为需要指定敌方目标，不再沿正前方飞行，也无法定身。"
+			},
+			"glyph_of_crackling_tiger_lightning": {
+				"name": "猛虎奔雷",
+				"description": "碎玉闪电的视觉效果变为白虎的颜色。"
+			},
+			"glyph_of_flying_serpent_kick": {
+				"name": "翔龙在天",
+				"description": "飞行中碰到敌人时自动结束翔龙在天，触发范围伤害和减速。"
+			},
+			"glyph_of_honor": {
+				"name": "致敬",
+				"description": "每次成功使用轮回之触后鞠躬致意。"
+			},
+			"glyph_of_jab": {
+				"name": "贯日击",
+				"description": "即使装备非拳套武器，贯日击也始终使用拳掌攻击。"
+			},
+			"glyph_of_rising_tiger_kick": {
+				"name": "猛虎踢",
+				"description": "旭日东升踢的视觉效果变为白虎的颜色。"
+			},
+			"glyph_of_spirit_roll": {
+				"name": "灵魂翻滚",
+				"description": "死亡后的灵魂状态也可使用滚地翻或真气突。"
+			},
+			"glyph_of_fighting_pose": {
+				"name": "战斗姿态",
+				"description": "使用魂体双分时，灵魂摆出战斗姿势。"
+			},
+			"glyph_of_water_roll": {
+				"name": "水上翻滚",
+				"description": "可在水面使用滚地翻或真气突。"
+			},
+			"glyph_of_zen_flight": {
+				"name": "禅意飞行",
+				"description": "学会禅意飞行，乘坐禅云在空中快速飞行。需要飞行大师执照。"
+			},
+			"glyph_of_blackout_kick": {
+				"name": "幻灭踢",
+				"description": "幻灭踢无论站位都在4秒内额外造成20%伤害，但无法触发治疗。"
+			}
+		}
+	},
+	"paladin": {
+		"major": {
+			"glyph_of_double_jeopardy": {
+				"name": "双重审判",
+				"description": "下次审判若对不同目标使用，伤害提高20%。"
+			},
+			"glyph_of_devotion_aura": {
+				"name": "虔诚光环",
+				"description": "虔诚光环不再影响小队或团队成员，冷却时间缩短60秒。"
+			},
+			"glyph_of_holy_wrath": {
+				"name": "神圣愤怒",
+				"description": "神圣愤怒也能击昏元素生物、龙类和畸变怪。"
+			},
+			"glyph_of_divine_protection": {
+				"name": "圣佑术",
+				"description": "圣佑术的魔法减伤降至20%，另提供20%物理减伤。"
+			},
+			"glyph_of_templars_verdict": {
+				"name": "圣殿骑士的裁决",
+				"description": "圣殿骑士的裁决或驱邪术造成伤害后，受到的伤害降低10%，持续6秒。"
+			},
+			"glyph_of_avenging_wrath": {
+				"name": "复仇之怒",
+				"description": "复仇之怒期间周期性恢复最大生命值的1%。"
+			},
+			"glyph_of_consecration": {
+				"name": "奉献",
+				"description": "可在25码内的任意位置施放奉献。"
+			},
+			"glyph_of_focused_shield": {
+				"name": "聚焦之盾",
+				"description": "复仇者之盾少命中2个目标，伤害提高30%。"
+			},
+			"glyph_of_burden_of_guilt": {
+				"name": "罪状负担",
+				"description": "审判命中后使目标移动速度降低50%，持续2秒。"
+			},
+			"glyph_of_blinding_light": {
+				"name": "盲目之光",
+				"description": "盲目之光改为击倒目标3秒，不再致盲。"
+			},
+			"glyph_of_final_wrath": {
+				"name": "终极怒火",
+				"description": "神圣愤怒对生命值低于20%的目标额外造成50%伤害。"
+			},
+			"glyph_of_word_of_glory": {
+				"name": "荣耀圣令",
+				"description": "对友方目标施放荣耀圣令或永恒之火后，每消耗1点圣能使伤害提高3%，持续6秒。"
+			},
+			"glyph_of_illumination": {
+				"name": "启发",
+				"description": "神圣震击暴击时恢复1%法力，但神圣洞察的回蓝量降低10%。"
+			},
+			"glyph_of_harsh_words": {
+				"name": "严苛言辞",
+				"description": "荣耀圣令可对敌人使用，造成约等于治疗量的神圣伤害。不适用于永恒之火。"
+			},
+			"glyph_of_divinity": {
+				"name": "圣洁",
+				"description": "圣疗术额外恢复自身最大法力值的10%。"
+			},
+			"glyph_of_light_of_dawn": {
+				"name": "黎明圣光",
+				"description": "黎明圣光少影响2个目标，每个目标的治疗量提高25%。"
+			},
+			"glyph_of_blessed_life": {
+				"name": "神佑之体",
+				"description": "受到昏迷、恐惧或定身时，有50%的几率获得1点圣能，每20秒最多触发一次。"
+			},
+			"glyph_of_flash_of_light": {
+				"name": "圣光闪现",
+				"description": "对目标施放圣光闪现后，7秒内对其下一次治疗量提高10%。"
+			},
+			"glyph_of_denounce": {
+				"name": "谴责",
+				"description": "神圣震击使下次谴责的施法时间缩短0.5秒，最多叠加3层。"
+			},
+			"glyph_of_dazing_shield": {
+				"name": "眩晕之盾",
+				"description": "复仇者之盾使目标眩晕10秒。"
+			},
+			"glyph_of_immediate_truth": {
+				"name": "即时真理",
+				"description": "真理圣印的即时伤害提高40%，谴罚伤害降低50%。"
+			},
+			"glyph_of_beacon_of_light": {
+				"name": "圣光道标",
+				"description": "圣光道标不再触发公共冷却。"
+			},
+			"glyph_of_hammer_of_the_righteous": {
+				"name": "正义之锤",
+				"description": "正义之锤造成的物理伤害降低效果延长50%。"
+			},
+			"glyph_of_divine_storm": {
+				"name": "神圣风暴",
+				"description": "神圣风暴额外恢复自身最大生命值的5%。"
+			},
+			"glyph_of_the_alabaster_shield": {
+				"name": "洁白之盾",
+				"description": "成功格挡使下一次正义盾击伤害提高10%，最多1层。"
+			},
+			"glyph_of_divine_plea": {
+				"name": "神圣恳求",
+				"description": "神圣恳求回蓝量降低50%，冷却时间缩短50%。"
+			},
+			"glyph_of_holy_shock": {
+				"name": "神圣震击",
+				"description": "神圣震击治疗量降低50%，伤害提高50%。"
+			},
+			"glyph_of_inquisition": {
+				"name": "异端裁决",
+				"description": "击杀可获得经验或荣誉的敌人时，异端裁决持续时间延长30秒。"
+			},
+			"glyph_of_protector_of_the_innocent": {
+				"name": "无辜守护者",
+				"description": "用荣耀圣令治疗其他目标时，自身也获得相当于该治疗量20%的治疗。"
+			},
+			"glyph_of_the_battle_healer": {
+				"name": "战地治疗者",
+				"description": "洞察圣印的近战治疗改为治疗团队或小队中伤势最重的成员，治疗量为正常值的30%。"
+			},
+			"glyph_of_mass_exorcism": {
+				"name": "群体驱邪",
+				"description": "驱邪术射程缩短至近战范围，同时对主目标8码内所有敌人造成25%的伤害。"
+			},
+			"glyph_of_divine_shield": {
+				"name": "圣盾术",
+				"description": "圣盾术每移除一个有害效果恢复10%生命值，最多恢复最大生命值的50%。"
+			},
+			"glyph_of_hand_of_sacrifice": {
+				"name": "牺牲之手",
+				"description": "牺牲之手不再将伤害转移给圣骑士。"
+			}
+		},
+		"minor": {
+			"glyph_of_the_luminous_charger": {
+				"name": "光辉战马",
+				"description": "圣骑士职业坐骑散发圣光。"
+			},
+			"glyph_of_the_mounted_king": {
+				"name": "骑乘王者",
+				"description": "骑上圣骑士职业坐骑时自动为自己施放王者祝福。"
+			},
+			"glyph_of_contemplation": {
+				"name": "沉思",
+				"description": "学会沉思，跪下静思圣光的本质，享受片刻安宁。"
+			},
+			"glyph_of_winged_vengeance": {
+				"name": "复仇之翼",
+				"description": "复仇之怒显示四只翅膀。"
+			},
+			"glyph_of_seal_of_blood": {
+				"name": "鲜血圣印",
+				"description": "真理圣印改用鲜血圣印的视觉效果。"
+			},
+			"glyph_of_fire_from_the_heavens": {
+				"name": "天降神火",
+				"description": "审判和愤怒之锤暴击时召唤天火。"
+			},
+			"glyph_of_focused_wrath": {
+				"name": "集中怒火",
+				"description": "神圣愤怒只影响一个目标。"
+			},
+			"glyph_of_the_falling_avenger": {
+				"name": "坠落的复仇者",
+				"description": "复仇之怒期间缓慢下落。"
+			},
+			"glyph_of_the_righteous_retreat": {
+				"name": "正义撤退",
+				"description": "圣盾术期间使用炉石的速度提高50%。"
+			},
+			"glyph_of_bladed_judgment": {
+				"name": "利刃审判",
+				"description": "装备斧或剑时，审判会显示相应武器替代战锤。"
+			},
+			"glyph_of_the_exorcist": {
+				"name": "驱魔人",
+				"description": "驱邪术会显示将邪恶驱离目标的效果。"
+			},
+			"glyph_of_pillar_of_light": {
+				"name": "圣光之柱",
+				"description": "对其他玩家的治疗暴击时，其位置短暂出现一道小光柱。"
+			}
+		}
+	},
+	"priest": {
+		"major": {
+			"glyph_of_circle_of_healing": {
+				"name": "治疗之环",
+				"description": "治疗之环额外治疗一个目标，法力消耗提高35%。"
+			},
+			"glyph_of_purify": {
+				"name": "纯净术",
+				"description": "成功驱散魔法或疾病时，纯净术为目标恢复最大生命值的5%。"
+			},
+			"glyph_of_fade": {
+				"name": "渐隐术",
+				"description": "渐隐术还使受到的所有伤害降低10%。"
+			},
+			"glyph_of_fear_ward": {
+				"name": "防护恐惧结界",
+				"description": "防护恐惧结界冷却时间缩短60秒。"
+			},
+			"glyph_of_inner_sanctum": {
+				"name": "心灵圣殿",
+				"description": "心灵之火期间受到的法术伤害降低6%，心灵意志的移速加成提高6%。"
+			},
+			"glyph_of_holy_nova": {
+				"name": "神圣新星",
+				"description": "学会神圣新星。圣光爆发，对10码内所有敌人造成2477点神圣伤害，并在10码内最多5个目标之间平分525点治疗量。不产生威胁值。"
+			},
+			"glyph_of_inner_fire": {
+				"name": "心灵之火",
+				"description": "心灵之火提供的护甲提高50%。"
+			},
+			"glyph_of_deep_wells": {
+				"name": "深井",
+				"description": "光明之泉使用次数增加2次。"
+			},
+			"glyph_of_mass_dispel": {
+				"name": "群体驱散",
+				"description": "群体驱散可移除通常无法驱散的魔法效果。"
+			},
+			"glyph_of_psychic_horror": {
+				"name": "心灵惊骇",
+				"description": "心灵惊骇的冷却时间调整值为 −10 秒。"
+			},
+			"glyph_of_holy_fire": {
+				"name": "神圣之火",
+				"description": "神圣之火、惩击和真言术：慰的射程延长10码。"
+			},
+			"glyph_of_weakened_soul": {
+				"name": "虚弱灵魂",
+				"description": "真言术：盾造成的虚弱灵魂持续时间缩短2秒。"
+			},
+			"glyph_of_power_word_shield": {
+				"name": "真言术：盾",
+				"description": "真言术：盾吸收量的20%转为治疗。"
+			},
+			"glyph_of_spirit_of_redemption": {
+				"name": "救赎之魂",
+				"description": "救赎之魂持续时间延长10秒。"
+			},
+			"glyph_of_psychic_scream": {
+				"name": "心灵尖啸",
+				"description": "心灵尖啸和灵能魔的恐惧效果使目标原地颤抖，不再逃跑。"
+			},
+			"glyph_of_renew": {
+				"name": "恢复",
+				"description": "恢复每跳治疗量提高33%，持续时间缩短3秒。"
+			},
+			"glyph_of_scourge_imprisonment": {
+				"name": "天灾禁锢",
+				"description": "束缚亡灵施法时间缩短1秒。"
+			},
+			"glyph_of_mind_blast": {
+				"name": "心灵震爆",
+				"description": "心灵震爆暴击时使目标无法移动4秒。"
+			},
+			"glyph_of_dispel_magic": {
+				"name": "驱散魔法",
+				"description": "成功驱散魔法效果时，额外对目标造成4937点神圣伤害。"
+			},
+			"glyph_of_smite": {
+				"name": "惩击",
+				"description": "惩击对受真言术：慰影响的目标额外造成20%伤害，该额外伤害不触发救赎。"
+			},
+			"glyph_of_prayer_of_mending": {
+				"name": "愈合祷言",
+				"description": "愈合祷言首次治疗量提高60%，但使用次数减少1次。"
+			},
+			"glyph_of_levitate": {
+				"name": "漂浮术",
+				"description": "漂浮期间及结束后10秒内，移动速度提高15%。"
+			},
+			"glyph_of_reflective_shield": {
+				"name": "反射护盾",
+				"description": "将真言术：盾吸收伤害的70%反射给攻击者，不产生威胁值。"
+			},
+			"glyph_of_dispersion": {
+				"name": "消散",
+				"description": "消散冷却时间缩短15秒。"
+			},
+			"glyph_of_leap_of_faith": {
+				"name": "信仰飞跃",
+				"description": "信仰飞跃还会清除目标所有移动限制效果。"
+			},
+			"glyph_of_penance": {
+				"name": "苦修",
+				"description": "苦修法力消耗提高20%，可在移动中施放。"
+			},
+			"glyph_of_focused_mending": {
+				"name": "专注愈合",
+				"description": "愈合祷言只在目标和施法者之间弹跳。"
+			},
+			"glyph_of_mind_spike": {
+				"name": "心灵尖刺",
+				"description": "非瞬发心灵尖刺命中后，9秒内下一次心灵震爆施法时间缩短50%，最多叠加2层。"
+			},
+			"glyph_of_binding_heal": {
+				"name": "联结治疗",
+				"description": "联结治疗额外治疗20码内的第三个友方目标，法力消耗提高35%。"
+			},
+			"glyph_of_mind_flay": {
+				"name": "精神鞭笞",
+				"description": "精神鞭笞不再减速。每次造成伤害使自身移动速度提高15%，持续5秒，最多叠加3层。"
+			},
+			"glyph_of_shadow_word_death": {
+				"name": "暗言术：灭",
+				"description": "暗言术：灭可随时施放，对生命值高于20%的目标仅造成25%伤害且不产生暗影宝珠。每次施放还会对自身造成等同于攻击高于20%生命值敌人的伤害。"
+			},
+			"glyph_of_vampiric_embrace": {
+				"name": "吸血鬼的拥抱",
+				"description": "吸血鬼的拥抱额外将50%的伤害转为治疗，持续时间缩短5秒。"
+			},
+			"glyph_of_lightspring": {
+				"name": "光明之泉",
+				"description": "光明之泉不再自动治疗附近目标，玩家可点击接受治疗，治疗量提高50%。"
+			},
+			"glyph_of_lightwell": {
+				"name": "光明之泉",
+				"description": "光明之泉不再自动治疗附近目标，玩家可点击接受治疗，治疗量提高50%。"
+			}
+		},
+		"minor": {
+			"glyph_of_shadow_ravens": {
+				"name": "暗影渡鸦",
+				"description": "暗影宝珠外观变为暗影渡鸦。"
+			},
+			"glyph_of_borrowed_time": {
+				"name": "争分夺秒",
+				"description": "争分夺秒获得可见的视觉效果。"
+			},
+			"glyph_of_shackle_undead": {
+				"name": "束缚亡灵",
+				"description": "改变束缚亡灵的外观。"
+			},
+			"glyph_of_dark_archangel": {
+				"name": "黑暗大天使",
+				"description": "对目标施加噬灵疫病后化身黑暗大天使，持续8秒。"
+			},
+			"glyph_of_shadow": {
+				"name": "暗影",
+				"description": "降低暗影形态的透明度。"
+			},
+			"glyph_of_the_heavens": {
+				"name": "天界",
+				"description": "漂浮术期间目标看起来像在腾云驾雾。"
+			},
+			"glyph_of_confession": {
+				"name": "忏悔",
+				"description": "学会忏悔，迫使友方目标说出一个秘密。"
+			},
+			"glyph_of_holy_resurrection": {
+				"name": "神圣复活",
+				"description": "施放复活术期间，目标沐浴在圣光中。"
+			},
+			"glyph_of_the_valkyr": {
+				"name": "瓦格里",
+				"description": "救赎之魂期间外观变为瓦格里。"
+			},
+			"glyph_of_shadowy_friends": {
+				"name": "暗影伙伴",
+				"description": "暗影形态也影响你的非战斗宠物。"
+			},
+			"glyph_of_angels": {
+				"name": "天使",
+				"description": "治疗法术使你短暂长出天使之翼。"
+			},
+			"glyph_of_the_sha": {
+				"name": "煞魔",
+				"description": "暗影魔和摧心魔变成煞兽。"
+			},
+			"glyph_of_shifted_appearances": {
+				"name": "移形换影",
+				"description": "虚空转移使你与目标互换外观数秒，对骑乘中的玩家无效。"
+			},
+			"glyph_of_inspired_hymns": {
+				"name": "灵感赞美诗",
+				"description": "引导赞美诗时，头顶出现一个灵魂。"
+			}
+		}
+	},
+	"rogue": {
+		"major": {
+			"glyph_of_shadow_walk": {
+				"name": "暗影行走",
+				"description": "暗影行走期间侦测潜行的能力也会提高。"
+			},
+			"glyph_of_ambush": {
+				"name": "伏击",
+				"description": "伏击距离延长5码。"
+			},
+			"glyph_of_blade_flurry": {
+				"name": "剑刃乱舞",
+				"description": "剑刃乱舞期间攻击施加非致命毒药的概率提高30%。"
+			},
+			"glyph_of_sharp_knives": {
+				"name": "锋利飞刀",
+				"description": "刀扇破坏目标护甲，为每个目标施加一层破甲效果。"
+			},
+			"glyph_of_recuperate": {
+				"name": "养精蓄锐",
+				"description": "养精蓄锐的治疗量额外提高最大生命值的1%。"
+			},
+			"glyph_of_evasion": {
+				"name": "闪避",
+				"description": "闪避持续时间延长5秒。"
+			},
+			"glyph_of_recovery": {
+				"name": "复原",
+				"description": "养精蓄锐期间从其他来源受到的治疗提高20%。"
+			},
+			"glyph_of_expose_armor": {
+				"name": "破甲",
+				"description": "破甲一次施加3层破甲效果。"
+			},
+			"glyph_of_feint": {
+				"name": "佯攻",
+				"description": "佯攻持续时间延长2秒。"
+			},
+			"glyph_of_garrote": {
+				"name": "锁喉",
+				"description": "锁喉沉默时间延长1秒。"
+			},
+			"glyph_of_gouge": {
+				"name": "凿击",
+				"description": "使用凿击时不再要求目标面向你。"
+			},
+			"glyph_of_smoke_bomb": {
+				"name": "烟雾弹",
+				"description": "烟雾弹持续时间延长2秒。"
+			},
+			"glyph_of_cheap_shot": {
+				"name": "偷袭",
+				"description": "偷袭持续时间延长0.5秒。"
+			},
+			"glyph_of_hemorraghing_veins": {
+				"name": "出血动脉",
+				"description": "鲜血迸溅的增伤效果也适用于受出血影响的目标。"
+			},
+			"glyph_of_kick": {
+				"name": "脚踢",
+				"description": "脚踢冷却时间延长4秒，成功打断施法时冷却时间缩短6秒。"
+			},
+			"glyph_of_redirect": {
+				"name": "转嫁",
+				"description": "转嫁冷却时间缩短50秒。"
+			},
+			"glyph_of_shiv": {
+				"name": "毒刃",
+				"description": "毒刃冷却时间缩短3秒。"
+			},
+			"glyph_of_sprint": {
+				"name": "疾跑",
+				"description": "疾跑的移动速度加成额外提高30%。"
+			},
+			"glyph_of_vendetta": {
+				"name": "宿敌",
+				"description": "宿敌的伤害加成降低5%，持续时间延长10秒。"
+			},
+			"glyph_of_stealth": {
+				"name": "潜行",
+				"description": "潜行冷却时间缩短4秒。"
+			},
+			"glyph_of_deadly_momentum": {
+				"name": "致命冲动",
+				"description": "击杀能提供经验或荣誉的敌人时，将切割和养精蓄锐刷新至原始持续时间。"
+			},
+			"glyph_of_cloak_of_shadows": {
+				"name": "暗影斗篷",
+				"description": "暗影斗篷期间受到的物理伤害降低40%。"
+			},
+			"glyph_of_vanish": {
+				"name": "消失",
+				"description": "消失持续时间延长2秒。"
+			},
+			"glyph_of_blind": {
+				"name": "致盲",
+				"description": "致盲同时移除会使其提前中止的所有持续伤害效果。"
+			}
+		},
+		"minor": {
+			"glyph_of_decoy": {
+				"name": "诱饵",
+				"description": "消失时在原地短暂留下一个酷似自己的幻象。"
+			},
+			"glyph_of_detection": {
+				"name": "侦测",
+				"description": "学会侦测，集中注意力尝试发现某些生物。"
+			},
+			"glyph_of_hemorrhage": {
+				"name": "出血",
+				"description": "出血仅对已有流血效果的目标造成后续持续伤害。"
+			},
+			"glyph_of_pick_pocket": {
+				"name": "搜索",
+				"description": "搜索距离延长5码。"
+			},
+			"glyph_of_distract": {
+				"name": "扰乱",
+				"description": "扰乱射程延长5码。"
+			},
+			"glyph_of_pick_lock": {
+				"name": "开锁",
+				"description": "开锁施法时间缩短100%。"
+			},
+			"glyph_of_safe_fall": {
+				"name": "安全降落",
+				"description": "提高安全降落允许的无伤坠落高度。"
+			},
+			"glyph_of_blurred_speed": {
+				"name": "模糊速度",
+				"description": "疾跑期间可以在水面行走。"
+			},
+			"glyph_of_poisons": {
+				"name": "毒药",
+				"description": "给武器涂毒的速度提高50%。"
+			},
+			"glyph_of_killing_spree": {
+				"name": "杀戮盛筵",
+				"description": "杀戮盛筵结束后回到起始位置。"
+			},
+			"glyph_of_tricks_of_the_trade": {
+				"name": "嫁祸诀窍",
+				"description": "嫁祸诀窍不再消耗能量，也不再提高目标造成的伤害。"
+			},
+			"glyph_of_disguise": {
+				"name": "伪装",
+				"description": "搜索敌对人型生物时复制其外观，持续5分钟，进入战斗后解除。"
+			},
+			"glyph_of_headhunting": {
+				"name": "猎头",
+				"description": "无论装备何种武器，投掷和致命投掷都会扔出斧头。"
+			},
+			"glyph_of_improved_distraction": {
+				"name": "强化扰乱",
+				"description": "扰乱会在目标位置召唤诱饵。"
+			}
+		}
+	},
+	"shaman": {
+		"major": {
+			"glyph_of_unstable_earth": {
+				"name": "动荡大地",
+				"description": "地震术还使目标移动速度降低40%，持续3秒。"
+			},
+			"glyph_of_chain_lightning": {
+				"name": "闪电链",
+				"description": "闪电链额外命中2个目标，伤害降低10%。"
+			},
+			"glyph_of_spirit_walk": {
+				"name": "幽魂步",
+				"description": "幽魂步冷却时间缩短25%。"
+			},
+			"glyph_of_capacitor_totem": {
+				"name": "电能图腾",
+				"description": "电能图腾充能时间缩短2秒。"
+			},
+			"glyph_of_purge": {
+				"name": "净化术",
+				"description": "净化术额外驱散一个魔法效果，但有6秒冷却时间。"
+			},
+			"glyph_of_fire_elemental_totem": {
+				"name": "火元素图腾",
+				"description": "火元素图腾冷却时间和持续时间均缩短50%。"
+			},
+			"glyph_of_fire_nova": {
+				"name": "火焰新星",
+				"description": "火焰新星半径扩大5码。"
+			},
+			"glyph_of_flame_shock": {
+				"name": "烈焰震击",
+				"description": "烈焰震击造成伤害时，为你恢复相当于伤害量30%的生命值。"
+			},
+			"glyph_of_wind_shear": {
+				"name": "风剪",
+				"description": "风剪对该系法术的封锁时间延长1秒，冷却时间延长3秒。"
+			},
+			"glyph_of_healing_stream_totem": {
+				"name": "治疗之泉图腾",
+				"description": "治疗之泉图腾治疗盟友时，使其受到的火焰、冰霜和自然伤害降低10%，持续6秒。"
+			},
+			"glyph_of_healing_wave": {
+				"name": "治疗波",
+				"description": "用治疗波治疗他人时，你也获得相当于治疗量20%的治疗。"
+			},
+			"glyph_of_totemic_recall": {
+				"name": "图腾召回",
+				"description": "召回图腾时返还全部法力消耗。"
+			},
+			"glyph_of_telluric_currents": {
+				"name": "传导魔流",
+				"description": "闪电箭命中敌人时恢复2%法力值。"
+			},
+			"glyph_of_grounding_totem": {
+				"name": "根基图腾",
+				"description": "根基图腾将下一个有害法术反射给施法者，不再吸收该法术。冷却时间延长20秒。"
+			},
+			"glyph_of_spiritwalkers_grace": {
+				"name": "灵魂行者的恩赐",
+				"description": "灵魂行者的恩赐持续时间延长5秒。"
+			},
+			"glyph_of_water_shield": {
+				"name": "水之护盾",
+				"description": "水之护盾受击时恢复的法力提高50%，被动回蓝降低15%。"
+			},
+			"glyph_of_cleansing_waters": {
+				"name": "净化之水",
+				"description": "驱散盟友身上的有害魔法或诅咒时，为其恢复相当于你最大生命值5%的生命值。"
+			},
+			"glyph_of_frost_shock": {
+				"name": "冰霜震击",
+				"description": "冰霜震击触发的冷却时间缩短2秒。"
+			},
+			"glyph_of_chaining": {
+				"name": "连锁",
+				"description": "治疗链跳跃距离提高100%，但有2秒冷却时间。"
+			},
+			"glyph_of_healing_storm": {
+				"name": "治疗风暴",
+				"description": "每层漩涡武器还使直接治疗量提高20%。"
+			},
+			"glyph_of_ghost_wolf": {
+				"name": "幽魂之狼",
+				"description": "幽魂之狼形态下受到的减速效果减弱。"
+			},
+			"glyph_of_thunder": {
+				"name": "雷霆",
+				"description": "雷霆风暴冷却时间缩短10秒。"
+			},
+			"glyph_of_feral_spirit": {
+				"name": "野性狼魂",
+				"description": "野性狼魂的灵魂狩猎治疗量提高40%。"
+			},
+			"glyph_of_riptide": {
+				"name": "激流",
+				"description": "激流不再有冷却时间，但初始直接治疗量降低75%。"
+			},
+			"glyph_of_shamanistic_rage": {
+				"name": "萨满之怒",
+				"description": "激活萨满之怒时清除自身所有可驱散的有害魔法效果。"
+			},
+			"glyph_of_hex": {
+				"name": "妖术",
+				"description": "妖术冷却时间缩短10秒。"
+			},
+			"glyph_of_totemic_vigor": {
+				"name": "图腾活力",
+				"description": "图腾生命值提高，数值相当于你最大生命值的5%。"
+			},
+			"glyph_of_lightning_shield": {
+				"name": "闪电之盾",
+				"description": "闪电之盾触发后，受到的伤害降低10%，持续6秒。"
+			},
+			"glyph_of_purging": {
+				"name": "净化之力",
+				"description": "成功净化目标后获得一层漩涡武器。"
+			},
+			"glyph_of_eternal_earth": {
+				"name": "永恒大地",
+				"description": "闪电箭有几率为当前大地之盾增加一次充能，最多9次。"
+			}
+		},
+		"minor": {
+			"glyph_of_the_lakestrider": {
+				"name": "踏浪者",
+				"description": "幽魂之狼形态自动获得水上行走。"
+			},
+			"glyph_of_lava_lash": {
+				"name": "熔岩猛击",
+				"description": "熔岩猛击不再向附近目标传播烈焰震击。"
+			},
+			"glyph_of_astral_recall": {
+				"name": "星界传送",
+				"description": "星界传送冷却时间缩短5分钟。"
+			},
+			"glyph_of_far_sight": {
+				"name": "视界术",
+				"description": "室内也能使用视界术。"
+			},
+			"glyph_of_the_spectral_wolf": {
+				"name": "幽灵狼",
+				"description": "幽魂之狼的外观变为大型幽灵狼。"
+			},
+			"glyph_of_totemic_encirclement": {
+				"name": "图腾环绕",
+				"description": "放置图腾时，为其他未激活的元素各放置一个空图腾。这些图腾有5点生命值，无其他效果。"
+			},
+			"glyph_of_thunderstorm": {
+				"name": "雷霆风暴",
+				"description": "移除雷霆风暴的击退效果。"
+			},
+			"glyph_of_deluge": {
+				"name": "洪流",
+				"description": "治疗链呈现水流外观。"
+			},
+			"glyph_of_spirit_raptors": {
+				"name": "幽灵迅猛龙",
+				"description": "幽灵狼变为幽灵迅猛龙。"
+			},
+			"glyph_of_lingering_ancestors": {
+				"name": "先祖留影",
+				"description": "用先祖之魂复活他人后，先祖的幽魂会跟随对方一小段时间。"
+			},
+			"glyph_of_spirit_wolf": {
+				"name": "灵魂之狼",
+				"description": "灵魂状态下也能使用幽魂之狼。"
+			},
+			"glyph_of_flaming_serpent": {
+				"name": "烈焰之蛇",
+				"description": "灼热图腾的外观变为沃金的毒蛇守卫。"
+			},
+			"glyph_of_the_compy": {
+				"name": "美颌龙",
+				"description": "妖术将敌人变成美颌龙。"
+			},
+			"glyph_of_elemental_familiars": {
+				"name": "元素魔宠",
+				"description": "随机召唤火焰、水或自然魔宠。不同类型的魔宠容易打架。"
+			},
+			"glyph_of_astral_fixation": {
+				"name": "星界定位",
+				"description": "星界传送将你送至主城的大地神殿。"
+			},
+			"glyph_of_rain_of_frogs": {
+				"name": "蛙雨",
+				"description": "在指定地点召唤一场青蛙雨。"
+			}
+		}
+	},
+	"warlock": {
+		"major": {
+			"glyph_of_conflagrate": {
+				"name": "燃烧",
+				"description": "燃烧无需献祭也可使目标减速。"
+			},
+			"glyph_of_siphon_life": {
+				"name": "生命虹吸",
+				"description": "献祭每次造成持续伤害时恢复最大生命值的0.5%。"
+			},
+			"glyph_of_fear": {
+				"name": "恐惧术",
+				"description": "恐惧术使目标原地颤抖，不再逃跑。"
+			},
+			"glyph_of_demon_training": {
+				"name": "恶魔训练",
+				"description": "强化恶魔技能。邪能小鬼的火焰箭施法时间缩短50%，每次连发3枚。虚空领主总护甲提高10%。破坏魔的迷惑还会移除目标身上所有持续伤害。眼魔使用复制魔法时也为你提供等量治疗。愤怒卫士总生命值提高20%。"
+			},
+			"glyph_of_healthstone": {
+				"name": "治疗石",
+				"description": "治疗石的治疗量提高100%，在10秒内逐渐恢复。"
+			},
+			"glyph_of_curse_of_the_elements": {
+				"name": "元素诅咒",
+				"description": "元素诅咒额外影响附近2个目标。"
+			},
+			"glyph_of_imp_swarm": {
+				"name": "小鬼成群",
+				"description": "恶魔学识专精可学会小鬼成群，从扭曲虚空召唤4只野生小鬼攻击目标。冷却期间野生小鬼的被动效果暂停。小鬼成群的冷却受法术急速影响，野生小鬼的冷却时间额外延长4秒。"
+			},
+			"glyph_of_havoc": {
+				"name": "浩劫",
+				"description": "浩劫额外获得3次充能，冷却时间延长35秒。"
+			},
+			"glyph_of_soulstone": {
+				"name": "灵魂石",
+				"description": "通过灵魂石复活的玩家恢复100%生命值。"
+			},
+			"glyph_of_unstable_affliction": {
+				"name": "痛苦无常",
+				"description": "痛苦无常施法时间缩短25%。"
+			},
+			"glyph_of_soul_consumption": {
+				"name": "吞噬灵魂",
+				"description": "使用吸取灵魂、混乱之箭或在恶魔形态下击杀能提供经验或荣誉的目标后，恢复最大生命值的20%。"
+			},
+			"glyph_of_curse_of_exhaustion": {
+				"name": "疲劳诅咒",
+				"description": "疲劳诅咒使目标移动速度降低30%，持续时间减半，冷却时间为10秒。"
+			},
+			"glyph_of_drain_life": {
+				"name": "吸取生命",
+				"description": "吸取生命治疗量提高30%。"
+			},
+			"glyph_of_demon_hunting": {
+				"name": "恶魔狩猎",
+				"description": "恶魔学识专精可学会黑暗神化。受到的物理伤害降低10%，魔法伤害降低15%，并可使用多种恶魔技能。灵魂碎裂变为嘲讽目标的挑衅，暮光结界变为吸收所有系别伤害的怒气结界，暗影箭变为恶魔斩，恐惧术变为沉睡。"
+			},
+			"glyph_of_ember_tap": {
+				"name": "灰烬转换",
+				"description": "灰烬转换额外恢复5%生命值，在10秒内逐渐恢复。"
+			},
+			"glyph_of_demonic_circle": {
+				"name": "恶魔法阵",
+				"description": "恶魔法阵冷却时间缩短4秒。"
+			},
+			"glyph_of_unending_resolve": {
+				"name": "不灭决心",
+				"description": "不灭决心减伤效果降低20%，冷却时间缩短60秒。"
+			},
+			"glyph_of_life_tap": {
+				"name": "生命分流",
+				"description": "生命分流不再消耗生命值，改为吸收受到的治疗。效果可叠加，持续30秒。"
+			},
+			"glyph_of_eternal_resolve": {
+				"name": "永恒决心",
+				"description": "战场和竞技场外，痛苦无常、腐蚀术、末日降临和痛楚的持续时间延长50%，伤害降低20%。战场和竞技场内，不灭决心无法主动使用，改为被动降低10%所有来源的伤害。"
+			},
+			"glyph_of_supernova": {
+				"name": "超新星",
+				"description": "死亡时，每持有一枚爆燃灰烬就对8码内所有敌人造成相当于你最大生命值10%的伤害。"
+			}
+		},
+		"minor": {
+			"glyph_of_hand_of_guldan": {
+				"name": "古尔丹之手",
+				"description": "古尔丹之手可以指定地面位置施放。"
+			},
+			"glyph_of_verdant_spheres": {
+				"name": "翠绿魔珠",
+				"description": "灵魂碎片变为翠绿魔珠。"
+			},
+			"glyph_of_nightmares": {
+				"name": "梦魇",
+				"description": "地狱战马和恐惧战马可在水面奔跑，并留下火焰轨迹。"
+			},
+			"glyph_of_felguard": {
+				"name": "恶魔卫士",
+				"description": "恶魔卫士随机装备背包中的一把双手斧、双手剑或长柄武器。"
+			},
+			"glyph_of_health_funnel": {
+				"name": "生命通道",
+				"description": "生命通道立即恢复恶魔15%的生命值，冷却时间为10秒。"
+			},
+			"glyph_of_subtlety": {
+				"name": "敏锐",
+				"description": "脱离战斗时隐藏灵魂碎片。"
+			},
+			"glyph_of_shadow_bolt": {
+				"name": "暗影箭",
+				"description": "暗影箭分裂成3次较小的攻击。"
+			},
+			"glyph_of_carrion_swarm": {
+				"name": "腐臭蜂群",
+				"description": "腐臭蜂群不再击退目标。"
+			},
+			"glyph_of_falling_meteor": {
+				"name": "陨石坠落",
+				"description": "下落时使用恶魔飞跃会快速落地，且不会因坠落伤害死亡。"
+			},
+			"glyph_of_unending_breath": {
+				"name": "魔息术",
+				"description": "魔息术使目标游泳速度提高20%。"
+			},
+			"glyph_of_eye_of_kilrogg": {
+				"name": "基尔罗格之眼",
+				"description": "基尔罗格之眼不再潜行，可以放置恶魔法阵，但必须在术士视线内。移动速度提高50%，并可在允许飞行坐骑的区域飞行。"
+			},
+			"glyph_of_subjugate_demon": {
+				"name": "奴役恶魔",
+				"description": "奴役恶魔施法时间缩短50%。"
+			},
+			"glyph_of_soulwell": {
+				"name": "灵魂之井",
+				"description": "灵魂之井散发诡异的光芒。"
+			},
+			"glyph_of_crimson_banish": {
+				"name": "猩红放逐",
+				"description": "放逐术变为红色。"
+			},
+			"glyph_of_gateway_attunement": {
+				"name": "传送门感应",
+				"description": "靠近恶魔传送门时自动使用。"
+			}
+		}
+	},
+	"warrior": {
+		"major": {
+			"glyph_of_long_charge": {
+				"name": "长距冲锋",
+				"description": "冲锋距离延长5码。"
+			},
+			"glyph_of_unending_rage": {
+				"name": "无尽怒火",
+				"description": "怒气上限提高20点。"
+			},
+			"glyph_of_enraged_speed": {
+				"name": "激怒加速",
+				"description": "激怒期间移动速度提高20%。"
+			},
+			"glyph_of_hindering_strikes": {
+				"name": "阻碍打击",
+				"description": "英勇打击和顺劈斩使目标移动速度降低50%，持续8秒。"
+			},
+			"glyph_of_heavy_repercussions": {
+				"name": "强力反击",
+				"description": "盾牌格挡期间，盾牌猛击额外造成50%伤害。"
+			},
+			"glyph_of_bloodthirst": {
+				"name": "嗜血",
+				"description": "嗜血的治疗量提高100%。"
+			},
+			"glyph_of_rude_interruption": {
+				"name": "粗暴打断",
+				"description": "拳击成功打断法术后，伤害提高6%，持续20秒。"
+			},
+			"glyph_of_gag_order": {
+				"name": "禁令",
+				"description": "拳击和英勇投掷还会沉默目标3秒，对玩家无效。"
+			},
+			"glyph_of_blitz": {
+				"name": "闪电冲锋",
+				"description": "冲锋额外定身并减速附近2个目标。"
+			},
+			"glyph_of_mortal_strike": {
+				"name": "致死打击",
+				"description": "目标受到你的致死打击影响时，你受到的治疗提高10%。"
+			},
+			"glyph_of_die_by_the_sword": {
+				"name": "剑在人在",
+				"description": "剑在人在期间，每次压制延长其持续时间1秒，每次狂风打击延长0.5秒。"
+			},
+			"glyph_of_hamstring": {
+				"name": "断筋",
+				"description": "消耗怒气施加断筋后，下一次断筋的怒气消耗降低100%。"
+			},
+			"glyph_of_hold_the_line": {
+				"name": "坚守阵地",
+				"description": "成功招架后，下一次复仇的伤害提高50%。"
+			},
+			"glyph_of_shield_slam": {
+				"name": "盾牌猛击",
+				"description": "盾牌猛击额外驱散一个魔法效果。"
+			},
+			"glyph_of_hoarse_voice": {
+				"name": "沙哑嗓音",
+				"description": "战斗怒吼和命令怒吼的冷却时间和怒气生成量均降低50%。"
+			},
+			"glyph_of_sweeping_strikes": {
+				"name": "横扫攻击",
+				"description": "横扫攻击命中目标时获得1点怒气。"
+			},
+			"glyph_of_resonating_power": {
+				"name": "共鸣之力",
+				"description": "雷霆一击的伤害和冷却时间均提高50%。"
+			},
+			"glyph_of_victory_rush": {
+				"name": "乘胜追击",
+				"description": "乘胜追击的总治疗量提高50%。选用胜利在望天赋时无效。"
+			},
+			"glyph_of_raging_wind": {
+				"name": "怒风",
+				"description": "怒击命中使下次旋风斩伤害提高10%。"
+			},
+			"glyph_of_whirlwind": {
+				"name": "旋风斩",
+				"description": "旋风斩半径扩大4码。"
+			},
+			"glyph_of_death_from_above": {
+				"name": "天降死神",
+				"description": "英勇飞跃冷却时间缩短15秒。"
+			},
+			"glyph_of_victorious_throw": {
+				"name": "胜利投掷",
+				"description": "乘胜追击和胜利在望的射程延长15码。"
+			},
+			"glyph_of_spell_reflection": {
+				"name": "法术反射",
+				"description": "法术反射冷却时间缩短5秒。"
+			},
+			"glyph_of_shield_wall": {
+				"name": "盾墙",
+				"description": "盾墙额外减伤20%，冷却时间延长2分钟。"
+			},
+			"glyph_of_colossus_smash": {
+				"name": "巨人打击",
+				"description": "巨人打击额外对目标施加破甲攻击效果。"
+			},
+			"glyph_of_bull_rush": {
+				"name": "蛮牛冲锋",
+				"description": "冲锋额外产生15点怒气。"
+			},
+			"glyph_of_recklessness": {
+				"name": "鲁莽",
+				"description": "鲁莽的暴击率加成降低12%，持续时间延长50%。"
+			},
+			"glyph_of_incite": {
+				"name": "激动",
+				"description": "使用挫志怒吼后，接下来3次英勇打击或顺劈斩不消耗怒气。"
+			},
+			"glyph_of_impaling_throws": {
+				"name": "穿刺投掷",
+				"description": "在10码外使用英勇投掷会将斧头留在目标身上。靠近至5码内可取回斧头，重置英勇投掷的冷却。"
+			},
+			"glyph_of_the_executor": {
+				"name": "处决者",
+				"description": "用斩杀击杀敌人时获得30点怒气。"
+			}
+		},
+		"minor": {
+			"glyph_of_mystic_shout": {
+				"name": "神秘怒吼",
+				"description": "战斗怒吼和命令怒吼使你悬空1秒。"
+			},
+			"glyph_of_bloodcurdling_shout": {
+				"name": "惊魂怒吼",
+				"description": "战斗怒吼和命令怒吼会吓跑小动物。"
+			},
+			"glyph_of_gushing_wound": {
+				"name": "血流不止",
+				"description": "重伤的流血效果更加明显。"
+			},
+			"glyph_of_mighty_victory": {
+				"name": "强力胜利",
+				"description": "乘胜追击或胜利在望为你恢复生命值时，你的体型略微增大。"
+			},
+			"glyph_of_bloody_healing": {
+				"name": "浴血治疗",
+				"description": "重伤生效时，绷带对你的治疗量提高20%。"
+			},
+			"glyph_of_intimidating_shout": {
+				"name": "破胆怒吼",
+				"description": "破胆怒吼使所有目标原地颤抖，不再逃跑。"
+			},
+			"glyph_of_thunder_strike": {
+				"name": "雷霆打击",
+				"description": "雷霆一击附带闪电视觉效果。"
+			},
+			"glyph_of_crow_feast": {
+				"name": "群鸦盛宴",
+				"description": "斩杀暴击时召来一群食腐鸟。"
+			},
+			"glyph_of_burning_anger": {
+				"name": "燃烧怒火",
+				"description": "激怒时全身燃起火焰。"
+			},
+			"glyph_of_the_blazing_trail": {
+				"name": "烈焰之路",
+				"description": "冲锋时在身后留下一道火焰轨迹。"
+			},
+			"glyph_of_the_raging_whirlwind": {
+				"name": "狂怒旋风",
+				"description": "旋风斩在6秒内提供15点怒气，期间自动攻击不再产生怒气。"
+			},
+			"glyph_of_the_subtle_defender": {
+				"name": "低调防御者",
+				"description": "移除防御姿态的威胁值加成。"
+			},
+			"glyph_of_the_watchful_eye": {
+				"name": "警惕之眼",
+				"description": "援护自动选择25码内生命值最低的小队或团队成员。"
+			},
+			"glyph_of_the_weaponmaster": {
+				"name": "武器大师",
+				"description": "怒吼使你的武器随机变为主背包中一件武器的外观，持续10分钟。"
+			}
+		}
+	}
+}

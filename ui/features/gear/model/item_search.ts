@@ -1,3 +1,4 @@
+import { gearTag } from '@i18n/gear';
 import { professionNames } from '@sim/proto/names';
 
 import { ItemDataFields, ItemListType } from '../types';
@@ -34,7 +35,7 @@ export const matchesSearch = <T extends ItemListType>(query: string, itemData: I
 
 	const searchQuery = formatSearchQuery(query).split(' ');
 	const name = formatSearchQuery(itemData.searchText);
-	const nameDescription = formatSearchQuery(itemData.nameDescription);
+	const nameDescription = formatSearchQuery(itemData.nameDescription + ' ' + gearTag(itemData.nameDescription));
 	const sourceNames = itemSourceSearchNames(itemData, getNpcName);
 
 	for (const term of searchQuery) {

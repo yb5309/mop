@@ -3,9 +3,11 @@ import { join } from 'node:path';
 
 import { describe, expect, it } from 'vitest';
 
+import { supportedLanguages } from './locale_service';
+
 const ROOT = join(import.meta.dirname, '..', '..');
 const UI = join(ROOT, 'ui');
-const LOCALES = ['en', 'fr'];
+const LOCALES = Object.keys(supportedLanguages);
 const DEFAULT_NAMESPACE = 'translation';
 
 const sourceFiles = (dir: string): Array<string> =>
@@ -36,7 +38,7 @@ const requests = (): Array<{ key: string; namespace: string; file: string }> => 
 };
 
 describe('locale keys', () => {
-	it('finds every key ui/ asks for in both locales', () => {
+	it('finds every key ui/ asks for in all locales', () => {
 		const bundles = new Map(
 			LOCALES.flatMap(locale => [...new Set(requests().map(r => r.namespace))].map(ns => [`${locale}:${ns}`, bundle(locale, ns)] as const)),
 		);

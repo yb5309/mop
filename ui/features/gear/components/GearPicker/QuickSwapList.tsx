@@ -1,4 +1,5 @@
 import type { UIEnchant as Enchant, UIGem as Gem } from '@generated/proto/ui';
+import { gearName } from '@i18n/gear';
 import { ActionId } from '@sim/proto/action_id';
 import { Button } from '@ui-kit/Button';
 import { useActionId } from '@ui-kit/hooks/useActionId';
@@ -36,14 +37,14 @@ const QuickSwapRow = <T extends QuickSwapItem>({ entry, onItemClick }: { entry: 
 					onItemClick(entry.item);
 				}}>
 				<img
-					alt={entry.item.name}
+					alt={gearName(entry.item)}
 					className="static inset-gem z-1 mr-1 inline-block size-gem-inner shrink-0 cursor-pointer rounded-none bg-cover bg-center bg-no-repeat"
 					data-testid="gem-icon"
 					style={cssVars({ '--gem-width': '2.5rem' })}
 					src={iconUrl || undefined}
 				/>
 				<span className={clsx('truncate text-left', itemQualityClassName(entry.item.quality))} data-testid="tooltip-quick-swap__label">
-					{entry.item.name}
+					{gearName(entry.item)}
 				</span>
 			</a>
 		</li>

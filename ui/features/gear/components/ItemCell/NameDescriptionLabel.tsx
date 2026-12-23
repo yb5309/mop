@@ -1,3 +1,4 @@
+import { gearTag } from '@i18n/gear';
 import type { ClassValue } from 'clsx';
 import clsx from 'clsx';
 
@@ -9,6 +10,6 @@ export interface NameDescriptionLabelProps {
 
 export const NameDescriptionLabel = ({ nameDescription, className, flush }: NameDescriptionLabelProps) => (
 	<small className={clsx('text-ui text-quality-uncommon', flush ? 'ml-0' : 'ml-1', className)} data-testid="heroic-label">
-		({nameDescription})
+		({gearTag(nameDescription)})
 	</small>
 );

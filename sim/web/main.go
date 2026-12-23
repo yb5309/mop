@@ -51,6 +51,13 @@ func main() {
 	var skipVersionCheck = flag.Bool("nvc", false, "set true to skip version check")
 
 	flag.Parse()
+	if desktopCheck != nil && desktopCheck() {
+		return
+	}
+	if *desktop {
+		*launch, *skipVersionCheck, *useFS, *wasm = false, true, !hasBundledDesktop(), false
+		*host = "127.0.0.1:39457"
+	}
 
 	fmt.Printf("Version: %s\n", Version)
 	if !*skipVersionCheck && Version != "development" {
@@ -275,6 +282,7 @@ func (s *server) handleAsyncAPI(w http.ResponseWriter, r *http.Request) {
 	//  these changes will be consumed by the goroutine below so the asyncProgress endpoint can fetch the results.
 	reporter := make(chan *proto.ProgressMetrics, 100)
 	requestId := r.URL.Query().Get("requestId")
+	started := time.Now()
 	handler.handle(msg, reporter, requestId)
 
 	// Generate a new async simulation
@@ -318,6 +326,9 @@ func (s *server) handleAsyncAPI(w http.ResponseWriter, r *http.Request) {
 					simProgress.latestProgress.Store(progMetric)
 				}
 				if isFinalProgress(progMetric) {
+					if result := progMetric.FinalRaidResult; reportTiming != nil && result != nil && result.Error == nil {
+						reportTiming(result.IterationsDone, time.Since(started))
+					}
 					return
 				}
 			}
@@ -425,6 +436,9 @@ func protoParsePreview(body []byte) string {
 }
 
 func corsMiddleware(next http.Handler) http.Handler {
+	if *desktop {
+		return next
+	}
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Access-Control-Allow-Origin", "*")
 		w.Header().Set("Access-Control-Allow-Methods", "POST, GET, OPTIONS, PUT, DELETE")
@@ -475,6 +489,11 @@ func (s *server) runServer(useFS bool, host string, launchBrowser bool, simName 
 		}
 		fs.ServeHTTP(resp, req)
 	})
+
+	if *desktop {
+		serveDesktop(host, inputReader, useFS)
+		return
+	}
 
 	if launchBrowser {
 		if strings.HasPrefix(host, ":") {

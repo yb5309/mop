@@ -96,8 +96,14 @@ const WOWHEAD_EXPANSIONS = {
 export const WOWHEAD_EXPANSION_ENV: keyof typeof WOWHEAD_EXPANSIONS = 15;
 export const WOWHEAD_DOMAIN = WOWHEAD_EXPANSIONS[WOWHEAD_EXPANSION_ENV];
 
+// Wowhead uses cn for Simplified Chinese in both URLs and tooltip domains.
+function getWowheadLanguage(): string {
+	const locale = getLang();
+	return locale === 'zh' ? 'cn' : locale;
+}
+
 export const buildWowheadTooltipDataset = async (options: WowheadTooltipItemParams | WowheadTooltipSpellParams) => {
-	const lang = getLang();
+	const lang = getWowheadLanguage();
 	const params = new URLSearchParams();
 	const langPrefix = lang && lang != 'en' ? lang + '.' : '';
 	params.set('domain', `${langPrefix}${WOWHEAD_DOMAIN}`);
@@ -150,7 +156,7 @@ export const buildWowheadTooltipDataset = async (options: WowheadTooltipItemPara
 };
 
 export function getWowheadLanguagePrefix(): string {
-	const lang = getLang();
+	const lang = getWowheadLanguage();
 	return lang === 'en' ? '' : `${lang}/`;
 }
 

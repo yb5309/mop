@@ -1,5 +1,6 @@
 import { ItemLevelState } from '@generated/proto/common';
 import type { UIItem } from '@generated/proto/ui';
+import { gearSearchText } from '@i18n/gear';
 
 export const MAX_SEARCH_RESULTS = 21;
 
@@ -25,7 +26,7 @@ export const searchBulkItems = (allItems: readonly UIItem[], query: string, minI
 		if (maxIlvl != 0 && maxIlvl < ilvl) continue;
 		if (minIlvl != 0 && minIlvl > ilvl) continue;
 
-		const lcName = item.name.toLowerCase();
+		const lcName = gearSearchText(item).toLowerCase();
 		const lcSetName = item.setName.toLowerCase();
 		if (!pieces.every(piece => lcName.includes(piece) || lcSetName.includes(piece))) continue;
 

@@ -1,5 +1,6 @@
 import { ItemLevelState, ItemQuality, ItemRandomSuffix } from '@generated/proto/common';
 import { UIEnchant as Enchant, UIGem as Gem, UIItem as Item } from '@generated/proto/ui';
+import { gearName, gearSearchText } from '@i18n/gear';
 import { translateProtoStatName, translateStat } from '@i18n/localization';
 import { Player } from '@sim/player/player';
 import { ActionId } from '@sim/proto/action_id';
@@ -15,8 +16,8 @@ export const itemsTabData = (player: Player<any>, gearData: GearData, items: Ite
 			id: item.id,
 			actionId: equippedItem.asActionId(),
 			ilvl: item.scalingOptions?.[ItemLevelState.Base].ilvl || item.ilvl,
-			name: item.name,
-			searchText: item.name,
+			name: gearName(item),
+			searchText: gearSearchText(item),
 			quality: item.quality,
 			nameDescription: item.nameDescription,
 			phase: item.phase,
@@ -46,8 +47,8 @@ const enchantRow = (
 	item: enchant,
 	id: enchant.effectId,
 	actionId: enchant.itemId ? ActionId.fromItemId(enchant.itemId) : ActionId.fromSpellId(enchant.spellId),
-	name: enchant.name,
-	searchText: enchant.name,
+	name: gearName(enchant),
+	searchText: gearSearchText(enchant),
 	quality: enchant.quality,
 	phase: enchant.phase || 1,
 	ignoreEPFilter: true,
@@ -69,8 +70,8 @@ export const gemsTabData = (gearData: GearData, gems: Gem[], socketIdx: number):
 		item: gem,
 		id: gem.id,
 		actionId: ActionId.fromItemId(gem.id),
-		name: gem.name,
-		searchText: gem.name,
+		name: gearName(gem),
+		searchText: gearSearchText(gem),
 		quality: gem.quality,
 		phase: gem.phase,
 		nameDescription: '',

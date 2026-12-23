@@ -1024,7 +1024,7 @@ export class Sim {
 			this.setShowExperimental(proto.showExperimental);
 			this.setShowQuickSwap(proto.showQuickSwap);
 			this.setShowEPValues(proto.showEpValues);
-			this.setLanguage(proto.language);
+			this.setLanguage(getLang()); // Keep the UI in sync with the selected site language.
 			this.setFaction(proto.faction || Faction.Alliance);
 
 			const filters = proto.filters || this.defaultFilters();

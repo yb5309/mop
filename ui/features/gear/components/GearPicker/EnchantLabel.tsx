@@ -1,4 +1,5 @@
 import type { UIEnchant as Enchant } from '@generated/proto/ui';
+import { enchantEffect, gearName } from '@i18n/gear';
 import { ActionId } from '@sim/proto/action_id';
 import { getEnchantDescription } from '@sim/proto/enchants';
 import { useActionIdWowheadDataset } from '@ui-kit/hooks/useActionIdWowheadDataset';
@@ -15,6 +16,7 @@ export interface EnchantLabelProps {
 }
 
 export const EnchantLabel = ({ className, testId, enchant, onActivate, tooltipId }: EnchantLabelProps) => {
+	const localized = enchant && enchantEffect(enchant.effectId);
 	const [description, setDescription] = useState('');
 
 	const actionId = useMemo(
@@ -23,7 +25,7 @@ export const EnchantLabel = ({ className, testId, enchant, onActivate, tooltipId
 	);
 
 	useEffect(() => {
-		if (!enchant) {
+		if (!enchant || localized) {
 			setDescription('');
 			return;
 		}
@@ -33,12 +35,12 @@ export const EnchantLabel = ({ className, testId, enchant, onActivate, tooltipId
 				if (live) setDescription(text);
 			})
 			.catch(() => {
-				if (live) setDescription(enchant.name);
+				if (live) setDescription(gearName(enchant));
 			});
 		return () => {
 			live = false;
 		};
-	}, [enchant]);
+	}, [enchant, localized]);
 
 	const wowheadProps = useActionIdWowheadDataset(actionId);
 
@@ -56,7 +58,7 @@ export const EnchantLabel = ({ className, testId, enchant, onActivate, tooltipId
 			data-whtticon="false"
 			data-tooltip-id={tooltipId}
 			{...wowheadProps}>
-			{description}
+			{localized ?? description}
 		</ItemCellAnchor>
 	);
 };

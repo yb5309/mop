@@ -49,3 +49,6 @@ tools/db2tool/listfile.csv
 tools/db2tool/DBDCache/
 tools/db2tool/dbfilesclient/
 tools/db2tool/caches/
+
+# Locally signed macOS simulator
+/WoWSims.app/

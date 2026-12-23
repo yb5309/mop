@@ -1,5 +1,6 @@
 import type { UIGem as Gem } from '@generated/proto/ui';
 import i18n from '@i18n/config';
+import { gearName } from '@i18n/gear';
 import { usePlayer } from '@sim/context/SimHostContext';
 import { useIsBlacksmithing } from '@sim/hooks/useIsBlacksmithing';
 import { usePlayerStore } from '@sim/hooks/usePlayerStore';
@@ -33,7 +34,7 @@ const GemRow = ({ gem, count }: { gem: Gem; count: number }) => {
 					src={iconUrl || undefined}
 					alt=""
 				/>
-				<div>{gem.name}</div>
+				<div>{gearName(gem)}</div>
 			</a>
 			<div>{count.toFixed(0)}</div>
 		</SummaryTableRow>
