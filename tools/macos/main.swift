@@ -60,6 +60,10 @@ final class Simulator: NSObject, NSApplicationDelegate, WKNavigationDelegate, WK
         engine.qualityOfService = .userInitiated
         var env = ProcessInfo.processInfo.environment
         env["GOMAXPROCS"] = String(ProcessInfo.processInfo.activeProcessorCount)
+        #if MAC_MINI_M4
+        // Soft limit for the Go runtime only. Leave room for WebKit, macOS and the game.
+        if env["GOMEMLIMIT"] == nil { env["GOMEMLIMIT"] = "4GiB" }
+        #endif
         engine.environment = env
         engine.terminationHandler = { [weak self] _ in
             DispatchQueue.main.async {
