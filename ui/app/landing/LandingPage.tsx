@@ -3,6 +3,7 @@ import { PlayerClasses } from '@sim/player/classes/index';
 
 import { LANDING_CLASS_ORDER } from './landing_classes';
 import { LandingClassMenu } from './LandingClassMenu';
+import { LandingDevice } from './LandingDevice';
 import { LandingHeader } from './LandingHeader';
 
 export const LandingPage = () => (
@@ -16,6 +17,7 @@ export const LandingPage = () => (
 						<p id="description" className="m-0 w-3/4 text-fluid-xl max-lg:w-full">
 							{i18n.t('landing.home.welcomeDescription')}
 						</p>
+						<LandingDevice />
 					</div>
 					<div className="flex flex-col max-lg:-mx-4">
 						<div className="flex flex-wrap" id="sim-links">

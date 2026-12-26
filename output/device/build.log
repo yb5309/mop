@@ -1,0 +1,164 @@
+vite v8.2.1 building client environment for desktop...
+[2Ktransforming...
+/mop/assets/img/mop.jpg referenced in /mop/assets/img/mop.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/fonts/PlusJakartaSans-Regular.woff2 referenced in /mop/assets/fonts/PlusJakartaSans-Regular.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/fonts/PlusJakartaSans-Bold.woff2 referenced in /mop/assets/fonts/PlusJakartaSans-Bold.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/death_knight_background.jpg referenced in /mop/assets/img/death_knight_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/balance_druid_background.jpg referenced in /mop/assets/img/balance_druid_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/feral_druid_background.jpg referenced in /mop/assets/img/feral_druid_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/feral_druid_tank_background.jpg referenced in /mop/assets/img/feral_druid_tank_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/resto_druid_background.jpg referenced in /mop/assets/img/resto_druid_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/hunter_background.jpg referenced in /mop/assets/img/hunter_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/mage_background.jpg referenced in /mop/assets/img/mage_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/monk_background.jpg referenced in /mop/assets/img/monk_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/holy_paladin_background.jpg referenced in /mop/assets/img/holy_paladin_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/prot_paladin.jpg referenced in /mop/assets/img/prot_paladin.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/retribution_paladin.jpg referenced in /mop/assets/img/retribution_paladin.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/smite_priest_background.jpg referenced in /mop/assets/img/smite_priest_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/healing_priest_background.jpg referenced in /mop/assets/img/healing_priest_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/shadow_priest_background.jpg referenced in /mop/assets/img/shadow_priest_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/rogue_background.jpg referenced in /mop/assets/img/rogue_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/elemental_shaman_background.jpg referenced in /mop/assets/img/elemental_shaman_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/enhancement_shaman_background.jpg referenced in /mop/assets/img/enhancement_shaman_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/resto_shaman_background.jpg referenced in /mop/assets/img/resto_shaman_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/warlock_background.jpg referenced in /mop/assets/img/warlock_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/warrior_background.jpg referenced in /mop/assets/img/warrior_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/mop/assets/img/protection_warrior_background.jpg referenced in /mop/assets/img/protection_warrior_background.jpg didn't resolve at build time, it will remain unchanged to be resolved at runtime
+✓ 2105 modules transformed.
+
+(!) outDir /Users/yangbo/Code/mop/output/device/www is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+rendering chunks...
+computing gzip size...
+output/device/www/index.html                                              1.58 kB │ gzip:   0.81 kB
+output/device/www/death_knight/blood/index.html                           2.62 kB │ gzip:   1.07 kB
+output/device/www/death_knight/frost/index.html                           2.62 kB │ gzip:   1.07 kB
+output/device/www/death_knight/unholy/index.html                          2.62 kB │ gzip:   1.07 kB
+output/device/www/druid/balance/index.html                                2.62 kB │ gzip:   1.07 kB
+output/device/www/druid/feral/index.html                                  2.62 kB │ gzip:   1.07 kB
+output/device/www/druid/guardian/index.html                               2.62 kB │ gzip:   1.07 kB
+output/device/www/druid/restoration/index.html                            2.62 kB │ gzip:   1.07 kB
+output/device/www/hunter/beast_mastery/index.html                         2.62 kB │ gzip:   1.07 kB
+output/device/www/hunter/marksmanship/index.html                          2.62 kB │ gzip:   1.07 kB
+output/device/www/hunter/survival/index.html                              2.62 kB │ gzip:   1.07 kB
+output/device/www/mage/arcane/index.html                                  2.62 kB │ gzip:   1.07 kB
+output/device/www/mage/fire/index.html                                    2.62 kB │ gzip:   1.07 kB
+output/device/www/mage/frost/index.html                                   2.62 kB │ gzip:   1.07 kB
+output/device/www/monk/brewmaster/index.html                              2.62 kB │ gzip:   1.07 kB
+output/device/www/monk/mistweaver/index.html                              2.62 kB │ gzip:   1.07 kB
+output/device/www/monk/windwalker/index.html                              2.62 kB │ gzip:   1.07 kB
+output/device/www/paladin/holy/index.html                                 2.62 kB │ gzip:   1.07 kB
+output/device/www/paladin/protection/index.html                           2.62 kB │ gzip:   1.07 kB
+output/device/www/paladin/retribution/index.html                          2.62 kB │ gzip:   1.07 kB
+output/device/www/priest/discipline/index.html                            2.62 kB │ gzip:   1.07 kB
+output/device/www/priest/holy/index.html                                  2.62 kB │ gzip:   1.07 kB
+output/device/www/priest/shadow/index.html                                2.62 kB │ gzip:   1.07 kB
+output/device/www/rogue/assassination/index.html                          2.62 kB │ gzip:   1.07 kB
+output/device/www/rogue/combat/index.html                                 2.62 kB │ gzip:   1.07 kB
+output/device/www/rogue/subtlety/index.html                               2.62 kB │ gzip:   1.07 kB
+output/device/www/shaman/elemental/index.html                             2.62 kB │ gzip:   1.07 kB
+output/device/www/shaman/enhancement/index.html                           2.62 kB │ gzip:   1.07 kB
+output/device/www/shaman/restoration/index.html                           2.62 kB │ gzip:   1.07 kB
+output/device/www/warlock/affliction/index.html                           2.62 kB │ gzip:   1.07 kB
+output/device/www/warlock/demonology/index.html                           2.62 kB │ gzip:   1.07 kB
+output/device/www/warlock/destruction/index.html                          2.62 kB │ gzip:   1.07 kB
+output/device/www/warrior/arms/index.html                                 2.62 kB │ gzip:   1.07 kB
+output/device/www/warrior/fury/index.html                                 2.62 kB │ gzip:   1.07 kB
+output/device/www/warrior/protection/index.html                           2.62 kB │ gzip:   1.07 kB
+output/device/www/frontend-licenses.md                                   44.77 kB
+output/device/www/bundle/useMedia-DDT435CF.style.css                    184.78 kB │ gzip:  30.61 kB
+output/device/www/bundle/inputs-BFW8S7MC.chunk.js                         0.30 kB │ gzip:   0.23 kB
+output/device/www/bundle/spec_change_warning_toast-CYCA4umn.chunk.js      0.32 kB │ gzip:   0.25 kB
+output/device/www/bundle/stat_caps-Bu9iJ9Ci.chunk.js                      0.40 kB │ gzip:   0.25 kB
+output/device/www/bundle/jsx-runtime-CAhHu0xu.chunk.js                    0.43 kB │ gzip:   0.30 kB
+output/device/www/bundle/inputs-DNmrXx-z.chunk.js                         0.43 kB │ gzip:   0.28 kB
+output/device/www/bundle/presets-CYRI7Tsr.chunk.js                        0.44 kB │ gzip:   0.32 kB
+output/device/www/bundle/encounters-DANXfuau.chunk.js                     0.63 kB │ gzip:   0.40 kB
+output/device/www/bundle/presets-DZmhJG5P.chunk.js                        0.66 kB │ gzip:   0.41 kB
+output/device/www/bundle/presets-By4-xhUo.chunk.js                        0.94 kB │ gzip:   0.58 kB
+output/device/www/bundle/presets-DWpFj8u-.chunk.js                        0.96 kB │ gzip:   0.53 kB
+output/device/www/bundle/spec-DCFUtzQV.chunk.js                           1.91 kB │ gzip:   0.98 kB
+output/device/www/bundle/apl_utils-BxCevKTs.chunk.js                      1.93 kB │ gzip:   0.78 kB
+output/device/www/bundle/presets-DltMAC2g.chunk.js                        2.01 kB │ gzip:   1.04 kB
+output/device/www/bundle/presets-8z8ig110.chunk.js                        2.07 kB │ gzip:   0.81 kB
+output/device/www/bundle/inputs-CrMuwkBc.chunk.js                         2.14 kB │ gzip:   0.75 kB
+output/device/www/bundle/spec-aq61LlU4.chunk.js                           2.23 kB │ gzip:   1.07 kB
+output/device/www/bundle/presets-CxUQeCj_.chunk.js                        2.81 kB │ gzip:   1.12 kB
+output/device/www/bundle/encounter-BMZ86vOL.chunk.js                      3.66 kB │ gzip:   1.11 kB
+output/device/www/bundle/preset_utils-Bw55QJmC.chunk.js                   3.80 kB │ gzip:   1.49 kB
+output/device/www/bundle/presets-nOIOiD3i.chunk.js                        3.92 kB │ gzip:   1.07 kB
+output/device/www/bundle/spec-DfHLJuVu.chunk.js                           4.09 kB │ gzip:   1.79 kB
+output/device/www/bundle/spec-1n2h6Pni.chunk.js                           4.20 kB │ gzip:   1.52 kB
+output/device/www/bundle/spec-DdekVr422.chunk.js                          4.22 kB │ gzip:   1.47 kB
+output/device/www/bundle/reforge_settings-BTPSgSpj.chunk.js               4.85 kB │ gzip:   1.32 kB
+output/device/www/bundle/ui/index.html-CogLVgsY.entry.js                  7.42 kB │ gzip:   2.65 kB
+output/device/www/bundle/buffs_debuffs-H5SAY9Tj.chunk.js                  7.61 kB │ gzip:   1.83 kB
+output/device/www/bundle/input_helpers-COATDbM7.chunk.js                  9.43 kB │ gzip:   1.93 kB
+output/device/www/bundle/spec-BkBk_Nle2.chunk.js                         10.12 kB │ gzip:   2.76 kB
+output/device/www/bundle/spec-DOJNmiyM2.chunk.js                         10.34 kB │ gzip:   2.47 kB
+output/device/www/bundle/spec-BaQqYB0l.chunk.js                          11.68 kB │ gzip:   2.88 kB
+output/device/www/bundle/spec-Cqy76gIo2.chunk.js                         12.89 kB │ gzip:   2.96 kB
+output/device/www/bundle/spec-BYAAZW7C2.chunk.js                         13.70 kB │ gzip:   3.23 kB
+output/device/www/bundle/spec-B1Xcr-Zl.chunk.js                          17.43 kB │ gzip:   3.82 kB
+output/device/www/bundle/spec-4z0MAaJd.chunk.js                          17.99 kB │ gzip:   3.92 kB
+output/device/www/bundle/spec-DSgBqUYb.chunk.js                          18.97 kB │ gzip:   3.67 kB
+output/device/www/bundle/spec-DbKfw6k6.chunk.js                          19.10 kB │ gzip:   4.46 kB
+output/device/www/bundle/spec-CVCBp_712.chunk.js                         19.76 kB │ gzip:   3.87 kB
+output/device/www/bundle/spec-BrEVJLrX.chunk.js                          21.49 kB │ gzip:   3.77 kB
+output/device/www/bundle/spec-B3v5N4nw.chunk.js                          21.97 kB │ gzip:   4.15 kB
+output/device/www/bundle/spec-CbO-kS-B.chunk.js                          22.01 kB │ gzip:   4.75 kB
+output/device/www/bundle/spec-JhV4Wk6M.chunk.js                          22.15 kB │ gzip:   3.71 kB
+output/device/www/bundle/spec-B2Ug1Sdw.chunk.js                          25.24 kB │ gzip:   5.52 kB
+output/device/www/bundle/SidebarActionButton-8JlPB0Cy.chunk.js           25.50 kB │ gzip:   9.31 kB
+output/device/www/bundle/spec-auVCMvy2.chunk.js                          25.83 kB │ gzip:   4.99 kB
+output/device/www/bundle/spec-OSoGsjCV.chunk.js                          26.20 kB │ gzip:   5.27 kB
+output/device/www/bundle/spec-C_ryR0e42.chunk.js                         28.72 kB │ gzip:   4.92 kB
+output/device/www/bundle/Toast-BirmAu36.chunk.js                         29.87 kB │ gzip:  10.76 kB
+output/device/www/bundle/useScrollLock-NDFh2xhI.chunk.js                 30.87 kB │ gzip:  10.53 kB
+output/device/www/bundle/spec-C8YvRqJB2.chunk.js                         34.78 kB │ gzip:   5.08 kB
+output/device/www/bundle/spec-CH78Endx.chunk.js                          38.42 kB │ gzip:   8.30 kB
+output/device/www/bundle/spec-g8sKIR6l.chunk.js                          38.84 kB │ gzip:   5.49 kB
+output/device/www/bundle/spec-CYNgH46L2.chunk.js                         42.45 kB │ gzip:   5.51 kB
+output/device/www/bundle/Icon-BJ72JpSh.chunk.js                          44.33 kB │ gzip:  16.17 kB
+output/device/www/bundle/spec-DbKLLqCe.chunk.js                          59.54 kB │ gzip:   6.89 kB
+output/device/www/bundle/spec-CgDnJxza.chunk.js                          63.76 kB │ gzip:   7.75 kB
+output/device/www/bundle/spec-B-RM_Goo.chunk.js                          66.08 kB │ gzip:   7.31 kB
+output/device/www/bundle/spec-B69pJKtc.chunk.js                          70.14 kB │ gzip:   7.88 kB
+output/device/www/bundle/spec-VuL6zKdS.chunk.js                          85.06 kB │ gzip:   8.55 kB
+output/device/www/bundle/spec-BTkeRYHn.chunk.js                          93.48 kB │ gzip:   8.87 kB
+output/device/www/bundle/spec-Bh3raqRq.chunk.js                          95.21 kB │ gzip:   9.71 kB
+output/device/www/bundle/other_inputs-D9gxozzM.chunk.js                 271.70 kB │ gzip:  63.61 kB
+output/device/www/bundle/useMedia-BT0gcIax.chunk.js                     465.82 kB │ gzip: 154.18 kB
+output/device/www/bundle/spec_entry-qzdjUSyA.entry.js                   927.65 kB │ gzip: 269.40 kB
+output/device/www/bundle/utils-DY2bsdc3.chunk.js                      2,473.50 kB │ gzip: 529.01 kB
+
+✓ built in 630ms
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.

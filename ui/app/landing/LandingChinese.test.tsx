@@ -18,3 +18,15 @@ it('renders Chinese landing copy and class links from the locale bundle', () => 
 	expect(screen.getByLabelText('简体中文')).toBeTruthy();
 	expect(screen.getAllByTestId('sim-link').some(link => link.textContent?.includes('法师'))).toBe(true);
 });
+
+it('shows browser-reported device details on the initial page', () => {
+	const cpu = vi.spyOn(navigator, 'hardwareConcurrency', 'get').mockReturnValue(12);
+	try {
+		render(<LandingPage />);
+		expect(screen.getByText('本机配置（浏览器报告）')).toBeTruthy();
+		expect(screen.getByText('逻辑处理器').nextElementSibling?.textContent).toBe('12');
+		expect(screen.getByText('内存估值').nextElementSibling?.textContent).toBe('未知');
+	} finally {
+		cpu.mockRestore();
+	}
+});

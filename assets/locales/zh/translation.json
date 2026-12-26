@@ -9,6 +9,14 @@
 		"home": {
 			"title": "WoWSims 熊猫人之谜",
 			"description": "《魔兽世界》熊猫人之谜战斗模拟器",
+			"device": {
+				"title": "本机配置（浏览器报告）",
+				"os": "操作系统",
+				"cpu": "逻辑处理器",
+				"memory": "内存估值",
+				"screen": "屏幕（CSS 像素）",
+				"unknown": "未知"
+			},
 			"welcomeDescription": "欢迎使用 WoWSims 熊猫人之谜模拟器！社区开发者与各职业的理论研究者和玩家代表共同打造了这款工具，为《魔兽世界》熊猫人之谜怀旧服提供职业和团队战斗模拟。"
 		},
 		"header": {

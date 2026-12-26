@@ -1,0 +1,1 @@
+import{Pi as e}from"./utils-DY2bsdc3.chunk.js";import{rt as t}from"./other_inputs-D9gxozzM.chunk.js";import{i as n}from"./input_helpers-COATDbM7.chunk.js";var r=()=>n({fieldName:`armor`,values:[{value:e.NoArmor,tooltip:`No Inner Fire`},{actionId:t.fromSpellId(48168),value:e.InnerFire}]});export{r as t};

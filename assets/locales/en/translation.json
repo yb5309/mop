@@ -9,6 +9,14 @@
 		"home": {
 			"title": "WoWSims - Mists of Pandaria",
 			"description": "A powerful simulation tool for World of Warcraft: Mists of Pandaria",
+			"device": {
+				"title": "Device details (reported by browser)",
+				"os": "Operating system",
+				"cpu": "Logical processors",
+				"memory": "Estimated memory",
+				"screen": "Screen (CSS pixels)",
+				"unknown": "Unknown"
+			},
 			"welcomeDescription": "Welcome to WoWSims - Mists of Pandaria! This is a community-driven project to provide class and raid simulations for World of Warcraft® Mists of Pandaria Classic together with the leading theorycrafters and class representatives."
 		},
 		"header": {
