@@ -16,6 +16,11 @@ final class Simulator: NSObject, NSApplicationDelegate, WKNavigationDelegate, WK
     private var activity: NSObjectProtocol?
 
     func applicationDidFinishLaunching(_ notification: Notification) {
+        // Use the bundled artwork even if the Dock cached a previous build's generic icon.
+        if let url = Bundle.main.url(forResource: "AppIcon", withExtension: "icns"),
+           let icon = NSImage(contentsOf: url) {
+            NSApp.applicationIconImage = icon
+        }
         let bar = NSMenu()
         NSApp.mainMenu = bar
         func menu(_ name: String) -> NSMenu {

@@ -16,8 +16,8 @@ for name in ['Engine','WoWSims']:
 (app/'Info.plist').write_bytes(plistlib.dumps(dict(
     CFBundleIdentifier='local.wowsims.mop.desktop', CFBundleName='WoWSims',
     CFBundleDisplayName='WoWSims 熊猫人之谜', CFBundleExecutable='WoWSims',
-    CFBundlePackageType='APPL', CFBundleShortVersionString='1.1', CFBundleVersion='1',
-    NSHighResolutionCapable=True, NSPrincipalClass='NSApplication', CFBundleIconFile='AppIcon',
+    CFBundlePackageType='APPL', CFBundleShortVersionString='1.1', CFBundleVersion='2',
+    NSHighResolutionCapable=True, NSPrincipalClass='NSApplication', CFBundleIconFile='AppIcon.icns',
     LSMinimumSystemVersion='14.0', NSAppTransportSecurity=dict(NSAllowsLocalNetworking=True))))
 shutil.copytree(work/'desktop-www',out,dirs_exist_ok=True)
 shutil.copy('dist/mop/net_worker.js',out)

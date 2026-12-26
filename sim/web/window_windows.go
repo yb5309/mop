@@ -41,8 +41,34 @@ func init() {
 	}
 }
 
-func runWindow(url string) {
+// The original .syso names its icon group "ID". WebView2's IconId option
+// only takes numeric resources, so load both window sizes by name.
+func setWindowIcons(hwnd uintptr, user32 *windows.LazyDLL) {
+	var module windows.Handle
+	if err := windows.GetModuleHandleEx(0, nil, &module); err != nil {
+		return
+	}
+	const (
+		wmSetIcon = 0x0080
+		imageIcon = 1
+		lrShared  = 0x8000
+	)
+	load := user32.NewProc("LoadImageW")
+	send := user32.NewProc("SendMessageW")
+	size := user32.NewProc("GetSystemMetrics")
+	name := windows.StringToUTF16Ptr("ID")
+	// ICON_SMALL uses SM_CXSMICON, ICON_BIG uses SM_CXICON.
+	for kind, metric := range []uintptr{49, 11} {
+		width, _, _ := size.Call(metric)
+		height, _, _ := size.Call(metric + 1)
+		icon, _, _ := load.Call(uintptr(module), uintptr(unsafe.Pointer(name)), imageIcon, width, height, lrShared)
+		if icon != 0 {
+			send.Call(hwnd, wmSetIcon, uintptr(kind), icon)
+		}
+	}
+}
 
+func runWindow(url string) {
 	version, err := webviewloader.GetInstalledVersion()
 	if err != nil || version == "" {
 		desktopError("无法加载 Microsoft Edge WebView2。请安装或修复 WebView2 Evergreen Runtime (x64) 后重新打开。")
@@ -73,6 +99,7 @@ func runWindow(url string) {
 		return
 	}
 	defer view.Destroy()
+	setWindowIcons(uintptr(view.Window()), user32)
 	done := make(chan struct{})
 	defer close(done)
 	go func() {
