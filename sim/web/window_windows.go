@@ -8,6 +8,7 @@ import (
 	"path/filepath"
 	"runtime"
 	"time"
+	"unsafe"
 
 	webview "github.com/jchv/go-webview2"
 	"github.com/jchv/go-webview2/webviewloader"
@@ -23,6 +24,8 @@ var timings = make(chan timing, 1)
 
 func init() {
 	*desktop = true
+	readMemory = windowsMemory
+	systemVersion = fmt.Sprint(windows.RtlGetVersion().BuildNumber)
 	desktopWindow = runWindow
 	desktopInfo = func(message string) {
 		windows.MessageBox(0, windows.StringToUTF16Ptr(message), windows.StringToUTF16Ptr("WoWSims · 性能自测"), windows.MB_ICONINFORMATION)
@@ -39,7 +42,7 @@ func init() {
 }
 
 func runWindow(url string) {
-	runtime.GOMAXPROCS(runtime.NumCPU())
+
 	version, err := webviewloader.GetInstalledVersion()
 	if err != nil || version == "" {
 		desktopError("无法加载 Microsoft Edge WebView2。请安装或修复 WebView2 Evergreen Runtime (x64) 后重新打开。")
@@ -89,4 +92,19 @@ func runWindow(url string) {
  });`)
 	view.Navigate(url)
 	view.Run()
+}
+
+// MEMORYSTATUSEX, including the five remaining DWORDLONG fields.
+func windowsMemory() (uint64, uint64) {
+	var m struct {
+		Length, Load     uint32
+		Total, Available uint64
+		Reserved         [5]uint64
+	}
+	m.Length = uint32(unsafe.Sizeof(m))
+	ok, _, _ := windows.NewLazySystemDLL("kernel32.dll").NewProc("GlobalMemoryStatusEx").Call(uintptr(unsafe.Pointer(&m)))
+	if ok == 0 {
+		return 0, 0
+	}
+	return m.Total, m.Available
 }

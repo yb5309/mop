@@ -59,11 +59,9 @@ final class Simulator: NSObject, NSApplicationDelegate, WKNavigationDelegate, WK
         engine.standardOutput = output
         engine.qualityOfService = .userInitiated
         var env = ProcessInfo.processInfo.environment
-        env["GOMAXPROCS"] = String(ProcessInfo.processInfo.activeProcessorCount)
-        #if MAC_MINI_M4
-        // Soft limit for the Go runtime only. Leave room for WebKit, macOS and the game.
-        if env["GOMEMLIMIT"] == nil { env["GOMEMLIMIT"] = "4GiB" }
-        #endif
+        env["MOP_ACTIVE_CPU"] = String(ProcessInfo.processInfo.activeProcessorCount)
+        env["MOP_RAM"] = String(ProcessInfo.processInfo.physicalMemory)
+        env["MOP_OS"] = ProcessInfo.processInfo.operatingSystemVersionString
         engine.environment = env
         engine.terminationHandler = { [weak self] _ in
             DispatchQueue.main.async {
@@ -75,8 +73,10 @@ final class Simulator: NSObject, NSApplicationDelegate, WKNavigationDelegate, WK
         Task {
             do {
                 for try await line in reader.bytes.lines {
-                    if line.hasPrefix("READY 127.0.0.1:39457 ") {
-                        window.title = "WoWSims  ·  熊猫人之谜    —    本机离线  ·  \(line.split(separator: " ").last!) 核 CPU"
+                    if line == "TUNING" {
+                        window.title = "正在测量本机模拟速度…"
+                    } else if line.hasPrefix("READY 127.0.0.1:39457 ") {
+                        window.title = "WoWSims  ·  熊猫人之谜    —    本机离线  ·  \(line.split(separator: " ").last!) 个模拟线程"
                         if checking {
                             web.load(URLRequest(url: home.appendingPathComponent("warrior/fury", isDirectory: true)))
                         } else { startPage() }

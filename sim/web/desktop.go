@@ -45,21 +45,20 @@ func serveDesktop(host string, parent io.Reader, useFS bool) {
 	if useFS {
 		files = os.DirFS("dist")
 	}
+	configureDesktop(files)
 	srv := &http.Server{ReadHeaderTimeout: 5 * time.Second, Handler: http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		if r.Host != addr || (r.Header.Get("Origin") != "" && r.Header.Get("Origin") != "http://"+addr) || strings.HasPrefix(path.Clean(r.URL.Path), "/debug") {
 			http.Error(w, "Forbidden", http.StatusForbidden)
 			return
 		}
 		w.Header().Set("Content-Security-Policy", "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; worker-src 'self' blob:; connect-src 'self' blob: data:; frame-ancestors 'none'")
+		// Old desktop releases cached SVG placeholders for a day. Use a new
+		// image URL without changing the origin that stores the user's gear.
+		if strings.HasPrefix(r.URL.Path, "/mop/art/assets/") {
+			r.URL.Path = strings.Replace(r.URL.Path, "/mop/art/assets/", "/mop/assets/", 1)
+		}
 		if strings.HasPrefix(r.URL.Path, "/mop/icons/") {
-			name := strings.ToLower(path.Base(r.URL.Path))
-			if strings.HasPrefix(name, "class_") {
-				name = "classicon_" + strings.TrimPrefix(name, "class_")
-			}
-			if _, err := fs.Stat(files, "mop/icons/"+name); err != nil {
-				name = "inv_misc_questionmark.jpg"
-			}
-			r.URL.Path = "/mop/icons/" + name
+			r.URL.Path = desktopIconPath(files, r.URL.Path)
 		}
 		http.DefaultServeMux.ServeHTTP(w, r)
 		if os.Getenv("WOWSIMS_DESKTOP_CHECK") == "1" && r.URL.Path == "/computeStats" {
@@ -84,4 +83,15 @@ func serveDesktop(host string, parent io.Reader, useFS bool) {
 	if err = srv.Serve(listener); err != nil && !errors.Is(err, net.ErrClosed) {
 		log.Fatal(err)
 	}
+}
+
+func desktopIconPath(files fs.FS, urlPath string) string {
+	name := strings.ReplaceAll(strings.ToLower(path.Base(urlPath)), " ", "-")
+	if strings.HasPrefix(name, "class_") {
+		name = "classicon_" + strings.TrimPrefix(name, "class_")
+	}
+	if info, err := fs.Stat(files, "mop/icons/"+name); err != nil || info.IsDir() {
+		name = "inv_misc_questionmark.jpg"
+	}
+	return "/mop/icons/" + name
 }

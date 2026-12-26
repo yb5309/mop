@@ -172,6 +172,7 @@ export default defineConfig(({ command, mode }) => {
 		},
 		build: {
 			...baseConfig.build,
+			license: mode === 'desktop' ? { fileName: 'frontend-licenses.md' } : false,
 			rollupOptions: {
 				// The per-spec pages are added by the specPages plugin.
 				input: {

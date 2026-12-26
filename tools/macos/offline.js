@@ -163,7 +163,7 @@
 			);
 			if (gem?.icon) {
 				const img = document.createElement('img');
-				img.src = '/mop/icons/' + gem.icon.toLowerCase().replaceAll(' ', '-') + '.jpg';
+				img.src = '/mop/icons/art/' + gem.icon.toLowerCase().replaceAll(' ', '-') + '.jpg';
 				img.style.cssText = 'display:inline-block;width:15px;height:15px;vertical-align:-2px;margin-right:5px';
 				line.prepend(img);
 			}

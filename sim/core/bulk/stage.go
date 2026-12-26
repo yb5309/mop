@@ -68,9 +68,9 @@ func GetBulkSimStageConcurrency(request *proto.BulkSimRequest, config BulkSimSta
 		return 3
 	}
 	if config.Stage == proto.BulkSimStage_BulkSimStageLow {
-		return runtime.NumCPU() * bulkSimLowStageConcurrencyFactor
+		return runtime.GOMAXPROCS(0) * bulkSimLowStageConcurrencyFactor
 	}
-	return runtime.NumCPU()
+	return runtime.GOMAXPROCS(0)
 }
 
 // Runs one low/medium/high refinement stage. Each stage first probes the

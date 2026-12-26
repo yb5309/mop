@@ -34,8 +34,8 @@ var (
 	highsWasmModuleOnce   sync.Once
 	highsWasmModuleValue  *highsWasmModule
 	highsWasmModuleErr    error
-	highsWasmRuntimeSlots = make(chan struct{}, getHiGHSWasmRuntimeConcurrency())
-	highsWasmRuntimePool  = make(chan *highsWasmRuntime, getHiGHSWasmRuntimeConcurrency())
+	highsWasmRuntimeSlots chan struct{}
+	highsWasmRuntimePool  chan *highsWasmRuntime
 )
 
 type highsWasmRuntime struct {
@@ -191,14 +191,22 @@ func getHiGHSWasmRuntimeConcurrency() int {
 			return cap
 		}
 	}
-	return defaultHiGHSWasmRuntimeConcurrency(goruntime.NumCPU())
+	return defaultHiGHSWasmRuntimeConcurrency(goruntime.GOMAXPROCS(0))
 }
 
 func defaultHiGHSWasmRuntimeConcurrency(numCPU int) int {
 	return max(1, numCPU)
 }
 
+// Desktop calibration finishes after package initialization, before the first solve.
+var initRuntimePool = sync.OnceFunc(func() {
+	n := getHiGHSWasmRuntimeConcurrency()
+	highsWasmRuntimeSlots = make(chan struct{}, n)
+	highsWasmRuntimePool = make(chan *highsWasmRuntime, n)
+})
+
 func acquireHiGHSWasmRuntime() (*highsWasmRuntime, error) {
+	initRuntimePool()
 	highsWasmRuntimeSlots <- struct{}{}
 	select {
 	case runtime := <-highsWasmRuntimePool:
